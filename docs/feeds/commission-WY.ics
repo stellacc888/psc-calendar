@@ -9,22 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[WY] Docket No. 20000-676-EA-24 (Record No. 17741)\, is scheduled 
- to commence on Tuesday\, November 3\, 2026\, at 1:30 p.m.\, in the Commiss
- ion's hearing room located at 2515 Warren Avenue\, Suite 300\, in Cheyenne
- \, Wyoming. Deliberations will take place at
-DTSTART;TZID=America/Denver:20261103T133000
-DTEND;TZID=America/Denver:20261103T153000
-DTSTAMP:20261029T162905Z
-UID:a0c1ec3210d7574df3f5@psc-calendar
-CATEGORIES:WY,Decision / Order
-DESCRIPTION:Commission: Wyoming Public Service Commission (WY)\nType: Deci
- sion / Order\nDocket: 20000-676-EA-24\n\n\, Docket No. 20000-676-EA-24 (Re
- cord No. 17741)\, is scheduled to commence on Tuesday\, November 3\, 2026
- \, at 1:30 p.m.\, in the Commission's hearing room located at 2515 Warren 
- Avenue\, Suite 300\, in Cheyenne\, Wyoming. Deliberations will take place 
- at the end of the regularly scheduled Open Meeting.\n\nSource: https://psc
- .wyo.gov/home/public-notices
+SUMMARY:[WY] nce on Tuesday\, December 15\, 2026\, at 1:30 p.m.\, at the e
+ nd of the regularly scheduled Open Meeting
+DTSTART;TZID=America/Denver:20261215T133000
+DTEND;TZID=America/Denver:20261215T153000
+DTSTAMP:20261130T225901Z
+UID:4dcffddbff0b62f1a171@psc-calendar
+CATEGORIES:WY,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Wyoming Public Service Commission (WY)\nType: Open
+  Meeting / Commission Meeting\n\nSource: https://psc.wyo.gov/home/public-n
+ otices
 PRIORITY:5
 URL:https://psc.wyo.gov/home/public-notices
 END:VEVENT
