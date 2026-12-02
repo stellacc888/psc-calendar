@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:[DC] Commission Open Meeting
 DTSTART;TZID=America/New_York:20261104T110000
 DTEND;TZID=America/New_York:20261104T130000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:f5811f63b8d650e7c157@psc-calendar
 CATEGORIES:DC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:[DC] Commission Open Meeting
 DTSTART;TZID=America/New_York:20261118T110000
 DTEND;TZID=America/New_York:20261118T130000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:bafe59efad307ffc955a@psc-calendar
 CATEGORIES:DC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
@@ -38,10 +38,61 @@ PRIORITY:5
 URL:https://dcpsc.org/Schedule-of-Open-Commission-Meetings.aspx
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[DC] Calendar of Events: 7 9:00 AM FC1176-2026-E-700 - Evidentiary
+  Hearing FC1176-2026-E-700 - Evidentiary Hearing 12/7/2026 9:00 AM | Brind
+ a Westbrook The Commission will hold an Evidentiary Hearing for Formal Cas
+ e No. FC1176.
+DTSTART;TZID=America/New_York:20261207T090000
+DTEND;TZID=America/New_York:20261207T110000
+DTSTAMP:20261202T072041Z
+UID:a84f82ec361b4213f1cb@psc-calendar
+CATEGORIES:DC,Evidentiary Hearing
+DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
+ )\nType: Evidentiary Hearing\nDocket: FC1176\n\n6 | 7 9:00 AM FC1176-2026-
+ E-700 - Evidentiary Hearing FC1176-2026-E-700 - Evidentiary Hearing 12/7/2
+ 026 9:00 AM | Brinda Westbrook The Commission will hold an Evidentiary Hea
+ ring for Formal Case No. FC1176. | 8 9:00 AM FC1176-2026-E-700 - Evidentia
+ ry Hearing FC1176-2026-E-700 - Evidentiary Hearing 12/8/2026 9:00 AM | Bri
+ nda Westbrook The Commission will hold an Evidentiary Hearing for Formal C
+ ase No. FC1176. 4:30 PM DCPSC Winter Ready DC home weatherization giveaway
+  — Ward 4 DCPSC Winter Ready DC home weatherization giveaway — Ward 4 
+ 12/8/2026 4:30 PM | Karimah Bilal Sign up to receive a free \n\nSource: ht
+ tps://dcpsc.org/Calendar/Formal-Case-No-1176-Evidentiary-Hearing.aspx
+PRIORITY:5
+URL:https://dcpsc.org/Calendar/Formal-Case-No-1176-Evidentiary-Hearing.asp
+ x
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[DC] Calendar of Events: 15 4:00 PM DCPSC Winter Ready DC home wea
+ therization giveaway — Ward 1 DCPSC Winter Ready DC home weatherization 
+ giveaway — Ward 1 12/15/2026 4:00 PM | Karimah Bilal Sign up to receive 
+ free home weatherization items (while su
+DTSTART;TZID=America/New_York:20261215T160000
+DTEND;TZID=America/New_York:20261215T180000
+DTSTAMP:20261202T072041Z
+UID:6bb1a754b8ce9e537d5f@psc-calendar
+CATEGORIES:DC,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
+ )\nType: Open Meeting / Commission Meeting\n\n13 | 14 | 15 4:00 PM DCPSC W
+ inter Ready DC home weatherization giveaway — Ward 1 DCPSC Winter Ready 
+ DC home weatherization giveaway — Ward 1 12/15/2026 4:00 PM | Karimah Bi
+ lal Sign up to receive free home weatherization items (while supplies last
+ ) and get information on utility assistance programs. | 16 11:00 AM Open C
+ ommission Meeting for December 16\, 2026 Open Commission Meeting for Decem
+ ber 16\, 2026 12/16/2026 11:00 AM | Brinda Westbrook A recording of the Op
+ en Meeting will be available on the Commission’s website after the meeti
+ ng concludes. 4:30 PM DCPSC Winter Ready DC home weatherizatio\n\nSource: 
+ https://dcpsc.org/Calendar/DCPSC-Winter-Ready-DC-home-weatherization-give-
+ (9).aspx
+PRIORITY:5
+URL:https://dcpsc.org/Calendar/DCPSC-Winter-Ready-DC-home-weatherization-g
+ ive-(9).aspx
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[DC] Commission Open Meeting
 DTSTART;TZID=America/New_York:20261216T110000
 DTEND;TZID=America/New_York:20261216T130000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:94844bb829c576cfa20e@psc-calendar
 CATEGORIES:DC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: District of Columbia Public Service Commission (DC

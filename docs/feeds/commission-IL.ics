@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[IL] Illinois Commerce Commission Hearing for T24-0033
 DTSTART;TZID=America/Chicago:20261202T110000
 DTEND;TZID=America/Chicago:20261202T130000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:855aa2a9139424a55b65@psc-calendar
 CATEGORIES:IL,Evidentiary Hearing
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Evidentia
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:[IL] Illinois Commerce Commission Hearing for M2026-16450
 DTSTART;TZID=America/Chicago:20261202T130000
 DTEND;TZID=America/Chicago:20261202T150000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:b2f85e7ecff0377a0c76@psc-calendar
 CATEGORIES:IL,Evidentiary Hearing
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Evidentia
@@ -41,7 +41,7 @@ BEGIN:VEVENT
 SUMMARY:[IL] Illinois Commerce Commission Hearing for T26-0043
 DTSTART;TZID=America/Chicago:20261203T100000
 DTEND;TZID=America/Chicago:20261203T120000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:1e98e9e3d5f49773930a@psc-calendar
 CATEGORIES:IL,Evidentiary Hearing
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Evidentia
@@ -56,7 +56,7 @@ BEGIN:VEVENT
 SUMMARY:[IL] Illinois Commerce Commission Hearing for T25-0021
 DTSTART;TZID=America/Chicago:20261203T110000
 DTEND;TZID=America/Chicago:20261203T130000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:4a826cc4cb6042f252d2@psc-calendar
 CATEGORIES:IL,Evidentiary Hearing
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Evidentia
@@ -71,7 +71,7 @@ BEGIN:VEVENT
 SUMMARY:[IL] Illinois Commerce Commission Regular Open Meeting
 DTSTART;TZID=America/Chicago:20261203T113000
 DTEND;TZID=America/Chicago:20261203T133000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:b3256ccca5bd445da7b6@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -88,15 +88,16 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20261203T113000
 DTEND;TZID=America/Chicago:20261203T133000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:cafda7ce832b654d305c@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
  ing / Commission Meeting\n\nDecember 3\, 2026 11:30 AM | Regular Open Meet
  ing Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A\, 
- First Floor\, Leland Building Springfield\, Illinois 62701 | Transportatio
- n Cover Letter Bench Agenda\n\nSource: https://www.icc.illinois.gov/meetin
- gs/meeting/commission-meeting/21720
+ First Floor\, Leland Building Springfield\, Illinois 62701 | Public Utilit
+ y Cover Letter Regular Open Meeting Agenda Transportation Cover Letter Ben
+ ch Agenda\n\nSource: https://www.icc.illinois.gov/meetings/meeting/commiss
+ ion-meeting/21720
 PRIORITY:5
 URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21720
 END:VEVENT
@@ -104,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:[IL] Illinois Commerce Commission Prehearing for 26-0772
 DTSTART;TZID=America/Chicago:20261203T130000
 DTEND;TZID=America/Chicago:20261203T150000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:9d1198188a10085b86a4@psc-calendar
 CATEGORIES:IL,Evidentiary Hearing
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Evidentia
@@ -118,7 +119,7 @@ BEGIN:VEVENT
 SUMMARY:[IL] Illinois Commerce Commission Prehearing for 26-0791
 DTSTART;TZID=America/Chicago:20261203T130000
 DTEND;TZID=America/Chicago:20261203T150000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:02c52862599853df28cb@psc-calendar
 CATEGORIES:IL,Evidentiary Hearing
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Evidentia
@@ -132,7 +133,7 @@ BEGIN:VEVENT
 SUMMARY:[IL] Illinois Commerce Commission Prehearing for 26-0562
 DTSTART;TZID=America/Chicago:20261203T143000
 DTEND;TZID=America/Chicago:20261203T163000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:2bbe84e5e74106a6768f@psc-calendar
 CATEGORIES:IL,Evidentiary Hearing
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Evidentia
@@ -146,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:[IL] Illinois Commerce Commission Oral Argument for 26-0047
 DTSTART;TZID=America/Chicago:20261204T100000
 DTEND;TZID=America/Chicago:20261204T120000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:4e9c8e49a841514cf5c3@psc-calendar
 CATEGORIES:IL,Evidentiary Hearing
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Evidentia
@@ -161,7 +162,7 @@ SUMMARY:[IL] Special Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20261210T113000
 DTEND;TZID=America/Chicago:20261210T133000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:85fdba2daee5f74c6486@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -178,7 +179,7 @@ SUMMARY:[IL] Special Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20261215T113000
 DTEND;TZID=America/Chicago:20261215T133000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:b3f1ab06a1d6fe9bedb2@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -194,7 +195,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20261217T113000
 DTEND;TZID=America/Chicago:20261217T133000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:aee7c9980e97b536ac6a@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -204,5 +205,434 @@ DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
  linois.gov/meetings/meeting/commission-meeting/21721
 PRIORITY:5
 URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21721
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
+ aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
+DTSTART;TZID=America/Chicago:20270105T113000
+DTEND;TZID=America/Chicago:20270105T133000
+DTSTAMP:20261202T072041Z
+UID:40ccf85367db9c70d075@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nJanuary 5\, 2027 11:30 AM | Regular Open Meeti
+ ng Illinois Commerce Commission 160 North LaSalle Street Eighth Floor\, Bi
+ landic Building Chicago\, Illinois 60601 |\n\nSource: https://www.icc.illi
+ nois.gov/meetings/meeting/commission-meeting/21755
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21755
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
+ pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
+ Illinois 62701
+DTSTART;TZID=America/Chicago:20270121T113000
+DTEND;TZID=America/Chicago:20270121T133000
+DTSTAMP:20261202T072041Z
+UID:dee26c3ca0ea4e355c8d@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nJanuary 21\, 2027 11:30 AM | Regular Open Meet
+ ing Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A\, 
+ First Floor\, Leland Building Springfield\, Illinois 62701 |\n\nSource: ht
+ tps://www.icc.illinois.gov/meetings/meeting/commission-meeting/21756
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21756
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
+ aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
+DTSTART;TZID=America/Chicago:20270204T113000
+DTEND;TZID=America/Chicago:20270204T133000
+DTSTAMP:20261202T072041Z
+UID:d583d913da4f51357190@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nFebruary 4\, 2027 11:30 AM | Regular Open Meet
+ ing Illinois Commerce Commission 160 North LaSalle Street Eighth Floor\, B
+ ilandic Building Chicago\, Illinois 60601 |\n\nSource: https://www.icc.ill
+ inois.gov/meetings/meeting/commission-meeting/21757
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21757
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
+ aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
+DTSTART;TZID=America/Chicago:20270211T113000
+DTEND;TZID=America/Chicago:20270211T133000
+DTSTAMP:20261202T072041Z
+UID:e37fa547edd2e77db20f@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nFebruary 11\, 2027 11:30 AM | Regular Open Mee
+ ting Illinois Commerce Commission 160 North LaSalle Street Eighth Floor\, 
+ Bilandic Building Chicago\, Illinois 60601 |\n\nSource: https://www.icc.il
+ linois.gov/meetings/meeting/commission-meeting/21758
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21758
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
+ pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
+ Illinois 62701
+DTSTART;TZID=America/Chicago:20270225T113000
+DTEND;TZID=America/Chicago:20270225T133000
+DTSTAMP:20261202T072041Z
+UID:d877ed2846d9f7e73d9d@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nFebruary 25\, 2027 11:30 AM | Regular Open Mee
+ ting Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A\,
+  First Floor\, Leland Building Springfield\, Illinois 62701 |\n\nSource: h
+ ttps://www.icc.illinois.gov/meetings/meeting/commission-meeting/21759
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21759
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
+ pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
+ Illinois 62701
+DTSTART;TZID=America/Chicago:20270310T113000
+DTEND;TZID=America/Chicago:20270310T133000
+DTSTAMP:20261202T072041Z
+UID:3b310ee3cadfdc893912@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nMarch 10\, 2027 11:30 AM | Regular Open Meetin
+ g Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A\, Fi
+ rst Floor\, Leland Building Springfield\, Illinois 62701 |\n\nSource: http
+ s://www.icc.illinois.gov/meetings/meeting/commission-meeting/21760
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21760
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
+ aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
+DTSTART;TZID=America/Chicago:20270325T113000
+DTEND;TZID=America/Chicago:20270325T133000
+DTSTAMP:20261202T072041Z
+UID:0d301d09cab7295fc3b9@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nMarch 25\, 2027 11:30 AM | Regular Open Meetin
+ g Illinois Commerce Commission 160 North LaSalle Street Eighth Floor\, Bil
+ andic Building Chicago\, Illinois 60601 |\n\nSource: https://www.icc.illin
+ ois.gov/meetings/meeting/commission-meeting/21761
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21761
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
+ aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
+DTSTART;TZID=America/Chicago:20270408T113000
+DTEND;TZID=America/Chicago:20270408T133000
+DTSTAMP:20261202T072041Z
+UID:b57dcf22492f142bde79@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nApril 8\, 2027 11:30 AM | Regular Open Meeting
+  Illinois Commerce Commission 160 North LaSalle Street Eighth Floor\, Bila
+ ndic Building Chicago\, Illinois 60601 |\n\nSource: https://www.icc.illino
+ is.gov/meetings/meeting/commission-meeting/21762
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21762
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
+ pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
+ Illinois 62701
+DTSTART;TZID=America/Chicago:20270422T113000
+DTEND;TZID=America/Chicago:20270422T133000
+DTSTAMP:20261202T072041Z
+UID:b321c0bfd99be4de73f8@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nApril 22\, 2027 11:30 AM | Regular Open Meetin
+ g Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A\, Fi
+ rst Floor\, Leland Building Springfield\, Illinois 62701 |\n\nSource: http
+ s://www.icc.illinois.gov/meetings/meeting/commission-meeting/21763
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21763
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
+ aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
+DTSTART;TZID=America/Chicago:20270506T113000
+DTEND;TZID=America/Chicago:20270506T133000
+DTSTAMP:20261202T072041Z
+UID:12f0236fd70b6bccc424@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nMay 6\, 2027 11:30 AM | Regular Open Meeting I
+ llinois Commerce Commission 160 North LaSalle Street Eighth Floor\, Biland
+ ic Building Chicago\, Illinois 60601 |\n\nSource: https://www.icc.illinois
+ .gov/meetings/meeting/commission-meeting/21764
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21764
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
+ pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
+ Illinois 62701
+DTSTART;TZID=America/Chicago:20270520T113000
+DTEND;TZID=America/Chicago:20270520T133000
+DTSTAMP:20261202T072041Z
+UID:2a94289a176a3b3b21a8@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nMay 20\, 2027 11:30 AM | Regular Open Meeting 
+ Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A\, Firs
+ t Floor\, Leland Building Springfield\, Illinois 62701 |\n\nSource: https:
+ //www.icc.illinois.gov/meetings/meeting/commission-meeting/21765
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21765
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
+ aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
+DTSTART;TZID=America/Chicago:20270608T113000
+DTEND;TZID=America/Chicago:20270608T133000
+DTSTAMP:20261202T072041Z
+UID:3a7b94f22fbacb365439@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nJune 8\, 2027 11:30 AM | Regular Open Meeting 
+ Illinois Commerce Commission 160 North LaSalle Street Eighth Floor\, Bilan
+ dic Building Chicago\, Illinois 60601 |\n\nSource: https://www.icc.illinoi
+ s.gov/meetings/meeting/commission-meeting/21766
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21766
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
+ pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
+ Illinois 62701
+DTSTART;TZID=America/Chicago:20270624T113000
+DTEND;TZID=America/Chicago:20270624T133000
+DTSTAMP:20261202T072041Z
+UID:ddf0c003f3609aa605c1@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nJune 24\, 2027 11:30 AM | Regular Open Meeting
+  Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A\, Fir
+ st Floor\, Leland Building Springfield\, Illinois 62701 |\n\nSource: https
+ ://www.icc.illinois.gov/meetings/meeting/commission-meeting/21767
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21767
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
+ pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
+ Illinois 62701
+DTSTART;TZID=America/Chicago:20270708T113000
+DTEND;TZID=America/Chicago:20270708T133000
+DTSTAMP:20261202T072041Z
+UID:ab02fe772691ba3597b5@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nJuly 8\, 2027 11:30 AM | Regular Open Meeting 
+ Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A\, Firs
+ t Floor\, Leland Building Springfield\, Illinois 62701 |\n\nSource: https:
+ //www.icc.illinois.gov/meetings/meeting/commission-meeting/21768
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21768
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
+ aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
+DTSTART;TZID=America/Chicago:20270722T113000
+DTEND;TZID=America/Chicago:20270722T133000
+DTSTAMP:20261202T072041Z
+UID:e087820ebae0b3c8f740@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nJuly 22\, 2027 11:30 AM | Regular Open Meeting
+  Illinois Commerce Commission 160 North LaSalle Street Eighth Floor\, Bila
+ ndic Building Chicago\, Illinois 60601 |\n\nSource: https://www.icc.illino
+ is.gov/meetings/meeting/commission-meeting/21769
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21769
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
+ aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
+DTSTART;TZID=America/Chicago:20270805T113000
+DTEND;TZID=America/Chicago:20270805T133000
+DTSTAMP:20261202T072041Z
+UID:060528db612c5fcf4692@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nAugust 5\, 2027 11:30 AM | Regular Open Meetin
+ g Illinois Commerce Commission 160 North LaSalle Street Eighth Floor\, Bil
+ andic Building Chicago\, Illinois 60601 |\n\nSource: https://www.icc.illin
+ ois.gov/meetings/meeting/commission-meeting/21771
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21771
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
+ pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
+ Illinois 62701
+DTSTART;TZID=America/Chicago:20270818T113000
+DTEND;TZID=America/Chicago:20270818T133000
+DTSTAMP:20261202T072041Z
+UID:132f293df4c20f336403@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nAugust 18\, 2027 11:30 AM | Regular Open Meeti
+ ng Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A\, F
+ irst Floor\, Leland Building Springfield\, Illinois 62701 |\n\nSource: htt
+ ps://www.icc.illinois.gov/meetings/meeting/commission-meeting/21777
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21777
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
+ pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
+ Illinois 62701
+DTSTART;TZID=America/Chicago:20270902T113000
+DTEND;TZID=America/Chicago:20270902T133000
+DTSTAMP:20261202T072041Z
+UID:910bbfeae46538b6849f@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nSeptember 2\, 2027 11:30 AM | Regular Open Mee
+ ting Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A\,
+  First Floor\, Leland Building Springfield\, Illinois 62701 |\n\nSource: h
+ ttps://www.icc.illinois.gov/meetings/meeting/commission-meeting/21778
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21778
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
+ aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
+DTSTART;TZID=America/Chicago:20270916T113000
+DTEND;TZID=America/Chicago:20270916T133000
+DTSTAMP:20261202T072041Z
+UID:31a300882810d15f6ecc@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nSeptember 16\, 2027 11:30 AM | Regular Open Me
+ eting Illinois Commerce Commission 160 North LaSalle Street Eighth Floor\,
+  Bilandic Building Chicago\, Illinois 60601 |\n\nSource: https://www.icc.i
+ llinois.gov/meetings/meeting/commission-meeting/21780
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21780
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
+ pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
+ Illinois 62701
+DTSTART;TZID=America/Chicago:20270930T113000
+DTEND;TZID=America/Chicago:20270930T133000
+DTSTAMP:20261202T072041Z
+UID:7df8b65c093e51d11529@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nSeptember 30\, 2027 11:30 AM | Regular Open Me
+ eting Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A
+ \, First Floor\, Leland Building Springfield\, Illinois 62701 |\n\nSource:
+  https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21781
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21781
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
+ aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
+DTSTART;TZID=America/Chicago:20271014T113000
+DTEND;TZID=America/Chicago:20271014T133000
+DTSTAMP:20261202T072041Z
+UID:7c8d5457124ca2a3e9e5@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nOctober 14\, 2027 11:30 AM | Regular Open Meet
+ ing Illinois Commerce Commission 160 North LaSalle Street Eighth Floor\, B
+ ilandic Building Chicago\, Illinois 60601 |\n\nSource: https://www.icc.ill
+ inois.gov/meetings/meeting/commission-meeting/21782
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21782
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
+ pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
+ Illinois 62701
+DTSTART;TZID=America/Chicago:20271028T113000
+DTEND;TZID=America/Chicago:20271028T133000
+DTSTAMP:20261202T072041Z
+UID:fb8c60d94b739c1f36a1@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nOctober 28\, 2027 11:30 AM | Regular Open Meet
+ ing Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A\, 
+ First Floor\, Leland Building Springfield\, Illinois 62701 |\n\nSource: ht
+ tps://www.icc.illinois.gov/meetings/meeting/commission-meeting/21783
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21783
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
+ aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
+DTSTART;TZID=America/Chicago:20271112T113000
+DTEND;TZID=America/Chicago:20271112T133000
+DTSTAMP:20261202T072041Z
+UID:7071e9d1a5e27a1eceb0@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nNovember 12\, 2027 11:30 AM | Regular Open Mee
+ ting Illinois Commerce Commission 160 North LaSalle Street Eighth Floor\, 
+ Bilandic Building Chicago\, Illinois 60601 |\n\nSource: https://www.icc.il
+ linois.gov/meetings/meeting/commission-meeting/21784
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21784
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
+ pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
+ Illinois 62701
+DTSTART;TZID=America/Chicago:20271123T113000
+DTEND;TZID=America/Chicago:20271123T133000
+DTSTAMP:20261202T072041Z
+UID:5728ad8cb0902616036a@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nNovember 23\, 2027 11:30 AM | Regular Open Mee
+ ting Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A\,
+  First Floor\, Leland Building Springfield\, Illinois 62701 |\n\nSource: h
+ ttps://www.icc.illinois.gov/meetings/meeting/commission-meeting/21785
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21785
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
+ aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
+DTSTART;TZID=America/Chicago:20271202T113000
+DTEND;TZID=America/Chicago:20271202T133000
+DTSTAMP:20261202T072041Z
+UID:ce7d464b082f85c2ead6@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nDecember 2\, 2027 11:30 AM | Regular Open Meet
+ ing Illinois Commerce Commission 160 North LaSalle Street Eighth Floor\, B
+ ilandic Building Chicago\, Illinois 60601 |\n\nSource: https://www.icc.ill
+ inois.gov/meetings/meeting/commission-meeting/21786
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21786
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
+ pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
+ Illinois 62701
+DTSTART;TZID=America/Chicago:20271216T113000
+DTEND;TZID=America/Chicago:20271216T133000
+DTSTAMP:20261202T072041Z
+UID:d6a39f16e4e01a8e3a47@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nDecember 16\, 2027 11:30 AM | Regular Open Mee
+ ting Illinois Commerce Commission 527 East Capitol Avenue Hearing Room A\,
+  First Floor\, Leland Building Springfield\, Illinois 62701 |\n\nSource: h
+ ttps://www.icc.illinois.gov/meetings/meeting/commission-meeting/21787
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21787
 END:VEVENT
 END:VCALENDAR

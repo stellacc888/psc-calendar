@@ -13,7 +13,7 @@ SUMMARY:[UT] CONCLUDED ON 11/18/2026 - Hearing on General Rate Case (26-26
  66-01\, Corix GRC)
 DTSTART:20261119T160000Z
 DTEND:20261120T000000Z
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:56f0cb4978f2aa977b10@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -28,26 +28,11 @@ PRIORITY:5
 URL:https://psc.utah.gov/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[UT] CONCLUDED ON 11/18/2026 - Hearing on General Rate Case (26-26
- 66-01\, Corix GRC) 2026/11/19 09:00 AM 34543026266601sonohoiranohogrc5-15-
- 2026 (Public Information Handout)
-DTSTART;TZID=America/Denver:20261119T090000
-DTEND;TZID=America/Denver:20261119T110000
-DTSTAMP:20261130T225901Z
-UID:ec40e7bd23fef35554af@psc-calendar
-CATEGORIES:UT,Evidentiary Hearing
-DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
- iary Hearing\nDocket: 26-2666-01\n\nSource: https://www.utah.gov/pmn/sitem
- ap/notice/1081545.html
-PRIORITY:5
-URL:https://www.utah.gov/pmn/sitemap/notice/1081545.html
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[UT] Virtual Consolidated Hearing (26-035-49 and 26-035-50\, RMP's
   PPAs w/ Kennecott Refinery and Smelter)
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:7c157dd5f96e847d3859@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -69,7 +54,7 @@ SUMMARY:[UT] Virtual Consolidated Hearing (26-057-19 et al.\, EGU's Applic
  ations)
 DTSTART:20261215T160000Z
 DTEND:20261215T190000Z
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:f3949100014672e91c88@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -92,7 +77,7 @@ SUMMARY:[UT] Virtual Consolidated Hearing (26-057-19\, 26-057-20\, 26-057-
  s)
 DTSTART;TZID=America/Denver:20261215T090000
 DTEND;TZID=America/Denver:20261215T110000
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:31555ea7125dc7f6279a@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -106,7 +91,7 @@ BEGIN:VEVENT
 SUMMARY:[UT] Hearing (26-035-20\, Sale of Washington Service Area)
 DTSTART:20270113T160000Z
 DTEND:20270114T000000Z
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:07a1e29ecc9c4c847631@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -124,7 +109,7 @@ BEGIN:VEVENT
 SUMMARY:[UT] Hearing (26-035-20\, Sale of Washington Service Area)
 DTSTART:20270114T160000Z
 DTEND:20270115T000000Z
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:d2cecb88823263362fb7@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -144,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:[UT] Hearing (26-035-20\, Sale of Washington Service Area)
 DTSTART:20270115T160000Z
 DTEND:20270116T000000Z
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:106ca35f45f8856ba983@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -164,7 +149,7 @@ BEGIN:VEVENT
 SUMMARY:[UT] Hearing (26-035-01\, RMP's 2026 EBA)
 DTSTART:20270126T160000Z
 DTEND:20270127T000000Z
-DTSTAMP:20261130T225901Z
+DTSTAMP:20261202T072041Z
 UID:3c5a8f35100a2d34137f@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -173,6 +158,24 @@ DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
  ’s Application for Approval of the 2026 Energy Balancing Account</i>\n\n
  Source: https://psc.utah.gov/
 LOCATION:Heber M. Wells Building\, 160 E 300 S\, Room 403\, Salt Lake City
+ \, UT 84111
+PRIORITY:5
+URL:https://psc.utah.gov/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[UT] Hearing (25-035-47\, 2026 Inter-Jurisdictional Cost Allocatio
+ n Protocol)
+DTSTART:20270127T160000Z
+DTEND:20270128T000000Z
+DTSTAMP:20261202T072041Z
+UID:cd444beddc627bb26313@psc-calendar
+CATEGORIES:UT,Evidentiary Hearing
+DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
+ iary Hearing\nDocket: 25-035-47\n\n<a href="https://psc.utah.gov/2025/08/0
+ 6/docket-no-25-035-47/">Docket No. 25-035-47</a> - <i>Application of Rocky
+  Mountain Power for Approval of the 2026 Inter-Jurisdictional Cost Allocat
+ ion Protocol</i>\n\nSource: https://psc.utah.gov/
+LOCATION:Heber M. Wells Building\, 160 E 300 S\, Rm. 403\, Salt Lake City
  \, UT 84111
 PRIORITY:5
 URL:https://psc.utah.gov/

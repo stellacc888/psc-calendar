@@ -10,10 +10,52 @@ X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 SUMMARY:[MO] Agenda Meeting ( Room 310 and via WebEx)
-DTSTART;TZID=America/Chicago:20261118T110000
-DTEND;TZID=America/Chicago:20261118T130000
-DTSTAMP:20261130T225901Z
-UID:7f5dc037f8d7ce6ee996@psc-calendar
+DTSTART;TZID=America/Chicago:20261202T110000
+DTEND;TZID=America/Chicago:20261202T130000
+DTSTAMP:20261202T072041Z
+UID:8886972d83ce960038df@psc-calendar
+CATEGORIES:MO,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Missouri Public Service Commission (MO)\nType: Ope
+ n Meeting / Commission Meeting\n\nAdj 11:00am Agenda Meeting ( Room 310 an
+ d via WebEx )\n\nSource: https://psc.mo.gov/Calendars.aspx?Selected=Hearin
+ gs
+PRIORITY:5
+URL:https://psc.mo.gov/Calendars.aspx?Selected=Hearings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MO] Public Meeting with SPP ( Hearing Room 310 and via WebEx)
+DTSTART;TZID=America/Chicago:20261202T130000
+DTEND;TZID=America/Chicago:20261202T150000
+DTSTAMP:20261202T072041Z
+UID:81a19c1259ab8e5360e7@psc-calendar
+CATEGORIES:MO,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Missouri Public Service Commission (MO)\nType: Ope
+ n Meeting / Commission Meeting\n\nAdj 1:00pm Public Meeting with SPP ( Hea
+ ring Room 310 and via WebEx )\n\nSource: https://psc.mo.gov/Calendars.aspx
+ ?Selected=Hearings
+PRIORITY:5
+URL:https://psc.mo.gov/Calendars.aspx?Selected=Hearings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MO] Public Meeting with MISO ( Hearing Room 310 and via WebEx)
+DTSTART;TZID=America/Chicago:20261209T090000
+DTEND;TZID=America/Chicago:20261209T110000
+DTSTAMP:20261202T072041Z
+UID:ddb16998af614a74dbdb@psc-calendar
+CATEGORIES:MO,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Missouri Public Service Commission (MO)\nType: Ope
+ n Meeting / Commission Meeting\n\nAdj 9:00am Public Meeting with MISO ( He
+ aring Room 310 and via WebEx )\n\nSource: https://psc.mo.gov/Calendars.asp
+ x?Selected=Hearings
+PRIORITY:5
+URL:https://psc.mo.gov/Calendars.aspx?Selected=Hearings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MO] Agenda Meeting ( Room 310 and via WebEx)
+DTSTART;TZID=America/Chicago:20261209T110000
+DTEND;TZID=America/Chicago:20261209T130000
+DTSTAMP:20261202T072041Z
+UID:a001d510fcaa72baea7a@psc-calendar
 CATEGORIES:MO,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Missouri Public Service Commission (MO)\nType: Ope
  n Meeting / Commission Meeting\n\nAdj 11:00am Agenda Meeting ( Room 310 an
