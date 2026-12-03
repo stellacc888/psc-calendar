@@ -13,7 +13,7 @@ SUMMARY:[FL] Docket 20260026: Application for rate increase by Florida Cit
  y Gas
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261202T072041Z
+DTSTAMP:20261203T120552Z
 UID:9f0f298487afc2474001@psc-calendar
 CATEGORIES:FL,Evidentiary Hearing
 DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
@@ -26,26 +26,30 @@ PRIORITY:5
 URL:https://www.floridapsc.com/watch-archive-psc-events
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[FL] Hearing: 20260143-EI — Petition for determination of need f
- or Avon Park to Vandolah transmission line in Highlands and Hardee Countie
- s\, by Duke Energy Florida\, LLC
-DTSTART;TZID=America/New_York:20261202T090000
-DTEND;TZID=America/New_York:20261202T110000
-DTSTAMP:20261202T072041Z
-UID:bcb2dfd0cd3fd2a010c5@psc-calendar
+SUMMARY:[FL] Docket 20260143: Petition for determination of need for Avon 
+ Park to Vandolah transmission line in Highlands and Hardee Counties\, by D
+ uke Energy Florida\, LLC
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+DTSTAMP:20261203T120552Z
+UID:528cf4af2b9ad63bef04@psc-calendar
 CATEGORIES:FL,Evidentiary Hearing
 DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
- entiary Hearing\nDocket: 20260143\, 20260143-EI\n\nSource: https://psc-fl.
- granicus.com/AgendaViewer.php?view_id=2&event_id=2925
+ entiary Hearing\nDocket: 20260143\n\nWednesday\, December 02\, 2026 Event 
+ type: Hearing Time : 09:30 AM Location: E 148 - Tallahassee | | | Docket N
+ o : 20260143 \; Title: Petition for determination of need for Avon Park to
+  Vandolah transmission line in Highlands and Hardee Counties\, by Duke Ene
+ rgy Florida\, LLC. | All Commissioners\n\nSource: https://www.floridapsc.c
+ om/watch-archive-psc-events
 PRIORITY:5
-URL:https://psc-fl.granicus.com/AgendaViewer.php?view_id=2&event_id=2925
+URL:https://www.floridapsc.com/watch-archive-psc-events
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[FL] Docket 20260026: Application for rate increase by Florida Cit
  y Gas
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261202T072041Z
+DTSTAMP:20261203T120552Z
 UID:6bafc75508618e71d0e7@psc-calendar
 CATEGORIES:FL,Evidentiary Hearing
 DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
@@ -63,7 +67,7 @@ SUMMARY:[FL] Docket 20260143: Petition for determination of need for Avon
  uke Energy Florida\, LLC
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261202T072041Z
+DTSTAMP:20261203T120552Z
 UID:bb1fdfa38aa5df1a01b1@psc-calendar
 CATEGORIES:FL,Evidentiary Hearing
 DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
@@ -81,7 +85,7 @@ BEGIN:VEVENT
 SUMMARY:[FL] Friday\, December 25\, 2026 HOLIDAY: Christmas Day
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261202T072041Z
+DTSTAMP:20261203T120552Z
 UID:7e3b9c42ccced801e948@psc-calendar
 CATEGORIES:FL,Evidentiary Hearing
 DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid

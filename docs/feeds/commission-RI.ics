@@ -10,34 +10,32 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[RI] PUC - Notice of Open Meeting - Monday November 30\, 2026 at 2
- :30pm at the PUC Hearing Room A\, 89 Jefferson Blvd\, Warwick\, Rhode Isla
- nd
-DTSTART;TZID=America/New_York:20261130T143000
-DTEND;TZID=America/New_York:20261130T163000
-DTSTAMP:20261202T072041Z
-UID:481ad7d44c2589fa8c82@psc-calendar
-CATEGORIES:RI,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: Rhode Island Public Utilities Commission (RI)\nTyp
- e: Open Meeting / Commission Meeting\n\nSource: https://ripuc.ri.gov/sites
- /g/files/xkgbur841/files/2026-11/Open%20Meeting%20Notice%2011-30-2026%20Fi
- nal%20-%20Amended.pdf
-PRIORITY:5
-URL:https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2026-11/Open%20Meet
- ing%20Notice%2011-30-2026%20Final%20-%20Amended.pdf
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[RI] Friday December 11\, 2026 at 9:30 a.m. at the PUC Hearing Roo
  m A\, 89 Jefferson Blvd\, Warwick\, Rhode Island
 DTSTART;TZID=America/New_York:20261211T093000
 DTEND;TZID=America/New_York:20261211T113000
-DTSTAMP:20261202T072041Z
+DTSTAMP:20261203T120552Z
 UID:0b1881af819647803ea3@psc-calendar
 CATEGORIES:RI,Evidentiary Hearing
 DESCRIPTION:Commission: Rhode Island Public Utilities Commission (RI)\nTyp
  e: Evidentiary Hearing\n\n- Friday December 11\, 2026 at 9:30 a.m. at the 
  PUC Hearing Room A\, 89 Jefferson Blvd\, Warwick\, Rhode Island\n\nSource:
   https://ripuc.ri.gov/events-and-actions/public-hearings
+PRIORITY:5
+URL:https://ripuc.ri.gov/events-and-actions/public-hearings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RI] Commencing Tuesday December 15\, 2026 at 9:30 a.m. at the PUC
+  Hearing Room A\, 89 Jefferson Blvd\, Warwick\, Rhode Island
+DTSTART;TZID=America/New_York:20261215T093000
+DTEND;TZID=America/New_York:20261215T113000
+DTSTAMP:20261203T120552Z
+UID:46cc4301c79a160b6e1b@psc-calendar
+CATEGORIES:RI,Evidentiary Hearing
+DESCRIPTION:Commission: Rhode Island Public Utilities Commission (RI)\nTyp
+ e: Evidentiary Hearing\n\n- Commencing Tuesday December 15\, 2026 at 9:30 
+ a.m. at the PUC Hearing Room A\, 89 Jefferson Blvd\, Warwick\, Rhode Islan
+ d\n\nSource: https://ripuc.ri.gov/events-and-actions/public-hearings
 PRIORITY:5
 URL:https://ripuc.ri.gov/events-and-actions/public-hearings
 END:VEVENT

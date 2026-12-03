@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:[SC] Commission Business Meeting
 DTSTART;TZID=America/New_York:20261203T110000
 DTEND;TZID=America/New_York:20261203T130000
-DTSTAMP:20261202T072041Z
+DTSTAMP:20261203T120552Z
 UID:3e00fc7c3e253efef6c9@psc-calendar
 CATEGORIES:SC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: South Carolina Public Service Commission (SC)\nTyp
@@ -22,5 +22,20 @@ DESCRIPTION:Commission: South Carolina Public Service Commission (SC)\nTyp
  ice-commission\n\nSource: https://dms.psc.sc.gov/Web/Calendar/Detail/85018
 PRIORITY:5
 URL:https://dms.psc.sc.gov/Web/Calendar/Detail/85018
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Commission Business Meeting
+DTSTART;TZID=America/New_York:20261210T110000
+DTEND;TZID=America/New_York:20261210T130000
+DTSTAMP:20261203T120552Z
+UID:8207a792bbecf089124e@psc-calendar
+CATEGORIES:SC,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: South Carolina Public Service Commission (SC)\nTyp
+ e: Open Meeting / Commission Meeting\n\n12/10/2026 11:00 AM Scheduled | N/
+ A | Commission Business Meeting Url: https://www.scetv.org/live/public-ser
+ vice-commission\n\nSource: https://dms.psc.sc.gov/Web/Calendar/Detail/8501
+ 9
+PRIORITY:5
+URL:https://dms.psc.sc.gov/Web/Calendar/Detail/85019
 END:VEVENT
 END:VCALENDAR
