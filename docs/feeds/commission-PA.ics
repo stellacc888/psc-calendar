@@ -9,160 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[PA] View 2026-2027 Meeting Schedule (PDF): December 03\, 2026
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261203T120552Z
-UID:dda60b63364ad6b043fa@psc-calendar
-CATEGORIES:PA,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
-  Open Meeting / Commission Meeting\n\nDecember 03\, 2026 | Agenda |\n\nSou
- rce: https://www.puc.pa.gov/documents/public-meeting/1224/pm120326.pdf
-PRIORITY:5
-URL:https://www.puc.pa.gov/documents/public-meeting/1224/pm120326.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[PA] Docket Number C-2026-3060483 Location Piatt Place 301 5th Ave
- nue\, Suite 220 Pittsburgh PA 15222 Room: ms teams / virtual Copy Delivery
-  (Original & 1 copy/e-File) (Regular Delivery/21days) Judges: Lindsay Cowe
- n
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261203T120552Z
-UID:f1045d4eaf7fc6845848@psc-calendar
-CATEGORIES:PA,Evidentiary Hearing
-DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
-  Evidentiary Hearing\n\nDecember 03\, 2026 Docket Number C-2026-3060483 Lo
- cation Piatt Place 301 5th Avenue\, Suite 220 Pittsburgh PA 15222 Room: ms
-  teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deliver
- y/21days) Judges: Lindsay Cowen\n\nSource: https://www.puc.pa.gov/about-th
- e-puc/public-meetings-hearings/
-PRIORITY:5
-URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[PA] Docket Number C-2026-3064473 Location Piatt Place 301 5th Ave
- nue\, Suite 220 Pittsburgh PA 15222 Room: ms teams / virtual Copy Delivery
-  (Original & 1 copy/e-File) (Regular Delivery/21days) Judges: Ann Quimby
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261203T120552Z
-UID:146d501df4af847cc9e4@psc-calendar
-CATEGORIES:PA,Evidentiary Hearing
-DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
-  Evidentiary Hearing\n\nDecember 03\, 2026 Docket Number C-2026-3064473 Lo
- cation Piatt Place 301 5th Avenue\, Suite 220 Pittsburgh PA 15222 Room: ms
-  teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deliver
- y/21days) Judges: Ann Quimby\n\nSource: https://www.puc.pa.gov/about-the-p
- uc/public-meetings-hearings/
-PRIORITY:5
-URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[PA] Docket Number C-2026-3062016 Location 801 Market Street 4th F
- loor Philadelphia PA 19107 Room: ms teams / virtual Copy Delivery (Origina
- l & 1 copy/e-File) (Regular Delivery/21 days) Judges: Barbara Shadie Nause
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261203T120552Z
-UID:d5f6d2411e3578da82dd@psc-calendar
-CATEGORIES:PA,Evidentiary Hearing
-DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
-  Evidentiary Hearing\n\nDecember 03\, 2026 Docket Number C-2026-3062016 Lo
- cation 801 Market Street 4th Floor Philadelphia PA 19107 Room: ms teams / 
- virtual Copy Delivery (Original & 1 copy/e-File) (Regular Delivery/21 days
- ) Judges: Barbara Shadie Nause\n\nSource: https://www.puc.pa.gov/about-the
- -puc/public-meetings-hearings/
-PRIORITY:5
-URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[PA] Docket Number C-2026-3065133 Location Judge Chambers 400 Nort
- h Street 2nd Floor Harrisburg PA 17120 Room: ms teams / virtual Copy Deliv
- ery (Original & 1 copy/e-File) (Regular Delivery/21 days) Judges: William 
- E. Angle
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261203T120552Z
-UID:c386dd94a842571d58e3@psc-calendar
-CATEGORIES:PA,Evidentiary Hearing
-DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
-  Evidentiary Hearing\n\nDecember 03\, 2026 Docket Number C-2026-3065133 Lo
- cation Judge Chambers 400 North Street 2nd Floor Harrisburg PA 17120 Room:
-  ms teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deli
- very/21 days) Judges: William E. Angle\n\nSource: https://www.puc.pa.gov/a
- bout-the-puc/public-meetings-hearings/
-PRIORITY:5
-URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[PA] Docket Number F-2026-3065140 Location Judge Chambers 400 Nort
- h Street 2nd Floor Harrisburg PA 17120 Room: ms teams / virtual Copy Deliv
- ery (Original & 1 copy/e-File) (Regular Delivery/21 days) Judges: M. Jacki
- e Gross
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261203T120552Z
-UID:8948cc14a8fb773a76fe@psc-calendar
-CATEGORIES:PA,Evidentiary Hearing
-DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
-  Evidentiary Hearing\n\nDecember 03\, 2026 Docket Number F-2026-3065140 Lo
- cation Judge Chambers 400 North Street 2nd Floor Harrisburg PA 17120 Room:
-  ms teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deli
- very/21 days) Judges: M. Jackie Gross\n\nSource: https://www.puc.pa.gov/ab
- out-the-puc/public-meetings-hearings/
-PRIORITY:5
-URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[PA] Docket Number C-2026-3060289 Location Judge Chambers 400 Nort
- h Street 2nd Floor Harrisburg PA 17120 Room: ms teams / virtual Copy Deliv
- ery (Original & 1 copy/e-File) (Regular Delivery/21 days) Judges: Chad All
- ensworth
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-DTSTAMP:20261203T120552Z
-UID:a493eaf3ad06923bef0d@psc-calendar
-CATEGORIES:PA,Evidentiary Hearing
-DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
-  Evidentiary Hearing\n\nDecember 03\, 2026 Docket Number C-2026-3060289 Lo
- cation Judge Chambers 400 North Street 2nd Floor Harrisburg PA 17120 Room:
-  ms teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deli
- very/21 days) Judges: Chad Allensworth\n\nSource: https://www.puc.pa.gov/a
- bout-the-puc/public-meetings-hearings/
-PRIORITY:5
-URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[PA] Docket Number C-2026-3060946 Location Judge Chambers 400 Nort
- h Street 2nd Floor Harrisburg PA 17120 Room: ms teams / virtual Copy Deliv
- ery (Original & 1 copy/e-File) (Regular Delivery/21 days) Judges: Teri-Lee
-  Rhoades
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261203T120552Z
-UID:fb07c12871d157ac474c@psc-calendar
-CATEGORIES:PA,Evidentiary Hearing
-DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
-  Evidentiary Hearing\n\nDecember 04\, 2026 Docket Number C-2026-3060946 Lo
- cation Judge Chambers 400 North Street 2nd Floor Harrisburg PA 17120 Room:
-  ms teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deli
- very/21 days) Judges: Teri-Lee Rhoades\n\nSource: https://www.puc.pa.gov/a
- bout-the-puc/public-meetings-hearings/
-PRIORITY:5
-URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[PA] Docket Number C-2026-3064173 Location 801 Market Street 4th F
+SUMMARY:[PA] Docket Number C-2026-3062105 Location 801 Market Street 4th F
  loor Philadelphia PA 19107 Room: ms teams / virtual Copy Delivery (Origina
  l & 1 copy/e-File) (Regular Delivery/21days) Judges: Barbara Shadie Nause
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261203T120552Z
-UID:db534d2279cf075170e2@psc-calendar
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+DTSTAMP:20261204T183134Z
+UID:d5d6658238dfe73f3aa8@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
-  Evidentiary Hearing\n\nDecember 04\, 2026 Docket Number C-2026-3064173 Lo
+  Evidentiary Hearing\n\nDecember 07\, 2026 Docket Number C-2026-3062105 Lo
  cation 801 Market Street 4th Floor Philadelphia PA 19107 Room: ms teams / 
  virtual Copy Delivery (Original & 1 copy/e-File) (Regular Delivery/21days)
   Judges: Barbara Shadie Nause\n\nSource: https://www.puc.pa.gov/about-the-
@@ -171,16 +27,163 @@ PRIORITY:5
 URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PA] Docket Number C-2026-3064685 Location 801 Market Street 4th F
- loor Philadelphia PA 19107 Room: ms teams / virtual Copy Delivery (Origina
- l & 1 copy/e-File) (Regular Delivery/21days) Judges: Eranda Vero
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261203T120552Z
-UID:b3e3ee0c4b5b64661ba1@psc-calendar
+SUMMARY:[PA] *Please begin with last page from *
+DTSTART;TZID=America/New_York:20261207T130000
+DTEND;TZID=America/New_York:20261207T150000
+DTSTAMP:20261204T183134Z
+UID:15cd0836f6087b0d81b8@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
-  Evidentiary Hearing\n\nDecember 04\, 2026 Docket Number C-2026-3064685 Lo
+  Evidentiary Hearing\n\n*Please begin with last page from 12/7/2026 at 1:0
+ 0 pm*\n\nSource: https://www.puc.pa.gov/about-the-puc/public-meetings-hear
+ ings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number R-2026-3064271 Location Piatt Place 301 5th Ave
+ nue\, Suite 220 Pittsburgh PA 15222 Room: ms teams / virtual Copy Delivery
+  (Original & 1 copy/e-File) (Expedited Delivery/3 days) Judges: Emily DeVo
+ e
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261204T183134Z
+UID:62b911a261bee718fbc0@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 08\, 2026 Docket Number R-2026-3064271 Lo
+ cation Piatt Place 301 5th Avenue\, Suite 220 Pittsburgh PA 15222 Room: ms
+  teams / virtual Copy Delivery (Original & 1 copy/e-File) (Expedited Deliv
+ ery/3 days) Judges: Emily DeVoe\n\nSource: https://www.puc.pa.gov/about-th
+ e-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number R-2026-3064275 Location Piatt Place 301 5th Ave
+ nue\, Suite 220 Pittsburgh PA 15222 Room: ms teams / virtual Copy Delivery
+  (Original & 1 copy/e-File) (Expedited Delivery/3 days) Judges: Emily DeVo
+ e
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261204T183134Z
+UID:cc8b4cda792c11c4c1e6@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 08\, 2026 Docket Number R-2026-3064275 Lo
+ cation Piatt Place 301 5th Avenue\, Suite 220 Pittsburgh PA 15222 Room: ms
+  teams / virtual Copy Delivery (Original & 1 copy/e-File) (Expedited Deliv
+ ery/3 days) Judges: Emily DeVoe\n\nSource: https://www.puc.pa.gov/about-th
+ e-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3065254 Location Piatt Place 301 5th Ave
+ nue\, Suite 220 Pittsburgh PA 15222 Room: ms teams / virtual Copy Delivery
+  (Original & 1 copy/e-File) (Regular Delivery/21 days) Judges: Mark A Hoye
+ r
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261204T183134Z
+UID:13f4db5d8e2930091f74@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 08\, 2026 Docket Number C-2026-3065254 Lo
+ cation Piatt Place 301 5th Avenue\, Suite 220 Pittsburgh PA 15222 Room: ms
+  teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deliver
+ y/21 days) Judges: Mark A Hoyer\n\nSource: https://www.puc.pa.gov/about-th
+ e-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3063003 Location Piatt Place 301 5th Ave
+ nue\, Suite 220 Pittsburgh PA 15222 Room: ms teams / virtual Copy Delivery
+  (Original & 1 copy/e-File) (Regular Delivery/21 days) Judges: Lindsay Cow
+ en
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261204T183134Z
+UID:480d6f35bc49460bf73c@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 08\, 2026 Docket Number C-2026-3063003 Lo
+ cation Piatt Place 301 5th Avenue\, Suite 220 Pittsburgh PA 15222 Room: ms
+  teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deliver
+ y/21 days) Judges: Lindsay Cowen\n\nSource: https://www.puc.pa.gov/about-t
+ he-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3063843 Location Judge Chambers 400 Nort
+ h Street 2nd Floor Harrisburg PA 17120 Room: ms teams / virtual Copy Deliv
+ ery (Original & 1 copy/e-File) (Regular Delivery/21days) Judges: M. Jackie
+  Gross
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261204T183134Z
+UID:09a45795ac75245dfeed@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 08\, 2026 Docket Number C-2026-3063843 Lo
+ cation Judge Chambers 400 North Street 2nd Floor Harrisburg PA 17120 Room:
+  ms teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deli
+ very/21days) Judges: M. Jackie Gross\n\nSource: https://www.puc.pa.gov/abo
+ ut-the-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3062648 Location Judge Chambers 400 Nort
+ h Street 2nd Floor Harrisburg PA 17120 Room: ms teams / virtual Copy Deliv
+ ery (Original & 1 copy/e-File) (Regular Delivery/21days) Judges: Charece Z
+  Collins
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261204T183134Z
+UID:976ba469c0a3db8dec6a@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 08\, 2026 Docket Number C-2026-3062648 Lo
+ cation Judge Chambers 400 North Street 2nd Floor Harrisburg PA 17120 Room:
+  ms teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deli
+ very/21days) Judges: Charece Z Collins\n\nSource: https://www.puc.pa.gov/a
+ bout-the-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2018-3001474 Location Judge Chambers 400 Nort
+ h Street 2nd Floor Harrisburg PA 17120 Room: ms teams / virtual Copy Deliv
+ ery (Original & 1 copy/e-File) (Regular Delivery/21days) Judges: Chad Alle
+ nsworth
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261204T183134Z
+UID:b04b90d6fa7b41a60e09@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 08\, 2026 Docket Number C-2018-3001474 Lo
+ cation Judge Chambers 400 North Street 2nd Floor Harrisburg PA 17120 Room:
+  ms teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deli
+ very/21days) Judges: Chad Allensworth\n\nSource: https://www.puc.pa.gov/ab
+ out-the-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3064436 Location 801 Market Street 4th F
+ loor Philadelphia PA 19107 Room: ms teams / virtual Copy Delivery (Origina
+ l & 1 copy/e-File) (Regular Delivery/21days) Judges: Eranda Vero
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261204T183134Z
+UID:add5e7769ee73be82a9b@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 08\, 2026 Docket Number C-2026-3064436 Lo
  cation 801 Market Street 4th Floor Philadelphia PA 19107 Room: ms teams / 
  virtual Copy Delivery (Original & 1 copy/e-File) (Regular Delivery/21days)
   Judges: Eranda Vero\n\nSource: https://www.puc.pa.gov/about-the-puc/publi
@@ -189,16 +192,128 @@ PRIORITY:5
 URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PA] Docket Number C-2026-3061614 Location 801 Market Street 4th F
+SUMMARY:[PA] Docket Number F-2026-3064965 Location 801 Market Street 4th F
  loor Philadelphia PA 19107 Room: ms teams / virtual Copy Delivery (Origina
- l & 1 copy/e-File) (Regular Delivery/21days) Judges: F Joseph Brady
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261203T120552Z
-UID:49e50efa2cf7e2f83448@psc-calendar
+ l & 1 copy/e-File) (Regular Delivery/21days) Judges: Barbara Shadie Nause
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+DTSTAMP:20261204T183134Z
+UID:57a9eb8b4f14c61bf449@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
-  Evidentiary Hearing\n\nDecember 04\, 2026 Docket Number C-2026-3061614 Lo
+  Evidentiary Hearing\n\nDecember 08\, 2026 Docket Number F-2026-3064965 Lo
+ cation 801 Market Street 4th Floor Philadelphia PA 19107 Room: ms teams / 
+ virtual Copy Delivery (Original & 1 copy/e-File) (Regular Delivery/21days)
+  Judges: Barbara Shadie Nause\n\nSource: https://www.puc.pa.gov/about-the-
+ puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3063947 Location Judge Chambers 400 Nort
+ h Street 2nd Floor Harrisburg PA 17120 Room: ms teams / virtual Copy Deliv
+ ery (Original & 1 copy/e-File) (Regular Delivery/21days) Judges: Erin Gann
+ on
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261204T183134Z
+UID:1e84883910a343056030@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 09\, 2026 Docket Number C-2026-3063947 Lo
+ cation Judge Chambers 400 North Street 2nd Floor Harrisburg PA 17120 Room:
+  ms teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deli
+ very/21days) Judges: Erin Gannon\n\nSource: https://www.puc.pa.gov/about-t
+ he-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3064126 Location Judge Chambers 400 Nort
+ h Street 2nd Floor Harrisburg PA 17120 Room: ms teams / virtual Copy Deliv
+ ery (Original & 1 copy/e-File) (Regular Delivery/21days) Judges: M. Jackie
+  Gross
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261204T183134Z
+UID:4edb49aafc42af2b4092@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 09\, 2026 Docket Number C-2026-3064126 Lo
+ cation Judge Chambers 400 North Street 2nd Floor Harrisburg PA 17120 Room:
+  ms teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deli
+ very/21days) Judges: M. Jackie Gross\n\nSource: https://www.puc.pa.gov/abo
+ ut-the-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number F-2026-3064828 Location Judge Chambers 400 Nort
+ h Street 2nd Floor Harrisburg PA 17120 Room: ms teams / virtual Copy Deliv
+ ery (Original & 1 copy/e-File) (Regular Delivery/21days) Judges: Steven K 
+ Haas
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261204T183134Z
+UID:8697fa5afb6aa55a5b2e@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 09\, 2026 Docket Number F-2026-3064828 Lo
+ cation Judge Chambers 400 North Street 2nd Floor Harrisburg PA 17120 Room:
+  ms teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deli
+ very/21days) Judges: Steven K Haas\n\nSource: https://www.puc.pa.gov/about
+ -the-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3064191 Location Judge Chambers 400 Nort
+ h Street 2nd Floor Harrisburg PA 17120 Room: ms teams / virtual Copy Deliv
+ ery (Original & 1 copy/e-File) (Regular Delivery/21days) Judges: Emily A F
+ arren
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261204T183134Z
+UID:1925ac9afc00fdc9aa0b@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 09\, 2026 Docket Number C-2026-3064191 Lo
+ cation Judge Chambers 400 North Street 2nd Floor Harrisburg PA 17120 Room:
+  ms teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deli
+ very/21days) Judges: Emily A Farren\n\nSource: https://www.puc.pa.gov/abou
+ t-the-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3061670 Location 801 Market Street 4th F
+ loor Philadelphia PA 19107 Room: ms teams / virtual Copy Delivery (Origina
+ l & 1 copy/e-File) (Regular Delivery/21days) Judges: Barbara Shadie Nause
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261204T183134Z
+UID:f3e34f570da12a86c887@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 09\, 2026 Docket Number C-2026-3061670 Lo
+ cation 801 Market Street 4th Floor Philadelphia PA 19107 Room: ms teams / 
+ virtual Copy Delivery (Original & 1 copy/e-File) (Regular Delivery/21days)
+  Judges: Barbara Shadie Nause\n\nSource: https://www.puc.pa.gov/about-the-
+ puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3064066 Location 801 Market Street 4th F
+ loor Philadelphia PA 19107 Room: ms teams / virtual Copy Delivery (Origina
+ l & 1 copy/e-File) (Regular Delivery/21days) Judges: F Joseph Brady
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261204T183134Z
+UID:90950dedb118f0e9fb13@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 09\, 2026 Docket Number C-2026-3064066 Lo
  cation 801 Market Street 4th Floor Philadelphia PA 19107 Room: ms teams / 
  virtual Copy Delivery (Original & 1 copy/e-File) (Regular Delivery/21days)
   Judges: F Joseph Brady\n\nSource: https://www.puc.pa.gov/about-the-puc/pu
@@ -207,21 +322,168 @@ PRIORITY:5
 URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[PA] Docket Number C-2026-3063695 Location Piatt Place 301 5th Ave
- nue\, Suite 220 Pittsburgh PA 15222 Room: ms teams / virtual Copy Delivery
-  (Original & 1 copy/e-File) (Regular Delivery/21days) Judges: Lindsay Cowe
- n
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-DTSTAMP:20261203T120552Z
-UID:56c4ec9a354d44ed5894@psc-calendar
+SUMMARY:[PA] Docket Number C-2026-3065054 Location 801 Market Street 4th F
+ loor Philadelphia PA 19107 Room: ms teams / virtual Copy Delivery (Origina
+ l & 1 copy/e-File) (Regular Delivery/21days) Judges: Eranda Vero
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261204T183134Z
+UID:acbf76d130a36ee35552@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
-  Evidentiary Hearing\n\nDecember 04\, 2026 Docket Number C-2026-3063695 Lo
+  Evidentiary Hearing\n\nDecember 09\, 2026 Docket Number C-2026-3065054 Lo
+ cation 801 Market Street 4th Floor Philadelphia PA 19107 Room: ms teams / 
+ virtual Copy Delivery (Original & 1 copy/e-File) (Regular Delivery/21days)
+  Judges: Eranda Vero\n\nSource: https://www.puc.pa.gov/about-the-puc/publi
+ c-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number R-2026-3064265 Location Piatt Place 301 5th Ave
+ nue\, Suite 220 Pittsburgh PA 15222 Room: ms teams / virtual Copy Delivery
+  (Original & 1 copy/e-File) (Regular Delivery/21 days) Judges: Lindsay Cow
+ en Mark Hoyer
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261204T183134Z
+UID:10c65a9d4a451305d5a9@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 09\, 2026 Docket Number R-2026-3064265 Lo
  cation Piatt Place 301 5th Avenue\, Suite 220 Pittsburgh PA 15222 Room: ms
   teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deliver
- y/21days) Judges: Lindsay Cowen\n\nSource: https://www.puc.pa.gov/about-th
- e-puc/public-meetings-hearings/
+ y/21 days) Judges: Lindsay Cowen Mark Hoyer\n\nSource: https://www.puc.pa.
+ gov/about-the-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3062665 Location Piatt Place 301 5th Ave
+ nue\, Suite 220 Pittsburgh PA 15222 Room: ms teams / virtual Copy Delivery
+  (Original & 1 copy/e-File) (Regular Delivery/21 days) Judges: Lindsay Cow
+ en
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DTSTAMP:20261204T183134Z
+UID:16f7c978f8bd6cb6e25a@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 10\, 2026 Docket Number C-2026-3062665 Lo
+ cation Piatt Place 301 5th Avenue\, Suite 220 Pittsburgh PA 15222 Room: ms
+  teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deliver
+ y/21 days) Judges: Lindsay Cowen\n\nSource: https://www.puc.pa.gov/about-t
+ he-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3063728 Location Piatt Place 301 5th Ave
+ nue\, Suite 220 Pittsburgh PA 15222 Room: ms teams / virtual Copy Delivery
+  (Original & 1 copy/e-File) (Regular Delivery/21 days) Judges: Emily DeVoe
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DTSTAMP:20261204T183134Z
+UID:b90cfd1351c8dd42546b@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 10\, 2026 Docket Number C-2026-3063728 Lo
+ cation Piatt Place 301 5th Avenue\, Suite 220 Pittsburgh PA 15222 Room: ms
+  teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deliver
+ y/21 days) Judges: Emily DeVoe\n\nSource: https://www.puc.pa.gov/about-the
+ -puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3064433 Location 801 Market Street 4th F
+ loor Philadelphia PA 19107 Room: ms teams / virtual Copy Delivery (Origina
+ l & 1 copy/e-File) (Regular Delivery/21days) Judges: Eranda Vero
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DTSTAMP:20261204T183134Z
+UID:2b4e6dea28520784f555@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 10\, 2026 Docket Number C-2026-3064433 Lo
+ cation 801 Market Street 4th Floor Philadelphia PA 19107 Room: ms teams / 
+ virtual Copy Delivery (Original & 1 copy/e-File) (Regular Delivery/21days)
+  Judges: Eranda Vero\n\nSource: https://www.puc.pa.gov/about-the-puc/publi
+ c-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3063921 Location 801 Market Street 4th F
+ loor Philadelphia PA 19107 Room: ms teams / virtual Copy Delivery (Origina
+ l & 1 copy/e-File) (Regular Delivery/21days) Judges: Alphonso Arnold III
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DTSTAMP:20261204T183134Z
+UID:a6e0088d3cd6ade27add@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 10\, 2026 Docket Number C-2026-3063921 Lo
+ cation 801 Market Street 4th Floor Philadelphia PA 19107 Room: ms teams / 
+ virtual Copy Delivery (Original & 1 copy/e-File) (Regular Delivery/21days)
+  Judges: Alphonso Arnold III\n\nSource: https://www.puc.pa.gov/about-the-p
+ uc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3063050 Location Judge Chambers 400 Nort
+ h Street 2nd Floor Harrisburg PA 17120 Room: ms teams / virtual Copy Deliv
+ ery (Original & 1 copy/e-File) (Regular Delivery/21days) Judges: Charece Z
+  Collins
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DTSTAMP:20261204T183134Z
+UID:95b5a144b274a6ea23c5@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 10\, 2026 Docket Number C-2026-3063050 Lo
+ cation Judge Chambers 400 North Street 2nd Floor Harrisburg PA 17120 Room:
+  ms teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deli
+ very/21days) Judges: Charece Z Collins\n\nSource: https://www.puc.pa.gov/a
+ bout-the-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number C-2026-3065178 Location Judge Chambers 400 Nort
+ h Street 2nd Floor Harrisburg PA 17120 Room: ms teams / virtual Copy Deliv
+ ery (Original & 1 copy/e-File) (Regular Delivery/21days) Judges: M. Jackie
+  Gross
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DTSTAMP:20261204T183134Z
+UID:7b1238110b7081859339@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 10\, 2026 Docket Number C-2026-3065178 Lo
+ cation Judge Chambers 400 North Street 2nd Floor Harrisburg PA 17120 Room:
+  ms teams / virtual Copy Delivery (Original & 1 copy/e-File) (Regular Deli
+ very/21days) Judges: M. Jackie Gross\n\nSource: https://www.puc.pa.gov/abo
+ ut-the-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Docket Number F-2026-3063800 Location 801 Market Street 4th F
+ loor Philadelphia PA 19107 Room: ms teams / virtual Copy Delivery (Origina
+ l & 1 copy/e-File) (Regular Delivery/21days) Judges: Alphonso Arnold III
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+DTSTAMP:20261204T183134Z
+UID:67c8759bda232c6dd127@psc-calendar
+CATEGORIES:PA,Evidentiary Hearing
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Evidentiary Hearing\n\nDecember 11\, 2026 Docket Number F-2026-3063800 Lo
+ cation 801 Market Street 4th Floor Philadelphia PA 19107 Room: ms teams / 
+ virtual Copy Delivery (Original & 1 copy/e-File) (Regular Delivery/21days)
+  Judges: Alphonso Arnold III\n\nSource: https://www.puc.pa.gov/about-the-p
+ uc/public-meetings-hearings/
 PRIORITY:5
 URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
 END:VEVENT
@@ -229,7 +491,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - December 17\, 2026
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:f0f1cc1d172805b1bb3a@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -243,7 +505,7 @@ SUMMARY:[PA] Next Public Meeting: Thursday\, December 17\, 2026 View 2026-
  2027 Meeting Schedule (PDF)
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:542504b1628ff36f9593@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -256,7 +518,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - January 14\, 2027
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:6aad46df23782fe6fdc7@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -269,7 +531,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - January 28\, 2027
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:2e6790e5e8a83e2d8a96@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -282,7 +544,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - February 18\, 2027
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:6110352327a6dbfc2371@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -295,7 +557,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - March 11\, 2027
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:0a8d9dfa3e6cf703070d@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -308,7 +570,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - March 25\, 2027
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:de0caed400205abebb82@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -321,7 +583,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - April 08\, 2027
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:8aec8392d9912aa10cff@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -334,7 +596,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - April 29\, 2027
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:99b99a1d37b6e0e8bb46@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -347,7 +609,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - May 13\, 2027
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:8c079dc058a54a15c2aa@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -360,7 +622,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - May 27\, 2027
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:73a1d433ec925dbad18d@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -373,7 +635,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - June 10\, 2027
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:8df765fb568ef153115f@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -386,7 +648,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - July 08\, 2027
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:50d67f32fa586ae5eb27@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -399,7 +661,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - July 29\, 2027
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:b7cd35ed57bb30b578c7@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -412,7 +674,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - August 19\, 2027
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:c1e5f551cdb819635eb9@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -425,11 +687,24 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - September 02\, 2027
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:e08a394dd6a061e36cdd@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
   Open Meeting / Commission Meeting\n\nSeptember 02\, 2027 | |\n\nSource: h
+ ttps://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+PRIORITY:5
+URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[PA] Public Meeting - September 30\, 2027
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+DTSTAMP:20261204T183134Z
+UID:3c16d90715980376eac5@psc-calendar
+CATEGORIES:PA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
+  Open Meeting / Commission Meeting\n\nSeptember 30\, 2027 | |\n\nSource: h
  ttps://www.puc.pa.gov/about-the-puc/public-meetings-hearings/
 PRIORITY:5
 URL:https://www.puc.pa.gov/about-the-puc/public-meetings-hearings/

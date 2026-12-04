@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[MN] PUC Agenda Meeting
 DTSTART;TZID=America/Chicago:20261124T103000
 DTEND;TZID=America/Chicago:20261124T123000
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:c68d9736a2c9a78a5bc7@psc-calendar
 CATEGORIES:MN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Minnesota Public Utilities Commission (MN)\nType: 
@@ -28,14 +28,14 @@ BEGIN:VEVENT
 SUMMARY:[MN] PUC Agenda Meeting
 DTSTART;TZID=America/Chicago:20261203T100000
 DTEND;TZID=America/Chicago:20261203T120000
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:7780430adf87295f5906@psc-calendar
 CATEGORIES:MN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Minnesota Public Utilities Commission (MN)\nType: 
  Open Meeting / Commission Meeting\n\nPUC Agenda Meeting | 12/3/2026 | | 10
- :00 AM | | Meeting details | Agenda | Not available | Not available | Not 
- available | Not available\n\nSource: https://minnesotapuc.legistar.com/Cal
- endar.aspx
+ :00 AM | | Meeting details | Agenda | Not available | Not available | Vide
+ o | Audio Download\n\nSource: https://minnesotapuc.legistar.com/Calendar.a
+ spx
 PRIORITY:5
 URL:https://minnesotapuc.legistar.com/Calendar.aspx
 END:VEVENT
@@ -43,7 +43,7 @@ BEGIN:VEVENT
 SUMMARY:[MN] PUC Agenda Meeting
 DTSTART;TZID=America/Chicago:20261210T100000
 DTEND;TZID=America/Chicago:20261210T120000
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:081c131c92059fa071bc@psc-calendar
 CATEGORIES:MN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Minnesota Public Utilities Commission (MN)\nType: 
@@ -58,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:[MN] PUC Agenda Meeting
 DTSTART;TZID=America/Chicago:20261217T100000
 DTEND;TZID=America/Chicago:20261217T120000
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:29be3f13ab80c31ab13f@psc-calendar
 CATEGORIES:MN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Minnesota Public Utilities Commission (MN)\nType: 
@@ -73,7 +73,7 @@ BEGIN:VEVENT
 SUMMARY:[MN] PUC Agenda Meeting
 DTSTART;TZID=America/Chicago:20261222T100000
 DTEND;TZID=America/Chicago:20261222T120000
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:2465a3ace12859fb6a0e@psc-calendar
 CATEGORIES:MN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Minnesota Public Utilities Commission (MN)\nType: 

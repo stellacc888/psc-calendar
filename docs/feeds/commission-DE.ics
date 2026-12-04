@@ -9,20 +9,21 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[DE] The Delaware Public Service Commission (“Commission”) wil
- l conduct a public evidentiary hearing concerning the above-captioned case
-  on Wednesday\, November 4\, 2026 at 1:00 PM. Please see the Public Notice
-  for more information
-DTSTART;TZID=America/New_York:20261104T130000
-DTEND;TZID=America/New_York:20261104T150000
-DTSTAMP:20261029T162905Z
-UID:a356a6d63918410923e4@psc-calendar
+SUMMARY:[DE] IN THE MATTER OF THE APPLICATION OF CHESAPEAKE UTILITIES CORP
+ ORATION FOR APPROVAL OF A CHANGE IN ITS ENVIRONMENTAL RIDER RATE “ER” 
+ TO BE EFFECTIVE DECEMBER 1\, 2026 (FILED OCTOBER 30\, 2026)-PSC DOCKET NO.
+  26-1100 An Evidentiary Hearing for the ER
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+DTSTAMP:20261204T183134Z
+UID:5e53d955cb177934fd03@psc-calendar
 CATEGORIES:DE,Evidentiary Hearing
 DESCRIPTION:Commission: Delaware Public Service Commission (DE)\nType: Evi
- dentiary Hearing\n\nSource: https://depsc.delaware.gov/wp-content/uploads/
- sites/54/2026/10/26-0391-Oct-14-2026.pdf
+ dentiary Hearing\nDocket: 26-1100\n\nSource: https://depsc.delaware.gov/wp
+ -content/uploads/sites/54/2026/12/26-1100-12032026-Public-Notice-Pages-Ord
+ er-No.-11149.pdf
 PRIORITY:5
-URL:https://depsc.delaware.gov/wp-content/uploads/sites/54/2026/10/26-0391
- -Oct-14-2026.pdf
+URL:https://depsc.delaware.gov/wp-content/uploads/sites/54/2026/12/26-1100
+ -12032026-Public-Notice-Pages-Order-No.-11149.pdf
 END:VEVENT
 END:VCALENDAR

@@ -9,10 +9,40 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
+SUMMARY:[NJ] Quarterly Public Meeting
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+DTSTAMP:20261204T183134Z
+UID:22699b2fbb22830a1cef@psc-calendar
+CATEGORIES:NJ,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: New Jersey Board of Public Utilities (NJ)\nType: O
+ pen Meeting / Commission Meeting\n\nQuarterly Public Meeting | Dec 3 | Dec
+  11 | Dec 18 |\n\nSource: https://www.nj.gov/bpu/pdf/publicnotice/Notice-Q
+ uarterly%20Meeting-26--December%2011%202026.pdf
+PRIORITY:5
+URL:https://www.nj.gov/bpu/pdf/publicnotice/Notice-Quarterly%20Meeting-26-
+ -December%2011%202026.pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NJ] Quarterly Public Meeting
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+DTSTAMP:20261204T183134Z
+UID:00dd6ab1bc4229f4c26d@psc-calendar
+CATEGORIES:NJ,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: New Jersey Board of Public Utilities (NJ)\nType: O
+ pen Meeting / Commission Meeting\n\nQuarterly Public Meeting | Dec 3 | Dec
+  11 | Dec 18 |\n\nSource: https://www.nj.gov/bpu/pdf/publicnotice/Notice-Q
+ uarterly%20Meeting-26--December%2011%202026.pdf
+PRIORITY:5
+URL:https://www.nj.gov/bpu/pdf/publicnotice/Notice-Quarterly%20Meeting-26-
+ -December%2011%202026.pdf
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NJ] Quarterly Meetings
 DTSTART;TZID=America/New_York:20261211T100000
 DTEND;TZID=America/New_York:20261211T120000
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:350e4a0e85f38f628f1d@psc-calendar
 CATEGORIES:NJ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New Jersey Board of Public Utilities (NJ)\nType: O
@@ -26,7 +56,7 @@ BEGIN:VEVENT
 SUMMARY:[NJ] Regular Board Agenda Meetings
 DTSTART;TZID=America/New_York:20261216T100000
 DTEND;TZID=America/New_York:20261216T120000
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:cdb17fe9796eee44c90d@psc-calendar
 CATEGORIES:NJ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New Jersey Board of Public Utilities (NJ)\nType: O

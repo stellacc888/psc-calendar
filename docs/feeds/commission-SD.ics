@@ -11,22 +11,9 @@ X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
 SUMMARY:[SD] Agenda of Commission Meeting
-DTSTART;VALUE=DATE:20261104
-DTEND;VALUE=DATE:20261105
-DTSTAMP:20261203T120552Z
-UID:3a1afbd319aa19c4350a@psc-calendar
-CATEGORIES:SD,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: South Dakota Public Utilities Commission (SD)\nTyp
- e: Open Meeting / Commission Meeting\n\nNovember 4\, 2026\, Agenda of Comm
- ission Meeting\n\nSource: https://puc.sd.gov/agendas/2026/1104.aspx
-PRIORITY:5
-URL:https://puc.sd.gov/agendas/2026/1104.aspx
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[SD] Agenda of Commission Meeting
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:41729818d35012c7cd92@psc-calendar
 CATEGORIES:SD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: South Dakota Public Utilities Commission (SD)\nTyp

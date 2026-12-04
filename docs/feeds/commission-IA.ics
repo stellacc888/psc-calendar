@@ -9,59 +9,11 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[IA] Docket No. PSA-2026-0001 | Open Meeting and Closed Session De
- liberation
-DTSTART:20261104T160000Z
-DTEND:20261104T170000Z
-DTSTAMP:20261203T120552Z
-UID:f1623f38c9a09186c92b@psc-calendar
-CATEGORIES:IA,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting
-  / Commission Meeting\nDocket: PSA-2026-0001\n\n<a href="https://docs.goog
- le.com/document/d/18krtlTELsBrdy4P_6QCImOLAUsclPs3RKTwYtLr5hJE/edit?usp=sh
- aring" target="_blank">Notice of Resolution &amp\; Public Meeting 11-4-26<
- /a><br><a href="https://drive.google.com/file/d/1NZwAYHZolJEHVvUbFGDJU6bL5
- qwGyc7E/view?usp=sharing" class="pastedDriveLink-0">Resolution PDF.pdf</a>
- <br>________________________<br><br>Join from PC\, Mac\, iPad\, or Android
- :<br><a href="https://iuc-iowa.zoom.us/j/85726265864?pwd=f0Kezr6pyPfThbPlk
- FaVSaYvoPfG3E.1" target="_blank"><u>https://iuc-iowa.zoom.us/j/85726265864
- ?pwd=f0Kezr6pyPfThbPlkFaVSaYvoPfG3E.1</u></a><br>Passcode:11\n\nSource: ht
- tps://iuc.iowa.gov/commission-activity/hearing-meeting-calendar
-LOCATION:Hearing Room\, Iowa Utilities Commission\, 1375 E Court Ave\, Des
-  Moines\, IA 50319\, USA
-PRIORITY:5
-URL:https://iuc.iowa.gov/commission-activity/hearing-meeting-calendar
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IA] Docket No. RPU-2023-0002 | Open Meeting and Closed Session De
- liberation
-DTSTART:20261104T170000Z
-DTEND:20261104T180000Z
-DTSTAMP:20261203T120552Z
-UID:5126bc5cfd7cffae20e1@psc-calendar
-CATEGORIES:IA,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting
-  / Commission Meeting\nDocket: RPU-2023-0002\n\nDocket No. RPU-2023-0002 O
- pen Meeting and Closed Session Deliberation<br><a href="https://docs.googl
- e.com/document/d/1kDLdfrLbrnPxEfRKG6nG-dQpUJRif5sbvCCo1E5UPC0/edit?usp=sha
- ring" target="_blank">Notice of Public Meeting 11-4-26 Docket No. RPU-2023
- -0002</a><br>________________________<br><br>Join from PC\, Mac\, iPad\, o
- r Android:<br><a href="https://iuc-iowa.zoom.us/j/82009989835?pwd=WIzXaduG
- xwHmzbh2nSeBRVueBcCuKw.1" target="_blank"><u>https://iuc-iowa.zoom.us/j/82
- 009989835?pwd=WIzXaduGxwHmzbh2nSeBRVueBcCuKw.1</u></a><br>Passcode:4488622
- 6<br><br>Phone one-tap:<br>+16469313860\,\,82009989835#\,\,\,\,*4\n\nSourc
- e: https://iuc.iowa.gov/commission-activity/hearing-meeting-calendar
-LOCATION:Hearing Room\, Iowa Utilities Commission\, 1375 E Court Ave\, Des
-  Moines\, IA 50319\, USA
-PRIORITY:5
-URL:https://iuc.iowa.gov/commission-activity/hearing-meeting-calendar
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[IA] Docket No. TF-2025-0047 | Open Meeting and Closed Session Del
  iberation
 DTSTART:20261117T220000Z
 DTEND:20261117T230000Z
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:20d4e4ceeb06a40f33b5@psc-calendar
 CATEGORIES:IA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting
@@ -81,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Docket No. GCU-2026-0002 Hearing
 DTSTART:20261207T160000Z
 DTEND:20261207T230000Z
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:2c8e081a33af513b58ba@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -104,7 +56,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Docket No. GCU-2026-0002 Hearing
 DTSTART:20261208T140000Z
 DTEND:20261208T230000Z
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:4fdb80a3ff4050735c03@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -127,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Docket No. GCU-2026-0002 Hearing
 DTSTART:20261209T140000Z
 DTEND:20261209T230000Z
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:aeecb3bacaab748a061c@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -150,7 +102,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Docket No. GCU-2026-0002 Hearing
 DTSTART:20261210T140000Z
 DTEND:20261210T230000Z
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:96d5e781b164042ba942@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -170,10 +122,30 @@ PRIORITY:5
 URL:https://iuc.iowa.gov/commission-activity/hearing-meeting-calendar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[IA] Docket Nos. E-22559 & E-22560 | Open Meeting & Closed Session
+  Deliberation
+DTSTART:20261216T210000Z
+DTEND:20261216T220000Z
+DTSTAMP:20261204T183134Z
+UID:14393026152c2cf1a924@psc-calendar
+CATEGORIES:IA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting
+  / Commission Meeting\nDocket: E-22559\n\n<a href="https://docs.google.com
+ /document/d/1W9_scGZOaTWF_G8rEoizf-Auxo4VkbpXzOqDbzbqMrg/edit?usp=sharing"
+  class="pastedDriveLink-0">Amended Notice of Public Meeting 12-16-26 Docke
+ t Nos. E-22559 &amp\; E-22560</a><br>Docket Nos. E-22559 &amp\; E-22560 Op
+ en Meeting &amp\; Closed Session Deliberation\n\nSource: https://iuc.iowa.
+ gov/commission-activity/hearing-meeting-calendar
+LOCATION:Hearing Room\, Iowa Utilities Commission\, 1375 E Court Ave\, Des
+  Moines\, IA 50319\, USA
+PRIORITY:5
+URL:https://iuc.iowa.gov/commission-activity/hearing-meeting-calendar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[IA] Monthly Commission Meeting
 DTSTART;TZID=America/Chicago:20270120T090000
 DTEND;TZID=America/Chicago:20270120T120000
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:6ec48d2a34c853097721@psc-calendar
 CATEGORIES:IA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting
@@ -189,7 +161,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Monthly Commission Meeting
 DTSTART;TZID=America/Chicago:20270217T090000
 DTEND;TZID=America/Chicago:20270217T120000
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:be52044379f58d49379d@psc-calendar
 CATEGORIES:IA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting

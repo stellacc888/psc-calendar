@@ -13,7 +13,7 @@ SUMMARY:[FL] Docket 20260026: Application for rate increase by Florida Cit
  y Gas
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:9f0f298487afc2474001@psc-calendar
 CATEGORIES:FL,Evidentiary Hearing
 DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
@@ -31,7 +31,7 @@ SUMMARY:[FL] Docket 20260143: Petition for determination of need for Avon
  uke Energy Florida\, LLC
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:528cf4af2b9ad63bef04@psc-calendar
 CATEGORIES:FL,Evidentiary Hearing
 DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
@@ -49,7 +49,7 @@ SUMMARY:[FL] Docket 20260026: Application for rate increase by Florida Cit
  y Gas
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:6bafc75508618e71d0e7@psc-calendar
 CATEGORIES:FL,Evidentiary Hearing
 DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
@@ -67,7 +67,7 @@ SUMMARY:[FL] Docket 20260143: Petition for determination of need for Avon
  uke Energy Florida\, LLC
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:bb1fdfa38aa5df1a01b1@psc-calendar
 CATEGORIES:FL,Evidentiary Hearing
 DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
@@ -85,7 +85,7 @@ BEGIN:VEVENT
 SUMMARY:[FL] Friday\, December 25\, 2026 HOLIDAY: Christmas Day
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
-DTSTAMP:20261203T120552Z
+DTSTAMP:20261204T183134Z
 UID:7e3b9c42ccced801e948@psc-calendar
 CATEGORIES:FL,Evidentiary Hearing
 DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
