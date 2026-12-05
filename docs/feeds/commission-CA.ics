@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] Low Income Oversight Board Quarterly Meeting 12-10-26
 DTSTART;TZID=America/Los_Angeles:20261210T090000
 DTEND;TZID=America/Los_Angeles:20261210T110000
-DTSTAMP:20261204T183134Z
+DTSTAMP:20261205T182939Z
 UID:9643573dd30725576874@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -29,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] 2026 Voting Meetings: 12/17/2026 San Francisco
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261204T183134Z
+DTSTAMP:20261205T182939Z
 UID:264357a2a8eb1b6d7eb2@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -44,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 12-17-26
 DTSTART;TZID=America/Los_Angeles:20261217T110000
 DTEND;TZID=America/Los_Angeles:20261217T130000
-DTSTAMP:20261204T183134Z
+DTSTAMP:20261205T182939Z
 UID:da25af756be1ce160972@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -60,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 01-14-27
 DTSTART;TZID=America/Los_Angeles:20270114T110000
 DTEND;TZID=America/Los_Angeles:20270114T130000
-DTSTAMP:20261204T183134Z
+DTSTAMP:20261205T182939Z
 UID:3221744e7fdc72fa0dab@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -76,7 +76,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 02-04-27
 DTSTART;TZID=America/Los_Angeles:20270204T110000
 DTEND;TZID=America/Los_Angeles:20270204T130000
-DTSTAMP:20261204T183134Z
+DTSTAMP:20261205T182939Z
 UID:faa67f1d239e54a254d7@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -86,6 +86,22 @@ DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
  puc.ca.gov/events-and-meetings/cpuc-voting-meeting-02-04-27
 PRIORITY:5
 URL:https://www.cpuc.ca.gov/events-and-meetings/cpuc-voting-meeting-02-04-
+ 27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CA] CPUC Voting Meeting 02-25-27
+DTSTART;TZID=America/Los_Angeles:20270225T110000
+DTEND;TZID=America/Los_Angeles:20270225T130000
+DTSTAMP:20261205T182939Z
+UID:96957c03e682806e7ab6@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\nCPUC Voting Meeting 02-25-27 Februar
+ y 25\, 2027 at 11:00am CPUC Auditorium\, 505 Van Ness Ave.\, San Francisco
+ \, CA 94102\; also available via webcast or phone\n\nSource: https://www.c
+ puc.ca.gov/events-and-meetings/cpuc-voting-meeting-02-25-27
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/events-and-meetings/cpuc-voting-meeting-02-25-
  27
 END:VEVENT
 END:VCALENDAR

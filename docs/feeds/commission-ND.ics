@@ -13,7 +13,7 @@ SUMMARY:[ND] Notice of Opportunity for Hearing Case No. PU-26-310 Otter Ta
  il Power Company Transmission Facility Cost Recovery (2027) Rates
 DTSTART;TZID=America/Chicago:20261205T170000
 DTEND;TZID=America/Chicago:20261205T190000
-DTSTAMP:20261204T183134Z
+DTSTAMP:20261205T182939Z
 UID:700030e58eb21790e137@psc-calendar
 CATEGORIES:ND,Evidentiary Hearing
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Special Meeting - Internet Broadcast Special Administrative
 DTSTART;TZID=America/Chicago:20261218T100000
 DTEND;TZID=America/Chicago:20261218T120000
-DTSTAMP:20261204T183134Z
+DTSTAMP:20261205T182939Z
 UID:7af433373cc7300e0aa8@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -42,7 +42,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20261230T100000
 DTEND;TZID=America/Chicago:20261230T120000
-DTSTAMP:20261204T183134Z
+DTSTAMP:20261205T182939Z
 UID:b6020138f7af3534af9e@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -57,7 +57,7 @@ SUMMARY:[ND] Notice of Opportunity for Hearing Case No. PU-26-327 Montana-
  Dakota Utilities Co. Generation Resource Cost Recovery Rates
 DTSTART;TZID=America/Chicago:20261230T170000
 DTEND;TZID=America/Chicago:20261230T190000
-DTSTAMP:20261204T183134Z
+DTSTAMP:20261205T182939Z
 UID:e4797b64eec001c412ac@psc-calendar
 CATEGORIES:ND,Evidentiary Hearing
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -74,7 +74,7 @@ SUMMARY:[ND] Notice of Opportunity for Hearing Case No. PU-26-174 Montana-
  n
 DTSTART;TZID=America/Chicago:20261231T170000
 DTEND;TZID=America/Chicago:20261231T190000
-DTSTAMP:20261204T183134Z
+DTSTAMP:20261205T182939Z
 UID:5b34f9b57048a3c7b4be@psc-calendar
 CATEGORIES:ND,Evidentiary Hearing
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -84,5 +84,26 @@ DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
  e: https://www.psc.nd.gov/webdocs/case/26-0174/003-010.pdf
 PRIORITY:5
 URL:https://www.psc.nd.gov/webdocs/case/26-0174/003-010.pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Formal Hearing -Internet Broadcast Case No. PU-26-323 Basin E
+ lectric Power Cooperative Amend AVS-Neset 345kV Trans Ln - Williams Cty Si
+ ting Application Case No. PU-26-324 Basin Electric Power Cooperative Bison
+  to Wheelock 230
+DTSTART;TZID=America/Chicago:20270127T100000
+DTEND;TZID=America/Chicago:20270127T120000
+DTSTAMP:20261205T182939Z
+UID:c7f1959425eae9641922@psc-calendar
+CATEGORIES:ND,Evidentiary Hearing
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Evidentiary Hearing\nDocket: PU-26-323\, PU-26-324\n\nJanuary 27\, 2027 -
+  10:00 am CST Formal Hearing (803KB pdf) -Internet Broadcast Case No. PU-2
+ 6-323 Basin Electric Power Cooperative Amend AVS-Neset 345kV Trans Ln - Wi
+ lliams Cty Siting Application Case No. PU-26-324 Basin Electric Power Coop
+ erative Bison to Wheelock 230kV Transmission Project Siting Application Ra
+ y City Auditorium 215 Main Street Ray\, ND\n\nSource: https://www.psc.nd.g
+ ov/webdocs/meeting/agenda/2027/6551e7411d1s1.pdf
+PRIORITY:5
+URL:https://www.psc.nd.gov/webdocs/meeting/agenda/2027/6551e7411d1s1.pdf
 END:VEVENT
 END:VCALENDAR
