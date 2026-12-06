@@ -177,10 +177,10 @@
    "SWX"
   ]
  },
- "generated_at": "2026-12-05T13:29:39.317020-05:00",
- "generated_at_utc": "2026-12-05T18:30:53.398631+00:00",
- "event_count": 490,
- "hidden_by_review": 66,
+ "generated_at": "2026-12-06T13:20:36.247279-05:00",
+ "generated_at_utc": "2026-12-06T18:21:57.569911+00:00",
+ "event_count": 491,
+ "hidden_by_review": 64,
  "stale_exclusions": [],
  "commissions": [
   {
@@ -194,7 +194,7 @@
    "error": "https://rca.alaska.gov/RCAWeb/WhatsNew/CalendarOfEvents.aspx?rm=yes [auto] -> FetchError: HTTP 403 ;; https://rca.alaska.gov/RCAWeb/Home/PublicMeetings.aspx [auto] -> FetchError: HTTP 403",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 1.28
+   "duration_s": 1.3
   },
   {
    "commission": "AL",
@@ -210,7 +210,7 @@
     "Desk filter: title contains \"cancel\"": 3
    },
    "filtered_only": false,
-   "duration_s": 1.44
+   "duration_s": 1.81
   },
   {
    "commission": "AR",
@@ -223,7 +223,7 @@
    "error": "https://psc.arkansas.gov/calendar/ [auto] -> FetchError: ConnectionError: HTTPSConnectionPool(host='psc.arkansas.gov', port=443): Max retries exceeded with url: /calendar/ (Caused by NameResolutionError(\"HTTPSConnection(host='psc.arkansas.gov', port=443): Failed to resolve 'psc.arkansas.gov' ([Errno -2] Name or service not known)\")) ;; https://apscservices.info/hearing.asp [auto] -> FetchError: ConnectionError: HTTPSConnectionPool(host='apscservices.info', port=443): Max retries exceeded with ur",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 18.97
+   "duration_s": 19.0
   },
   {
    "commission": "AZ",
@@ -236,7 +236,7 @@
    "error": "",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 2.52
+   "duration_s": 2.6
   },
   {
    "commission": "CA",
@@ -253,27 +253,27 @@
     "Workshop / Conference": 1
    },
    "filtered_only": false,
-   "duration_s": 4.34
+   "duration_s": 2.64
   },
   {
    "commission": "CO",
    "commission_name": "Colorado Public Utilities Commission",
    "tier": "core",
    "ok": true,
-   "event_count": 36,
-   "strategy_used": "ics(37)",
+   "event_count": 35,
+   "strategy_used": "ics(36)",
    "source_url": "https://calendar.google.com/calendar/ical/state.co.us_mie9aqkvh15rk34shmhs6mnfq8%40group.calendar.google.com/public/basic.ics",
    "error": "",
    "dropped": {
-    "Workshop / Conference": 8,
     "Procedural Milestone": 9,
     "Desk filter: title contains \"cancel\"": 11,
-    "Public Comment Hearing": 9,
     "Other": 10,
+    "Workshop / Conference": 8,
+    "Public Comment Hearing": 9,
     "Out of sector (water/telecom/transport)": 4
    },
    "filtered_only": false,
-   "duration_s": 4.59
+   "duration_s": 5.42
   },
   {
    "commission": "CT",
@@ -286,7 +286,7 @@
    "error": "https://www.dpuc.state.ct.us/dockcurr.nsf/XP_PURA_CalendarEvents.xsp [browser] -> TimeoutError: Page.goto: Timeout 45000ms exceeded.\nCall log:\n  - navigating to \"https://www.dpuc.state.ct.us/dockcurr.nsf/XP_PURA_CalendarEvents.xsp\", waiting until \"domcontentloaded\"\n ;; https://portal.ct.gov/pura/events [auto] -> ValueError: all strategies failed -> telerik: no RadScheduler appointment data in page | addtocalendar: no add-to-calendar links | epoch_links: no epoch-dated links | drupal_settings: no",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 46.97
+   "duration_s": 47.89
   },
   {
    "commission": "DC",
@@ -302,7 +302,7 @@
     "Other": 2
    },
    "filtered_only": false,
-   "duration_s": 10.65
+   "duration_s": 11.51
   },
   {
    "commission": "DE",
@@ -317,7 +317,7 @@
     "Other": 4
    },
    "filtered_only": false,
-   "duration_s": 3.37
+   "duration_s": 4.26
   },
   {
    "commission": "FERC",
@@ -330,7 +330,7 @@
    "error": "https://www.federalregister.gov/api/v1/documents.json?per_page=20&order=newest&conditions%5Bagencies%5D%5B%5D=federal-energy-regulatory-commission&conditions%5Btype%5D%5B%5D=NOTICE&conditions%5Bterm%5D=%22sunshine%20act%22&fields%5B%5D=title&fields%5B%5D=publication_date&fields%5B%5D=dates&fields%5B%5D=abstract&fields%5B%5D=html_url [federal_register] -> ValueError: no in-window documents with parseable dates ;; https://www.ferc.gov/news-events/events [auto] -> FetchError: HTTP 403 ;; https://ww",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 1.64
+   "duration_s": 1.36
   },
   {
    "commission": "FL",
@@ -347,7 +347,7 @@
     "Procedural Milestone": 1
    },
    "filtered_only": false,
-   "duration_s": 15.45
+   "duration_s": 21.45
   },
   {
    "commission": "GA",
@@ -363,7 +363,7 @@
     "Workshop / Conference": 2
    },
    "filtered_only": false,
-   "duration_s": 2.13
+   "duration_s": 2.61
   },
   {
    "commission": "HI",
@@ -373,14 +373,14 @@
    "event_count": 0,
    "strategy_used": "",
    "source_url": "",
-   "error": "scraped fine - all 5 events are types you excluded (Other, Public Comment Hearing, Workshop / Conference)",
+   "error": "scraped fine - all 4 events are types you excluded (Other, Public Comment Hearing, Workshop / Conference)",
    "dropped": {
-    "Other": 3,
+    "Other": 2,
     "Public Comment Hearing": 1,
     "Workshop / Conference": 1
    },
    "filtered_only": true,
-   "duration_s": 2.19
+   "duration_s": 1.97
   },
   {
    "commission": "IA",
@@ -392,12 +392,12 @@
    "source_url": "https://calendar.google.com/calendar/ical/iowa.gov_1qaeij61ffpcpcq7shfl9v5d3o%40group.calendar.google.com/public/basic.ics",
    "error": "https://iuc.iowa.gov/commission-activity/hearing-meeting-calendar [auto] -> ValueError: all strategies failed -> telerik: no RadScheduler appointment data in page | addtocalendar: no add-to-calendar links | epoch_links: no epoch-dated links | drupal_settings: no events array in drupal settings; https://iuc.iowa.gov/commission-activity/public-meeting-documents [html_table] -> all 14 events excluded by current type/sector settings",
    "dropped": {
-    "Public Comment Hearing": 5,
+    "Workshop / Conference": 6,
     "Other": 3,
-    "Workshop / Conference": 6
+    "Public Comment Hearing": 5
    },
    "filtered_only": false,
-   "duration_s": 5.38
+   "duration_s": 5.81
   },
   {
    "commission": "ID",
@@ -412,7 +412,7 @@
     "Other": 5
    },
    "filtered_only": false,
-   "duration_s": 0.88
+   "duration_s": 0.43
   },
   {
    "commission": "IL",
@@ -428,23 +428,23 @@
     "Workshop / Conference": 1
    },
    "filtered_only": false,
-   "duration_s": 14.03
+   "duration_s": 24.81
   },
   {
    "commission": "IN",
    "commission_name": "Indiana Utility Regulatory Commission",
    "tier": "core",
    "ok": true,
-   "event_count": 37,
-   "strategy_used": "pdf_links(33) + pdf_links(6)",
+   "event_count": 39,
+   "strategy_used": "pdf_links(35) + pdf_links(6)",
    "source_url": "https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-hearings",
-   "error": "https://www.in.gov/iurc/news-and-notices/executive-session-minutes-and-public-notices/ [date_regex] -> all 3 events excluded by current type/sector settings; https://calendar.in.gov/site/iurc/?format=ical [ics] -> ValueError: not a parseable iCalendar: Content line could not be parsed into parts: '  <!doctype html>': <!doctypehtml>",
+   "error": "https://www.in.gov/iurc/news-and-notices/executive-session-minutes-and-public-notices/ [date_regex] -> all 2 events excluded by current type/sector settings; https://calendar.in.gov/site/iurc/?format=ical [ics] -> ValueError: not a parseable iCalendar: Content line could not be parsed into parts: '  <!doctype html>': <!doctypehtml>",
    "dropped": {
-    "Out of sector (water/telecom/transport)": 2,
+    "Out of sector (water/telecom/transport)": 1,
     "Other": 1
    },
    "filtered_only": false,
-   "duration_s": 17.99
+   "duration_s": 19.33
   },
   {
    "commission": "KS",
@@ -457,7 +457,7 @@
    "error": "https://www.kcc.ks.gov/calendar [auto] -> FetchError: HTTP 404 ;; https://www.kcc.ks.gov/business-meetings [auto] -> FetchError: HTTP 404",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 1.14
+   "duration_s": 1.25
   },
   {
    "commission": "KY",
@@ -470,7 +470,7 @@
    "error": "https://psc.ky.gov/Home/Hearings [auto] -> ValueError: all strategies failed -> telerik: no RadScheduler appointment data in page | addtocalendar: no add-to-calendar links | epoch_links: no epoch-dated links | drupal_settings: no drupal-settings-json block ;; https://psc.ky.gov/Home/Calendar [auto] -> ValueError: all strategies failed -> telerik: no RadScheduler appointment data in page | addtocalendar: no add-to-calendar links | epoch_links: no epoch-dated links | drupal_settings: no drupal-set",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 5.53
+   "duration_s": 6.06
   },
   {
    "commission": "LA",
@@ -486,7 +486,7 @@
     "Other": 5
    },
    "filtered_only": false,
-   "duration_s": 2.54
+   "duration_s": 2.67
   },
   {
    "commission": "MA",
@@ -503,7 +503,7 @@
     "Other": 1
    },
    "filtered_only": false,
-   "duration_s": 5.12
+   "duration_s": 9.03
   },
   {
    "commission": "MD",
@@ -513,15 +513,15 @@
    "event_count": 31,
    "strategy_used": "fullcalendar(32)",
    "source_url": "https://psc.maryland.gov/wp-admin/admin-ajax.php?action=dgtlnk_events_calendar_ajax",
-   "error": "https://psc.maryland.gov/news-events/upcoming-public-comment-hearings/ [date_regex] -> all 66 events excluded by current type/sector settings; https://webpscxb.pscmaryland.com/DMS/agendas [date_regex] -> all 74 events excluded by current type/sector settings",
+   "error": "https://psc.maryland.gov/news-events/upcoming-public-comment-hearings/ [date_regex] -> all 65 events excluded by current type/sector settings; https://webpscxb.pscmaryland.com/DMS/agendas [date_regex] -> all 73 events excluded by current type/sector settings",
    "dropped": {
-    "Other": 44,
+    "Other": 43,
     "Public Comment Hearing": 19,
     "Workshop / Conference": 8,
     "Procedural Milestone": 3
    },
    "filtered_only": false,
-   "duration_s": 5.38
+   "duration_s": 6.13
   },
   {
    "commission": "ME",
@@ -538,7 +538,7 @@
     "Procedural Milestone": 1
    },
    "filtered_only": false,
-   "duration_s": 5.01
+   "duration_s": 5.44
   },
   {
    "commission": "MI",
@@ -554,7 +554,7 @@
     "Workshop / Conference": 1
    },
    "filtered_only": false,
-   "duration_s": 14.35
+   "duration_s": 14.96
   },
   {
    "commission": "MN",
@@ -570,7 +570,7 @@
     "Untitled row (no event name on the page)": 1
    },
    "filtered_only": false,
-   "duration_s": 2.73
+   "duration_s": 3.86
   },
   {
    "commission": "MO",
@@ -585,7 +585,7 @@
     "Other": 17
    },
    "filtered_only": false,
-   "duration_s": 4.6
+   "duration_s": 6.0
   },
   {
    "commission": "MS",
@@ -598,7 +598,7 @@
    "error": "https://www.psc.ms.gov/exec-sec/dockets [auto] -> ValueError: all strategies failed -> telerik: no RadScheduler appointment data in page | addtocalendar: no add-to-calendar links | epoch_links: no epoch-dated links | drupal_settings: no events array in drupal settings",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 3.43
+   "duration_s": 4.06
   },
   {
    "commission": "MT",
@@ -611,7 +611,7 @@
    "error": "https://psc.mt.gov/_docs/Current-Agenda.pdf [pdf] -> FetchError: SSLError: HTTPSConnectionPool(host='psc.mt.gov', port=443): Max retries exceeded with url: /_docs/Current-Agenda.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)'))) ;; https://psc.mt.gov/Meetings [auto] -> FetchError: SSLError: HTTPSConnectionPool(host='psc.mt.gov', port=443): Max retries exceeded with url: /Meeting",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 19.73
+   "duration_s": 19.22
   },
   {
    "commission": "NC",
@@ -627,15 +627,15 @@
     "Out of sector (water/telecom/transport)": 3
    },
    "filtered_only": false,
-   "duration_s": 3.61
+   "duration_s": 6.07
   },
   {
    "commission": "ND",
    "commission_name": "North Dakota Public Service Commission",
    "tier": "full",
    "ok": true,
-   "event_count": 6,
-   "strategy_used": "date_regex(6)",
+   "event_count": 5,
+   "strategy_used": "date_regex(5)",
    "source_url": "https://apps.psc.nd.gov/events/meetings",
    "error": "https://psc.nd.gov/public/calendar/ [auto] -> FetchError: HTTP 404",
    "dropped": {
@@ -643,7 +643,7 @@
     "Desk filter: title contains \"cancel\"": 1
    },
    "filtered_only": false,
-   "duration_s": 1.87
+   "duration_s": 2.32
   },
   {
    "commission": "NE",
@@ -658,7 +658,7 @@
     "Other": 1
    },
    "filtered_only": false,
-   "duration_s": 3.79
+   "duration_s": 3.8
   },
   {
    "commission": "NH",
@@ -668,10 +668,10 @@
    "event_count": 0,
    "strategy_used": "",
    "source_url": "",
-   "error": "https://www.puc.nh.gov/Regulatory/Calendar.html [auto] -> FetchError: HTTP 404",
+   "error": "https://www.puc.nh.gov/Regulatory/Calendar.html [auto] -> FetchError: HTTP 403",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 0.33
+   "duration_s": 0.13
   },
   {
    "commission": "NJ",
@@ -687,7 +687,7 @@
     "Workshop / Conference": 2
    },
    "filtered_only": false,
-   "duration_s": 10.84
+   "duration_s": 10.49
   },
   {
    "commission": "NM",
@@ -702,7 +702,7 @@
     "Out of sector (water/telecom/transport)": 1
    },
    "filtered_only": false,
-   "duration_s": 2.31
+   "duration_s": 1.74
   },
   {
    "commission": "NOLA",
@@ -718,7 +718,7 @@
     "Desk filter: title contains \"alcohol\"": 2
    },
    "filtered_only": false,
-   "duration_s": 3.93
+   "duration_s": 6.03
   },
   {
    "commission": "NV",
@@ -731,7 +731,7 @@
    "error": "https://www.puc.nv.gov/agendas/ [auto] -> FetchError: HTTP 404; https://pucweb1.state.nv.us/puc2/PUCCalendar.aspx [auto] -> ValueError: all strategies failed -> telerik: no RadScheduler appointment data in page | addtocalendar: no add-to-calendar links | epoch_links: no epoch-dated links | drupal_settings: no drupal-settings-json block",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 3.78
+   "duration_s": 3.83
   },
   {
    "commission": "NY",
@@ -748,7 +748,7 @@
     "Out of sector (water/telecom/transport)": 1
    },
    "filtered_only": false,
-   "duration_s": 18.66
+   "duration_s": 18.58
   },
   {
    "commission": "OH",
@@ -761,7 +761,7 @@
    "error": "https://puco.ohio.gov/news [auto] -> ValueError: all strategies failed -> telerik: no RadScheduler appointment data in page | addtocalendar: no add-to-calendar links | epoch_links: no epoch-dated links | drupal_settings: no drupal-settings-json block",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 18.8
+   "duration_s": 16.68
   },
   {
    "commission": "OK",
@@ -774,7 +774,7 @@
    "error": "https://oklahoma.gov/occ/news-and-media/events.html [auto] -> FetchError: HTTP 404; https://oklahoma.gov/occ/divisions/public-utility.html [auto] -> ValueError: all strategies failed -> telerik: no RadScheduler appointment data in page | addtocalendar: no add-to-calendar links | epoch_links: no epoch-dated links | drupal_settings: no drupal-settings-json block",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 14.32
+   "duration_s": 18.04
   },
   {
    "commission": "OR",
@@ -791,7 +791,7 @@
     "Out of sector (water/telecom/transport)": 1
    },
    "filtered_only": false,
-   "duration_s": 10.25
+   "duration_s": 8.5
   },
   {
    "commission": "PA",
@@ -804,7 +804,7 @@
    "error": "",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 3.04
+   "duration_s": 3.45
   },
   {
    "commission": "RI",
@@ -820,7 +820,7 @@
     "Public Comment Hearing": 2
    },
    "filtered_only": false,
-   "duration_s": 6.23
+   "duration_s": 6.47
   },
   {
    "commission": "SC",
@@ -836,7 +836,7 @@
     "Other": 1
    },
    "filtered_only": false,
-   "duration_s": 6.37
+   "duration_s": 6.77
   },
   {
    "commission": "SD",
@@ -852,7 +852,7 @@
     "Public Comment Hearing": 1
    },
    "filtered_only": false,
-   "duration_s": 8.65
+   "duration_s": 9.57
   },
   {
    "commission": "TN",
@@ -865,7 +865,7 @@
    "error": "https://www.tn.gov/tpuc/agency/calendar-of-upcoming-events.html [auto] -> FetchError: HTTP 403 ;; https://www.tn.gov/tpuc/conference-meetings/tra-conference-agendas.html [auto] -> FetchError: HTTP 403 ;; https://www.tn.gov/tpuc/conference-meetings/other-public-meetings.html [auto] -> FetchError: HTTP 403",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 3.24
+   "duration_s": 3.54
   },
   {
    "commission": "TX",
@@ -882,15 +882,15 @@
     "Other": 24
    },
    "filtered_only": false,
-   "duration_s": 4.68
+   "duration_s": 5.76
   },
   {
    "commission": "TX-RRC",
    "commission_name": "Railroad Commission of Texas",
    "tier": "core",
    "ok": true,
-   "event_count": 99,
-   "strategy_used": "ics(99) + html_table(8)",
+   "event_count": 98,
+   "strategy_used": "ics(98) + html_table(8)",
    "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
    "error": "https://www.rrc.texas.gov/hearings/hearings-calendar/ [date_regex] -> all 15 events excluded by current type/sector settings",
    "dropped": {
@@ -899,7 +899,7 @@
     "Other": 1
    },
    "filtered_only": false,
-   "duration_s": 7.44
+   "duration_s": 7.27
   },
   {
    "commission": "UT",
@@ -911,11 +911,11 @@
    "source_url": "https://calendar.google.com/calendar/ical/utah.gov_t5o5rhseg6ce20bke58ok6bmd8%40group.calendar.google.com/public/basic.ics",
    "error": "",
    "dropped": {
-    "Workshop / Conference": 3,
-    "Procedural Milestone": 9
+    "Procedural Milestone": 8,
+    "Workshop / Conference": 3
    },
    "filtered_only": false,
-   "duration_s": 3.88
+   "duration_s": 4.6
   },
   {
    "commission": "VA",
@@ -932,7 +932,7 @@
     "Out of sector (water/telecom/transport)": 1
    },
    "filtered_only": false,
-   "duration_s": 7.01
+   "duration_s": 7.47
   },
   {
    "commission": "VT",
@@ -948,7 +948,7 @@
     "Public Comment Hearing": 1
    },
    "filtered_only": true,
-   "duration_s": 6.49
+   "duration_s": 5.13
   },
   {
    "commission": "WA",
@@ -965,7 +965,7 @@
     "Workshop / Conference": 2
    },
    "filtered_only": false,
-   "duration_s": 15.07
+   "duration_s": 13.82
   },
   {
    "commission": "WI",
@@ -978,7 +978,7 @@
    "error": "https://apps.psc.wi.gov/apps/calendar/External [date_regex] -> parsed 0 usable events ;; https://psc.wi.gov/Pages/NewsEvents/StayInformed.aspx [auto] -> ValueError: all strategies failed -> telerik: no RadScheduler appointment data in page | addtocalendar: no add-to-calendar links | epoch_links: no epoch-dated links | drupal_settings: no drupal-settings-json block ;; https://apps.psc.wi.gov/apps/calendar/External/HearingDetails [auto] -> FetchError: RetryError: HTTPSConnectionPool(host='apps.psc",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 12.83
+   "duration_s": 14.32
   },
   {
    "commission": "WV",
@@ -991,7 +991,7 @@
    "error": "https://www.psc.state.wv.us/calendar/ [auto] -> FetchError: HTTP 403 ;; https://www.psc.state.wv.us/HearingSchedule/ [auto] -> FetchError: HTTP 403",
    "dropped": {},
    "filtered_only": false,
-   "duration_s": 1.3
+   "duration_s": 1.24
   },
   {
    "commission": "WY",
@@ -1007,7 +1007,7 @@
     "Public Comment Hearing": 2
    },
    "filtered_only": false,
-   "duration_s": 3.47
+   "duration_s": 4.6
   }
  ],
  "events": [
@@ -1031,7 +1031,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1cc1148683ed778b1147@psc-calendar",
    "start_date": "2026-11-10"
   },
@@ -1053,7 +1053,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "63f8d5ca5e1abd05a863@psc-calendar",
    "start_date": "2026-11-11"
   },
@@ -1075,7 +1075,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "92d82e02166f57ed3116@psc-calendar",
    "start_date": "2026-11-13"
   },
@@ -1099,7 +1099,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "32ecb279ac2965ad1871@psc-calendar",
    "start_date": "2026-11-16"
   },
@@ -1123,7 +1123,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a1680a2efab9cb51d092@psc-calendar",
    "start_date": "2026-11-16"
   },
@@ -1145,7 +1145,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b5abc8cbe3e8248bb9d8@psc-calendar",
    "start_date": "2026-11-16"
   },
@@ -1167,7 +1167,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "6fcc82f3fe9d907019fc@psc-calendar",
    "start_date": "2026-11-17"
   },
@@ -1189,7 +1189,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "3d9172f9fb85d1939201@psc-calendar",
    "start_date": "2026-11-17"
   },
@@ -1211,7 +1211,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f69d552f8546bdf64e82@psc-calendar",
    "start_date": "2026-11-17"
   },
@@ -1233,7 +1233,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b1a9f15000404d2e5fec@psc-calendar",
    "start_date": "2026-11-17"
   },
@@ -1255,7 +1255,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "db0284c301a3ab5b8469@psc-calendar",
    "start_date": "2026-11-17"
   },
@@ -1279,7 +1279,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "21e054a3374b36a04d99@psc-calendar",
    "start_date": "2026-11-17"
   },
@@ -1301,7 +1301,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "160309328193978ef454@psc-calendar",
    "start_date": "2026-11-17"
   },
@@ -1326,7 +1326,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "20d4e4ceeb06a40f33b5@psc-calendar",
    "start_date": "2026-11-17"
   },
@@ -1348,7 +1348,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c4668fe256b9da460328@psc-calendar",
    "start_date": "2026-11-18"
   },
@@ -1370,7 +1370,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8a3b53a848e4a2bba577@psc-calendar",
    "start_date": "2026-11-18"
   },
@@ -1394,7 +1394,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cde3fdaa808b1c7f8857@psc-calendar",
    "start_date": "2026-11-18"
   },
@@ -1416,7 +1416,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "df6c0ad9677b578fd1bd@psc-calendar",
    "start_date": "2026-11-18"
   },
@@ -1438,7 +1438,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "bcb001317d0203ba21e3@psc-calendar",
    "start_date": "2026-11-18"
   },
@@ -1460,7 +1460,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "707db444255208982309@psc-calendar",
    "start_date": "2026-11-18"
   },
@@ -1484,7 +1484,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5a050a68b7572267613c@psc-calendar",
    "start_date": "2026-11-18"
   },
@@ -1508,7 +1508,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "9559fd7913dfc34b28f6@psc-calendar",
    "start_date": "2026-11-18"
   },
@@ -1530,7 +1530,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "bafe59efad307ffc955a@psc-calendar",
    "start_date": "2026-11-18"
   },
@@ -1552,7 +1552,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "6eea99050e695b534bcb@psc-calendar",
    "start_date": "2026-11-18"
   },
@@ -1574,7 +1574,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cacfab2175fe3af70ae9@psc-calendar",
    "start_date": "2026-11-18"
   },
@@ -1596,7 +1596,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4c2b62266553e67d627a@psc-calendar",
    "start_date": "2026-11-18"
   },
@@ -1620,7 +1620,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "56f0cb4978f2aa977b10@psc-calendar",
    "start_date": "2026-11-19"
   },
@@ -1644,7 +1644,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "af6f21adaa2310d4871c@psc-calendar",
    "start_date": "2026-11-20"
   },
@@ -1668,7 +1668,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b7f6f9ee247c65812445@psc-calendar",
    "start_date": "2026-11-20"
   },
@@ -1690,7 +1690,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5a857bdfa347914d762b@psc-calendar",
    "start_date": "2026-11-23"
   },
@@ -1712,7 +1712,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2cce1fdeb9a28de63bdd@psc-calendar",
    "start_date": "2026-11-23"
   },
@@ -1734,7 +1734,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "788e7dda4de870dfef55@psc-calendar",
    "start_date": "2026-11-24"
   },
@@ -1756,7 +1756,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c68d9736a2c9a78a5bc7@psc-calendar",
    "start_date": "2026-11-24"
   },
@@ -1778,7 +1778,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d1fedb967fd340c3dd5c@psc-calendar",
    "start_date": "2026-11-30"
   },
@@ -1800,7 +1800,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c2d6c7514e754e462c5c@psc-calendar",
    "start_date": "2026-11-30"
   },
@@ -1824,7 +1824,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5e53d955cb177934fd03@psc-calendar",
    "start_date": "2026-12-01"
   },
@@ -1848,8 +1848,30 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "9f0f298487afc2474001@psc-calendar",
+   "start_date": "2026-12-01"
+  },
+  {
+   "commission": "IN",
+   "commission_name": "Indiana Utility Regulatory Commission",
+   "state": "IN",
+   "tz": "America/Indiana/Indianapolis",
+   "title": "SERVICES RENDERED ON OR AFTER WHICH WILL",
+   "start": "2026-12-01T00:00:00-05:00",
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "description": "",
+   "url": "https://www.in.gov/iurc/files/UPDATED%20Hearings List for wk of November 2, 2026.pdf",
+   "source_url": "https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-hearings",
+   "dockets": [],
+   "event_type": "evidentiary_hearing",
+   "event_type_label": "Evidentiary Hearing",
+   "relevance": "High",
+   "weight": 3,
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
+   "uid": "5112e7985d9ca18bebad@psc-calendar",
    "start_date": "2026-12-01"
   },
   {
@@ -1870,7 +1892,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e00783b67d0d462914ae@psc-calendar",
    "start_date": "2026-12-01"
   },
@@ -1892,7 +1914,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7926cc6a5b893410d4ed@psc-calendar",
    "start_date": "2026-12-01"
   },
@@ -1914,7 +1936,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8dea7e42ab326e5ec684@psc-calendar",
    "start_date": "2026-12-01"
   },
@@ -1938,7 +1960,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "528cf4af2b9ad63bef04@psc-calendar",
    "start_date": "2026-12-02"
   },
@@ -1960,7 +1982,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d431db2eb660c4e6238e@psc-calendar",
    "start_date": "2026-12-02"
   },
@@ -1982,7 +2004,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "830f9dcff2395cc9b717@psc-calendar",
    "start_date": "2026-12-02"
   },
@@ -2004,7 +2026,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c8deb7e9916db17a25f8@psc-calendar",
    "start_date": "2026-12-02"
   },
@@ -2026,7 +2048,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "9ec5ffd85ba3cefeec2a@psc-calendar",
    "start_date": "2026-12-02"
   },
@@ -2035,7 +2057,7 @@
    "commission_name": "Colorado Public Utilities Commission",
    "state": "CO",
    "tz": "America/Denver",
-   "title": "Remote HRG: Pro. No. 26A-0262E, Public Service Company - 2025 WMP Prudence Review, ALJ Rosenberg (JS)",
+   "title": "Remote HRG: Pro. No. 26A-0262E, Public Service Company - 2025 WMP Prudence Review, ALJ Rosenberg",
    "start": "2026-12-02T09:00:00-07:00",
    "end": "2026-12-02T17:00:00-07:00",
    "all_day": false,
@@ -2048,8 +2070,8 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
-   "uid": "a37fd3c6f365c7bc5c1f@psc-calendar",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
+   "uid": "167552d78b72c0421321@psc-calendar",
    "start_date": "2026-12-02"
   },
   {
@@ -2070,7 +2092,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8886972d83ce960038df@psc-calendar",
    "start_date": "2026-12-02"
   },
@@ -2092,7 +2114,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "81a19c1259ab8e5360e7@psc-calendar",
    "start_date": "2026-12-02"
   },
@@ -2114,7 +2136,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "22699b2fbb22830a1cef@psc-calendar",
    "start_date": "2026-12-03"
   },
@@ -2136,7 +2158,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "dafe0177f0fddbc5be57@psc-calendar",
    "start_date": "2026-12-03"
   },
@@ -2158,7 +2180,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7780430adf87295f5906@psc-calendar",
    "start_date": "2026-12-03"
   },
@@ -2180,7 +2202,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cafda7ce832b654d305c@psc-calendar",
    "start_date": "2026-12-03"
   },
@@ -2202,33 +2224,9 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "41729818d35012c7cd92@psc-calendar",
    "start_date": "2026-12-04"
-  },
-  {
-   "commission": "ND",
-   "commission_name": "North Dakota Public Service Commission",
-   "state": "ND",
-   "tz": "America/Chicago",
-   "title": "Notice of Opportunity for Hearing Case No. PU-26-310 Otter Tail Power Company Transmission Facility Cost Recovery (2027) Rates",
-   "start": "2026-12-05T17:00:00-06:00",
-   "end": null,
-   "all_day": false,
-   "location": "",
-   "description": "December 05, 2026 - 05:00 pm CST Notice of Opportunity for Hearing Case No. PU-26-310 Otter Tail Power Company Transmission Facility Cost Recovery (2027) Rates",
-   "url": "https://www.psc.nd.gov/webdocs/case/26-0310/005-010.pdf",
-   "source_url": "https://apps.psc.nd.gov/events/meetings",
-   "dockets": [
-    "PU-26-310"
-   ],
-   "event_type": "evidentiary_hearing",
-   "event_type_label": "Evidentiary Hearing",
-   "relevance": "High",
-   "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
-   "uid": "700030e58eb21790e137@psc-calendar",
-   "start_date": "2026-12-05"
   },
   {
    "commission": "PA",
@@ -2248,7 +2246,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d5d6658238dfe73f3aa8@psc-calendar",
    "start_date": "2026-12-07"
   },
@@ -2270,7 +2268,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8b271d556779cfc05147@psc-calendar",
    "start_date": "2026-12-07"
   },
@@ -2292,7 +2290,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2869ca3bf66a278ce041@psc-calendar",
    "start_date": "2026-12-07"
   },
@@ -2316,7 +2314,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ed49148986df6119a90f@psc-calendar",
    "start_date": "2026-12-07"
   },
@@ -2340,7 +2338,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5b6fea5da2257bd198b6@psc-calendar",
    "start_date": "2026-12-07"
   },
@@ -2364,7 +2362,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "79ea87c29635f0ce2552@psc-calendar",
    "start_date": "2026-12-07"
   },
@@ -2388,7 +2386,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2c8e081a33af513b58ba@psc-calendar",
    "start_date": "2026-12-07"
   },
@@ -2410,7 +2408,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "15cd0836f6087b0d81b8@psc-calendar",
    "start_date": "2026-12-07"
   },
@@ -2432,7 +2430,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "37e1c6a5fd9069715b94@psc-calendar",
    "start_date": "2026-12-07"
   },
@@ -2454,7 +2452,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "75aacc3e6e2fd32df2a0@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2476,7 +2474,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c73e308bc100d69454cb@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2498,7 +2496,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "62b911a261bee718fbc0@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2520,7 +2518,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cc8b4cda792c11c4c1e6@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2542,7 +2540,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "13f4db5d8e2930091f74@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2564,7 +2562,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "480d6f35bc49460bf73c@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2586,7 +2584,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "09a45795ac75245dfeed@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2608,7 +2606,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "976ba469c0a3db8dec6a@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2630,7 +2628,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b04b90d6fa7b41a60e09@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2652,7 +2650,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "add5e7769ee73be82a9b@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2674,7 +2672,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "57a9eb8b4f14c61bf449@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2696,7 +2694,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a04aaae299fa73e607b0@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2718,7 +2716,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b4e335fb4164f29c132c@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2742,7 +2740,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4fdb80a3ff4050735c03@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2766,7 +2764,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b704abe66467a287fc08@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2790,7 +2788,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a4c00de86c22468ed09b@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2812,7 +2810,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5b6f163808ced5414872@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2834,7 +2832,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7711b1b6513248941f79@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2856,7 +2854,7 @@
    "event_type_label": "Decision / Order",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8db3d1ac78cc0fb922de@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2881,7 +2879,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1c878fc5351877b28d03@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2903,7 +2901,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "fcff760edb8ba48c85e2@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2927,7 +2925,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "bc11fb55f5c22eb3dc23@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2949,7 +2947,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "edd71ad5f4a5e9e98602@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2971,7 +2969,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "42d5f41f7e51968b7221@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -2993,7 +2991,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c02506efeee6d31854af@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3015,7 +3013,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e987783cf3bdebe92c71@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3037,7 +3035,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a8dd2a4816fb918a5a30@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3059,7 +3057,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f6ea75f67377fc289d3e@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3081,7 +3079,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "65e887f5ed4721a0dd64@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3103,7 +3101,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "aa3f5c059d86cf86bb0e@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3125,7 +3123,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "10a9bf78931740f9fb73@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3147,7 +3145,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2073b95cfad4b9f1639c@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3169,7 +3167,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "0440821fa5e13093320b@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3191,7 +3189,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d72868ef9ebf6580df6e@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3213,7 +3211,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8d3ed97c073eb9528265@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3235,7 +3233,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1800808711d73785e69f@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3257,7 +3255,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5ce31ac9abcdcc4d0d2c@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3279,7 +3277,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "79c808f5064e7d2350cd@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3301,7 +3299,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "74fd09958b5fb05d8231@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3323,7 +3321,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1b108afa02d2fae06742@psc-calendar",
    "start_date": "2026-12-08"
   },
@@ -3345,7 +3343,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f3e34f570da12a86c887@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3367,7 +3365,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "90950dedb118f0e9fb13@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3389,7 +3387,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "acbf76d130a36ee35552@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3411,7 +3409,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1e84883910a343056030@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3433,7 +3431,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4edb49aafc42af2b4092@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3455,7 +3453,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8697fa5afb6aa55a5b2e@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3477,7 +3475,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1925ac9afc00fdc9aa0b@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3499,7 +3497,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "10c65a9d4a451305d5a9@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3523,7 +3521,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "9dfb36c362fa50781924@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3547,7 +3545,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "aeecb3bacaab748a061c@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3569,7 +3567,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b96171c958f002be60c4@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3591,7 +3589,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "46646dda51a8f02fa036@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3613,7 +3611,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ddb16998af614a74dbdb@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3635,7 +3633,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a001d510fcaa72baea7a@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3657,7 +3655,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2c87b172f8c92c43243b@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3679,7 +3677,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c56543916673d57a244f@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3701,7 +3699,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "df6f36411fecbe7a2387@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3723,7 +3721,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ecc71e385ce1a7655787@psc-calendar",
    "start_date": "2026-12-09"
   },
@@ -3745,7 +3743,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "16f7c978f8bd6cb6e25a@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -3767,7 +3765,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b90cfd1351c8dd42546b@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -3789,7 +3787,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "95b5a144b274a6ea23c5@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -3811,7 +3809,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7b1238110b7081859339@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -3833,7 +3831,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2b4e6dea28520784f555@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -3855,7 +3853,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a6e0088d3cd6ade27add@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -3879,7 +3877,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "96d5e781b164042ba942@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -3901,7 +3899,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "fe9f217e0d17d5046b9b@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -3923,32 +3921,8 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "21580790401db415e1f7@psc-calendar",
-   "start_date": "2026-12-10"
-  },
-  {
-   "commission": "TX-RRC",
-   "commission_name": "Railroad Commission of Texas",
-   "state": "TX",
-   "tz": "America/Chicago",
-   "title": "*VERDUN OIL & GAS LLC-DOCKET NO. OG-26-00032467 (CONTINUED)",
-   "start": "2026-12-10T09:00:00-06:00",
-   "end": "2026-12-10T17:00:00-06:00",
-   "all_day": false,
-   "location": "",
-   "description": "*DOCKET NO. OG-26-00032467 VERDUN OIL & GAS LLC SEVERANCE OF P-4 AUTHORITY EAGLEVILLE (EAGLE FORD-2) FIELD LIVE OAK COUNTY ALJ: TREVOR D. HANCE EXAMINER: TIFFANY ELLIOTT *IN-PERSON* *CONTINUED TO FEBRUARY 2, 2027*",
-   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
-   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
-   "dockets": [
-    "OG-26-00032467"
-   ],
-   "event_type": "evidentiary_hearing",
-   "event_type_label": "Evidentiary Hearing",
-   "relevance": "High",
-   "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
-   "uid": "9de06cd96ba4a72f51ec@psc-calendar",
    "start_date": "2026-12-10"
   },
   {
@@ -3971,8 +3945,32 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "03b1f61ac4234ea684d7@psc-calendar",
+   "start_date": "2026-12-10"
+  },
+  {
+   "commission": "TX-RRC",
+   "commission_name": "Railroad Commission of Texas",
+   "state": "TX",
+   "tz": "America/Chicago",
+   "title": "*VERDUN OIL & GAS LLC-DOCKET NO. OG-26-00032467 (CONTINUED)",
+   "start": "2026-12-10T09:00:00-06:00",
+   "end": "2026-12-10T17:00:00-06:00",
+   "all_day": false,
+   "location": "",
+   "description": "*DOCKET NO. OG-26-00032467 VERDUN OIL & GAS LLC SEVERANCE OF P-4 AUTHORITY EAGLEVILLE (EAGLE FORD-2) FIELD LIVE OAK COUNTY ALJ: TREVOR D. HANCE EXAMINER: TIFFANY ELLIOTT *IN-PERSON* *CONTINUED TO FEBRUARY 2, 2027*",
+   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
+   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
+   "dockets": [
+    "OG-26-00032467"
+   ],
+   "event_type": "evidentiary_hearing",
+   "event_type_label": "Evidentiary Hearing",
+   "relevance": "High",
+   "weight": 3,
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
+   "uid": "9de06cd96ba4a72f51ec@psc-calendar",
    "start_date": "2026-12-10"
   },
   {
@@ -3993,7 +3991,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7e9cb1d0f6db2d040e50@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -4015,7 +4013,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "0d5dfd3c58f9000477a9@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -4037,7 +4035,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "39a2caf9b142d86c245d@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -4059,7 +4057,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "081c131c92059fa071bc@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -4081,7 +4079,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8207a792bbecf089124e@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -4103,7 +4101,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1aa5e69692745780ae94@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -4125,7 +4123,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "9643573dd30725576874@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -4150,7 +4148,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7c157dd5f96e847d3859@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -4172,7 +4170,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "58613ee2172924e3445f@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -4194,7 +4192,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "85fdba2daee5f74c6486@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -4216,7 +4214,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "72d877eb0ed88ea01edc@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -4238,7 +4236,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "eb03c1a1b7dc3b5f0988@psc-calendar",
    "start_date": "2026-12-10"
   },
@@ -4260,7 +4258,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "00dd6ab1bc4229f4c26d@psc-calendar",
    "start_date": "2026-12-11"
   },
@@ -4282,7 +4280,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "67c8759bda232c6dd127@psc-calendar",
    "start_date": "2026-12-11"
   },
@@ -4304,7 +4302,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c86fbf52539f986c1a21@psc-calendar",
    "start_date": "2026-12-11"
   },
@@ -4326,7 +4324,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "0b1881af819647803ea3@psc-calendar",
    "start_date": "2026-12-11"
   },
@@ -4348,7 +4346,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c1945a4b3d2645268630@psc-calendar",
    "start_date": "2026-12-11"
   },
@@ -4370,7 +4368,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "91a07721d7a2ed24c0f9@psc-calendar",
    "start_date": "2026-12-11"
   },
@@ -4392,32 +4390,8 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "350e4a0e85f38f628f1d@psc-calendar",
-   "start_date": "2026-12-11"
-  },
-  {
-   "commission": "TX-RRC",
-   "commission_name": "Railroad Commission of Texas",
-   "state": "TX",
-   "tz": "America/Chicago",
-   "title": "LRR PECOS VALLEY, LLC-DOCKET NO. OG-26-00033423 ET AL",
-   "start": "2026-12-11T09:00:00-06:00",
-   "end": "2026-12-11T12:00:00-06:00",
-   "all_day": false,
-   "location": "VIDEO CONFERENCE",
-   "description": "DOCKET NOS. OG-26-00033423, OG-26-00033424, AND OG-26-00033425 LRR PECOS VALLEY, LLC EXCEPTION TO STATEWIDE RULE 32 SANDBAR (BONE SPRING) FIELD AND PHANTOM (WOLFCAMP) FIELD LOVING COUNTY EXAMINER: LAURYN MCFARLAND ALJ: ALISSA J. ZACHARY *VIDEO CONFERENCE*",
-   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
-   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
-   "dockets": [
-    "OG-26-00033423"
-   ],
-   "event_type": "evidentiary_hearing",
-   "event_type_label": "Evidentiary Hearing",
-   "relevance": "High",
-   "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
-   "uid": "dd42b58a8b3ba89a65ed@psc-calendar",
    "start_date": "2026-12-11"
   },
   {
@@ -4440,8 +4414,32 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8aa0a9462af4b7806d46@psc-calendar",
+   "start_date": "2026-12-11"
+  },
+  {
+   "commission": "TX-RRC",
+   "commission_name": "Railroad Commission of Texas",
+   "state": "TX",
+   "tz": "America/Chicago",
+   "title": "LRR PECOS VALLEY, LLC-DOCKET NO. OG-26-00033423 ET AL",
+   "start": "2026-12-11T09:00:00-06:00",
+   "end": "2026-12-11T12:00:00-06:00",
+   "all_day": false,
+   "location": "VIDEO CONFERENCE",
+   "description": "DOCKET NOS. OG-26-00033423, OG-26-00033424, AND OG-26-00033425 LRR PECOS VALLEY, LLC EXCEPTION TO STATEWIDE RULE 32 SANDBAR (BONE SPRING) FIELD AND PHANTOM (WOLFCAMP) FIELD LOVING COUNTY EXAMINER: LAURYN MCFARLAND ALJ: ALISSA J. ZACHARY *VIDEO CONFERENCE*",
+   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
+   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
+   "dockets": [
+    "OG-26-00033423"
+   ],
+   "event_type": "evidentiary_hearing",
+   "event_type_label": "Evidentiary Hearing",
+   "relevance": "High",
+   "weight": 3,
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
+   "uid": "dd42b58a8b3ba89a65ed@psc-calendar",
    "start_date": "2026-12-11"
   },
   {
@@ -4462,9 +4460,33 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "9799da2fb94c74290152@psc-calendar",
    "start_date": "2026-12-11"
+  },
+  {
+   "commission": "TX-RRC",
+   "commission_name": "Railroad Commission of Texas",
+   "state": "TX",
+   "tz": "America/Chicago",
+   "title": "*ENFORCEMENT DOCKET NO. OG-26-00033645 (CONTINUED)",
+   "start": "2026-12-14T09:00:00-06:00",
+   "end": "2026-12-14T12:00:00-06:00",
+   "all_day": false,
+   "location": "",
+   "description": "*DOCKET NO. OG-26-00033645 Enforcement Action Against Large Operating LLC (Operator No. 486623) For Violations of Statewide Rules on the Pitcher, H. C. Etal (10-00797) Lease, Well No(s). 6, Panhandle Hutchinson County Fld. Field, Hutchinson County, Texas ALJ: TREVOR D. HANCE *IN-PERSON* *CONTINUED TO JANUARY 25, 2027*",
+   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
+   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
+   "dockets": [
+    "OG-26-00033645"
+   ],
+   "event_type": "evidentiary_hearing",
+   "event_type_label": "Evidentiary Hearing",
+   "relevance": "High",
+   "weight": 3,
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
+   "uid": "e3abf0120f9c2744d75b@psc-calendar",
+   "start_date": "2026-12-14"
   },
   {
    "commission": "TX-RRC",
@@ -4486,7 +4508,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8b268c450937da437f21@psc-calendar",
    "start_date": "2026-12-14"
   },
@@ -4510,32 +4532,8 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c2a91e78ea177ee38086@psc-calendar",
-   "start_date": "2026-12-14"
-  },
-  {
-   "commission": "TX-RRC",
-   "commission_name": "Railroad Commission of Texas",
-   "state": "TX",
-   "tz": "America/Chicago",
-   "title": "*ENFORCEMENT DOCKET NO. OG-26-00033645 (CONTINUED)",
-   "start": "2026-12-14T09:00:00-06:00",
-   "end": "2026-12-14T12:00:00-06:00",
-   "all_day": false,
-   "location": "",
-   "description": "*DOCKET NO. OG-26-00033645 Enforcement Action Against Large Operating LLC (Operator No. 486623) For Violations of Statewide Rules on the Pitcher, H. C. Etal (10-00797) Lease, Well No(s). 6, Panhandle Hutchinson County Fld. Field, Hutchinson County, Texas ALJ: TREVOR D. HANCE *IN-PERSON* *CONTINUED TO JANUARY 25, 2027*",
-   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
-   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
-   "dockets": [
-    "OG-26-00033645"
-   ],
-   "event_type": "evidentiary_hearing",
-   "event_type_label": "Evidentiary Hearing",
-   "relevance": "High",
-   "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
-   "uid": "e3abf0120f9c2744d75b@psc-calendar",
    "start_date": "2026-12-14"
   },
   {
@@ -4556,7 +4554,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "215af8accf09f65b6860@psc-calendar",
    "start_date": "2026-12-14"
   },
@@ -4578,7 +4576,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a0a897870d4b1461f0e7@psc-calendar",
    "start_date": "2026-12-14"
   },
@@ -4602,7 +4600,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "277f56189e15b88984dc@psc-calendar",
    "start_date": "2026-12-14"
   },
@@ -4626,7 +4624,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "6bafc75508618e71d0e7@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4650,7 +4648,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "bb1fdfa38aa5df1a01b1@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4672,7 +4670,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cb8ab535c5a980a60286@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4694,7 +4692,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1e44c11346803a7d3779@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4716,7 +4714,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8aa7737defb1970a8cb9@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4738,7 +4736,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "46cc4301c79a160b6e1b@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4760,7 +4758,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "01d79a8621f024a859da@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4782,7 +4780,7 @@
    "event_type_label": "Decision / Order",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "077d38268b6653a4d53b@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4804,7 +4802,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "16c14cea0bd54158254b@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4833,7 +4831,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f3949100014672e91c88@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4862,7 +4860,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "31555ea7125dc7f6279a@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4884,7 +4882,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b3f1ab06a1d6fe9bedb2@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4908,7 +4906,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "0d1004c8048a9bea2267@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4930,7 +4928,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4dcffddbff0b62f1a171@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4952,7 +4950,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "6bb1a754b8ce9e537d5f@psc-calendar",
    "start_date": "2026-12-15"
   },
@@ -4974,7 +4972,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "70c7b5605ed04309e21e@psc-calendar",
    "start_date": "2026-12-16"
   },
@@ -4996,7 +4994,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b9120501559969760120@psc-calendar",
    "start_date": "2026-12-16"
   },
@@ -5018,7 +5016,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "3290a3d630fae7e7e2a6@psc-calendar",
    "start_date": "2026-12-16"
   },
@@ -5040,7 +5038,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "27b28c3e4c71d1c86c7f@psc-calendar",
    "start_date": "2026-12-16"
   },
@@ -5062,32 +5060,8 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cdb17fe9796eee44c90d@psc-calendar",
-   "start_date": "2026-12-16"
-  },
-  {
-   "commission": "TX-RRC",
-   "commission_name": "Railroad Commission of Texas",
-   "state": "TX",
-   "tz": "America/Chicago",
-   "title": "*TEXANA OPERATING COMPANY-DOCKET NO. OG-26-00033131",
-   "start": "2026-12-16T09:00:00-06:00",
-   "end": "2026-12-16T12:00:00-06:00",
-   "all_day": false,
-   "location": "VIDEO CONFERENCE",
-   "description": "*DOCKET NO. OG-26-00033131 TEXANA OPERATING COMPANY INACTIVE WELL REQUIREMENTS (RULE 15, HEARING) ALJ: A. TRAVIS DONALD EXAMINER: JAKE HALFHILL *VIDEO CONFERENCE*",
-   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
-   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
-   "dockets": [
-    "OG-26-00033131"
-   ],
-   "event_type": "evidentiary_hearing",
-   "event_type_label": "Evidentiary Hearing",
-   "relevance": "High",
-   "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
-   "uid": "16bb402ef125526ff25e@psc-calendar",
    "start_date": "2026-12-16"
   },
   {
@@ -5110,8 +5084,32 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c2f98bdb15f6674cc66a@psc-calendar",
+   "start_date": "2026-12-16"
+  },
+  {
+   "commission": "TX-RRC",
+   "commission_name": "Railroad Commission of Texas",
+   "state": "TX",
+   "tz": "America/Chicago",
+   "title": "*TEXANA OPERATING COMPANY-DOCKET NO. OG-26-00033131",
+   "start": "2026-12-16T09:00:00-06:00",
+   "end": "2026-12-16T12:00:00-06:00",
+   "all_day": false,
+   "location": "VIDEO CONFERENCE",
+   "description": "*DOCKET NO. OG-26-00033131 TEXANA OPERATING COMPANY INACTIVE WELL REQUIREMENTS (RULE 15, HEARING) ALJ: A. TRAVIS DONALD EXAMINER: JAKE HALFHILL *VIDEO CONFERENCE*",
+   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
+   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
+   "dockets": [
+    "OG-26-00033131"
+   ],
+   "event_type": "evidentiary_hearing",
+   "event_type_label": "Evidentiary Hearing",
+   "relevance": "High",
+   "weight": 3,
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
+   "uid": "16bb402ef125526ff25e@psc-calendar",
    "start_date": "2026-12-16"
   },
   {
@@ -5132,7 +5130,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "94844bb829c576cfa20e@psc-calendar",
    "start_date": "2026-12-16"
   },
@@ -5154,7 +5152,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "293c006ae64895899077@psc-calendar",
    "start_date": "2026-12-16"
   },
@@ -5176,7 +5174,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "210a0caf0f9ed21584d5@psc-calendar",
    "start_date": "2026-12-16"
   },
@@ -5200,7 +5198,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "14393026152c2cf1a924@psc-calendar",
    "start_date": "2026-12-16"
   },
@@ -5222,7 +5220,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ef52f80fe95e7213e3bd@psc-calendar",
    "start_date": "2026-12-17"
   },
@@ -5244,7 +5242,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "3542fbb3b93eff2c8773@psc-calendar",
    "start_date": "2026-12-17"
   },
@@ -5266,7 +5264,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f0f1cc1d172805b1bb3a@psc-calendar",
    "start_date": "2026-12-17"
   },
@@ -5288,7 +5286,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "542504b1628ff36f9593@psc-calendar",
    "start_date": "2026-12-17"
   },
@@ -5310,7 +5308,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "11d405bd32c902ee8270@psc-calendar",
    "start_date": "2026-12-17"
   },
@@ -5332,7 +5330,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f9422bdea0b8b230654f@psc-calendar",
    "start_date": "2026-12-17"
   },
@@ -5354,7 +5352,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b080f7a4164e7d248461@psc-calendar",
    "start_date": "2026-12-17"
   },
@@ -5376,32 +5374,8 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "264357a2a8eb1b6d7eb2@psc-calendar",
-   "start_date": "2026-12-17"
-  },
-  {
-   "commission": "TX-RRC",
-   "commission_name": "Railroad Commission of Texas",
-   "state": "TX",
-   "tz": "America/Chicago",
-   "title": "*GREAT AMERICAN RESOURCES INC.-DOCKET NO. OG-26-00033541",
-   "start": "2026-12-17T09:00:00-06:00",
-   "end": "2026-12-17T12:00:00-06:00",
-   "all_day": false,
-   "location": "VIDEO CONFERENCE",
-   "description": "*DOCKET NO. OG-26-00033541 GREAT AMERICAN RESOURCES INC. INACTIVE WELL REQUIREMENTS (RULE 15, HEARING) ALJ: ALISSA J. ZACHARY EXAMINER: LAURYN MCFARLAND *VIDEO CONFERENCE*",
-   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
-   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
-   "dockets": [
-    "OG-26-00033541"
-   ],
-   "event_type": "evidentiary_hearing",
-   "event_type_label": "Evidentiary Hearing",
-   "relevance": "High",
-   "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
-   "uid": "43bea50ccb5e5b45d33e@psc-calendar",
    "start_date": "2026-12-17"
   },
   {
@@ -5424,8 +5398,32 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5056d26bbcadb54ab19e@psc-calendar",
+   "start_date": "2026-12-17"
+  },
+  {
+   "commission": "TX-RRC",
+   "commission_name": "Railroad Commission of Texas",
+   "state": "TX",
+   "tz": "America/Chicago",
+   "title": "*GREAT AMERICAN RESOURCES INC.-DOCKET NO. OG-26-00033541",
+   "start": "2026-12-17T09:00:00-06:00",
+   "end": "2026-12-17T12:00:00-06:00",
+   "all_day": false,
+   "location": "VIDEO CONFERENCE",
+   "description": "*DOCKET NO. OG-26-00033541 GREAT AMERICAN RESOURCES INC. INACTIVE WELL REQUIREMENTS (RULE 15, HEARING) ALJ: ALISSA J. ZACHARY EXAMINER: LAURYN MCFARLAND *VIDEO CONFERENCE*",
+   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
+   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
+   "dockets": [
+    "OG-26-00033541"
+   ],
+   "event_type": "evidentiary_hearing",
+   "event_type_label": "Evidentiary Hearing",
+   "relevance": "High",
+   "weight": 3,
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
+   "uid": "43bea50ccb5e5b45d33e@psc-calendar",
    "start_date": "2026-12-17"
   },
   {
@@ -5446,7 +5444,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "0121422eaca16125eb8e@psc-calendar",
    "start_date": "2026-12-17"
   },
@@ -5468,7 +5466,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "29be3f13ab80c31ab13f@psc-calendar",
    "start_date": "2026-12-17"
   },
@@ -5490,7 +5488,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e8247015225bef4d8e12@psc-calendar",
    "start_date": "2026-12-17"
   },
@@ -5512,7 +5510,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "aee7c9980e97b536ac6a@psc-calendar",
    "start_date": "2026-12-17"
   },
@@ -5534,7 +5532,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "da25af756be1ce160972@psc-calendar",
    "start_date": "2026-12-17"
   },
@@ -5556,7 +5554,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a533bccab5f62cf9e394@psc-calendar",
    "start_date": "2026-12-17"
   },
@@ -5578,7 +5576,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7af433373cc7300e0aa8@psc-calendar",
    "start_date": "2026-12-18"
   },
@@ -5600,7 +5598,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "598a084d20d2fc21ea6b@psc-calendar",
    "start_date": "2026-12-21"
   },
@@ -5622,7 +5620,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "58788573cb06651a8587@psc-calendar",
    "start_date": "2026-12-22"
   },
@@ -5644,7 +5642,7 @@
    "event_type_label": "Decision / Order",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a83f61adbcd6c778b834@psc-calendar",
    "start_date": "2026-12-22"
   },
@@ -5668,7 +5666,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "58c2ab52c71feea571e5@psc-calendar",
    "start_date": "2026-12-22"
   },
@@ -5690,7 +5688,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2465a3ace12859fb6a0e@psc-calendar",
    "start_date": "2026-12-22"
   },
@@ -5712,7 +5710,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "0e09743a80d795bd549f@psc-calendar",
    "start_date": "2026-12-22"
   },
@@ -5734,7 +5732,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ad65708e2a4d76fd4854@psc-calendar",
    "start_date": "2026-12-22"
   },
@@ -5756,7 +5754,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "bb749c0177caf9b62206@psc-calendar",
    "start_date": "2026-12-23"
   },
@@ -5778,7 +5776,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "0f3ad8ff8a7dbee03add@psc-calendar",
    "start_date": "2026-12-23"
   },
@@ -5800,7 +5798,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e14e4ef3b2a66dc5bda8@psc-calendar",
    "start_date": "2026-12-24"
   },
@@ -5822,7 +5820,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "97d6f72ab1b64c351a99@psc-calendar",
    "start_date": "2026-12-24"
   },
@@ -5844,7 +5842,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7e3b9c42ccced801e948@psc-calendar",
    "start_date": "2026-12-25"
   },
@@ -5866,7 +5864,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f636b149953e3457f17a@psc-calendar",
    "start_date": "2026-12-25"
   },
@@ -5890,7 +5888,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b995bb0d1d6b72ff042d@psc-calendar",
    "start_date": "2026-12-28"
   },
@@ -5912,7 +5910,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c4f639a9a478fb339337@psc-calendar",
    "start_date": "2026-12-29"
   },
@@ -5934,7 +5932,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b6020138f7af3534af9e@psc-calendar",
    "start_date": "2026-12-30"
   },
@@ -5958,7 +5956,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e4797b64eec001c412ac@psc-calendar",
    "start_date": "2026-12-30"
   },
@@ -5980,7 +5978,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e3e0281513de29557b0f@psc-calendar",
    "start_date": "2026-12-31"
   },
@@ -6004,9 +6002,31 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5b34f9b57048a3c7b4be@psc-calendar",
    "start_date": "2026-12-31"
+  },
+  {
+   "commission": "IN",
+   "commission_name": "Indiana Utility Regulatory Commission",
+   "state": "IN",
+   "tz": "America/Indiana/Indianapolis",
+   "title": "EFFECTIVE FOR GAS SERVICES RENDERED ON OR AFTER",
+   "start": "2027-01-01T00:00:00-05:00",
+   "end": null,
+   "all_day": true,
+   "location": "",
+   "description": "",
+   "url": "https://www.in.gov/iurc/files/UPDATED%20Hearings List for wk of November 2, 2026.pdf",
+   "source_url": "https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-hearings",
+   "dockets": [],
+   "event_type": "evidentiary_hearing",
+   "event_type_label": "Evidentiary Hearing",
+   "relevance": "High",
+   "weight": 3,
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
+   "uid": "525e6adb79629d87d0b2@psc-calendar",
+   "start_date": "2027-01-01"
   },
   {
    "commission": "TX-RRC",
@@ -6026,7 +6046,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "64bab88159ced640e61f@psc-calendar",
    "start_date": "2027-01-01"
   },
@@ -6048,7 +6068,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5f90d87ce34d414b589a@psc-calendar",
    "start_date": "2027-01-05"
   },
@@ -6070,7 +6090,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "40ccf85367db9c70d075@psc-calendar",
    "start_date": "2027-01-05"
   },
@@ -6092,7 +6112,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "da0b55093d6807c98128@psc-calendar",
    "start_date": "2027-01-06"
   },
@@ -6116,7 +6136,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e4929af4eb4b11e6c79b@psc-calendar",
    "start_date": "2027-01-06"
   },
@@ -6138,7 +6158,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "eadb16c3c0650d065815@psc-calendar",
    "start_date": "2027-01-07"
   },
@@ -6162,7 +6182,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "07bae26f37a4eac31865@psc-calendar",
    "start_date": "2027-01-07"
   },
@@ -6186,7 +6206,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "489356690cc133b783f6@psc-calendar",
    "start_date": "2027-01-07"
   },
@@ -6208,7 +6228,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "276de6cfdd26797a5057@psc-calendar",
    "start_date": "2027-01-07"
   },
@@ -6232,7 +6252,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5243e1d9dfdd2861101b@psc-calendar",
    "start_date": "2027-01-07"
   },
@@ -6254,7 +6274,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "6d7d128d60ca21a39dd2@psc-calendar",
    "start_date": "2027-01-08"
   },
@@ -6276,32 +6296,8 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8eef22578e86cc31cd46@psc-calendar",
-   "start_date": "2027-01-11"
-  },
-  {
-   "commission": "TX-RRC",
-   "commission_name": "Railroad Commission of Texas",
-   "state": "TX",
-   "tz": "America/Chicago",
-   "title": "*SOLARIS WATER MIDSTREAM, LLC-DOCKET NO. OG-26-00032101 ET AL",
-   "start": "2027-01-11T09:00:00-06:00",
-   "end": "2027-01-11T17:00:00-06:00",
-   "all_day": false,
-   "location": "12-124 Small Hearings Room",
-   "description": "*DOCKET NOS. OG-26-00032101, OG-26-00032102, OG-26-00032103, OG-26-00032104 SOLARIS WATER MIDSTREAM, LLC COMPLAINT PROCEEDING BLOCK A-28 (SAN ANDRES) FIELD ANDREWS COUNTY ALJ: TREVOR D. HANCE EXAMINER: ASHLEY CORRELL *IN-PERSON*",
-   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
-   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
-   "dockets": [
-    "OG-26-00032101"
-   ],
-   "event_type": "evidentiary_hearing",
-   "event_type_label": "Evidentiary Hearing",
-   "relevance": "High",
-   "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
-   "uid": "0707f9fb2f16c63ed5db@psc-calendar",
    "start_date": "2027-01-11"
   },
   {
@@ -6324,8 +6320,32 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "23c458aad5acb51a344b@psc-calendar",
+   "start_date": "2027-01-11"
+  },
+  {
+   "commission": "TX-RRC",
+   "commission_name": "Railroad Commission of Texas",
+   "state": "TX",
+   "tz": "America/Chicago",
+   "title": "*SOLARIS WATER MIDSTREAM, LLC-DOCKET NO. OG-26-00032101 ET AL",
+   "start": "2027-01-11T09:00:00-06:00",
+   "end": "2027-01-11T17:00:00-06:00",
+   "all_day": false,
+   "location": "12-124 Small Hearings Room",
+   "description": "*DOCKET NOS. OG-26-00032101, OG-26-00032102, OG-26-00032103, OG-26-00032104 SOLARIS WATER MIDSTREAM, LLC COMPLAINT PROCEEDING BLOCK A-28 (SAN ANDRES) FIELD ANDREWS COUNTY ALJ: TREVOR D. HANCE EXAMINER: ASHLEY CORRELL *IN-PERSON*",
+   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
+   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
+   "dockets": [
+    "OG-26-00032101"
+   ],
+   "event_type": "evidentiary_hearing",
+   "event_type_label": "Evidentiary Hearing",
+   "relevance": "High",
+   "weight": 3,
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
+   "uid": "0707f9fb2f16c63ed5db@psc-calendar",
    "start_date": "2027-01-11"
   },
   {
@@ -6346,7 +6366,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4bc516bd6181d972619e@psc-calendar",
    "start_date": "2027-01-12"
   },
@@ -6368,7 +6388,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b7d42f76ca3ae873a319@psc-calendar",
    "start_date": "2027-01-12"
   },
@@ -6392,7 +6412,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7ab70b08b24bb7824f57@psc-calendar",
    "start_date": "2027-01-12"
   },
@@ -6414,7 +6434,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c6f276852ab072ea3f97@psc-calendar",
    "start_date": "2027-01-12"
   },
@@ -6436,7 +6456,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ba81b8f9a276ab47a828@psc-calendar",
    "start_date": "2027-01-12"
   },
@@ -6458,7 +6478,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "051be5864f3087be6c03@psc-calendar",
    "start_date": "2027-01-12"
   },
@@ -6480,7 +6500,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cbd145011f4231c513af@psc-calendar",
    "start_date": "2027-01-12"
   },
@@ -6502,7 +6522,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7f664ba6dcda6e1933eb@psc-calendar",
    "start_date": "2027-01-12"
   },
@@ -6524,7 +6544,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "746f8d453ccd40711169@psc-calendar",
    "start_date": "2027-01-12"
   },
@@ -6546,7 +6566,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "419b4db63ce09ac14ae6@psc-calendar",
    "start_date": "2027-01-12"
   },
@@ -6570,7 +6590,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4d3ea16bba2c8c102eee@psc-calendar",
    "start_date": "2027-01-12"
   },
@@ -6592,7 +6612,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "22493415eb399eda35de@psc-calendar",
    "start_date": "2027-01-13"
   },
@@ -6614,7 +6634,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e6e75dccd2324313977c@psc-calendar",
    "start_date": "2027-01-13"
   },
@@ -6638,32 +6658,8 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "07a1e29ecc9c4c847631@psc-calendar",
-   "start_date": "2027-01-13"
-  },
-  {
-   "commission": "TX-RRC",
-   "commission_name": "Railroad Commission of Texas",
-   "state": "TX",
-   "tz": "America/Chicago",
-   "title": "*SOLARIS WATER MIDSTREAM, LLC-DOCKET NO. OG-26-00032101 ET AL",
-   "start": "2027-01-13T13:30:00-06:00",
-   "end": "2027-01-14T17:00:00-06:00",
-   "all_day": false,
-   "location": "12-124 Small Hearings Room",
-   "description": "*DOCKET NOS. OG-26-00032101, OG-26-00032102, OG-26-00032103, OG-26-00032104 SOLARIS WATER MIDSTREAM, LLC COMPLAINT PROCEEDING BLOCK A-28 (SAN ANDRES) FIELD ANDREWS COUNTY ALJ: TREVOR D. HANCE EXAMINER: ASHLEY CORRELL *IN-PERSON*",
-   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
-   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
-   "dockets": [
-    "OG-26-00032101"
-   ],
-   "event_type": "evidentiary_hearing",
-   "event_type_label": "Evidentiary Hearing",
-   "relevance": "High",
-   "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
-   "uid": "e9c008462e42c9a1c877@psc-calendar",
    "start_date": "2027-01-13"
   },
   {
@@ -6686,8 +6682,32 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7c9d3e518b15c61b059c@psc-calendar",
+   "start_date": "2027-01-13"
+  },
+  {
+   "commission": "TX-RRC",
+   "commission_name": "Railroad Commission of Texas",
+   "state": "TX",
+   "tz": "America/Chicago",
+   "title": "*SOLARIS WATER MIDSTREAM, LLC-DOCKET NO. OG-26-00032101 ET AL",
+   "start": "2027-01-13T13:30:00-06:00",
+   "end": "2027-01-14T17:00:00-06:00",
+   "all_day": false,
+   "location": "12-124 Small Hearings Room",
+   "description": "*DOCKET NOS. OG-26-00032101, OG-26-00032102, OG-26-00032103, OG-26-00032104 SOLARIS WATER MIDSTREAM, LLC COMPLAINT PROCEEDING BLOCK A-28 (SAN ANDRES) FIELD ANDREWS COUNTY ALJ: TREVOR D. HANCE EXAMINER: ASHLEY CORRELL *IN-PERSON*",
+   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
+   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
+   "dockets": [
+    "OG-26-00032101"
+   ],
+   "event_type": "evidentiary_hearing",
+   "event_type_label": "Evidentiary Hearing",
+   "relevance": "High",
+   "weight": 3,
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
+   "uid": "e9c008462e42c9a1c877@psc-calendar",
    "start_date": "2027-01-13"
   },
   {
@@ -6708,7 +6728,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "18a7f80c71f9f5770c08@psc-calendar",
    "start_date": "2027-01-13"
   },
@@ -6730,7 +6750,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "6aad46df23782fe6fdc7@psc-calendar",
    "start_date": "2027-01-14"
   },
@@ -6752,7 +6772,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4e1ec9b5c78129edda6a@psc-calendar",
    "start_date": "2027-01-14"
   },
@@ -6777,7 +6797,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "bf127fb277728cb69d87@psc-calendar",
    "start_date": "2027-01-14"
   },
@@ -6799,7 +6819,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f83e62d6363554f933c7@psc-calendar",
    "start_date": "2027-01-14"
   },
@@ -6823,7 +6843,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "74c98af48fced2c43584@psc-calendar",
    "start_date": "2027-01-14"
   },
@@ -6847,7 +6867,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d2cecb88823263362fb7@psc-calendar",
    "start_date": "2027-01-14"
   },
@@ -6869,7 +6889,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "3f5c11f6ae1e547ce7e1@psc-calendar",
    "start_date": "2027-01-14"
   },
@@ -6891,7 +6911,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "3221744e7fdc72fa0dab@psc-calendar",
    "start_date": "2027-01-14"
   },
@@ -6915,7 +6935,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c218b4daa320a7959223@psc-calendar",
    "start_date": "2027-01-14"
   },
@@ -6939,7 +6959,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "106ca35f45f8856ba983@psc-calendar",
    "start_date": "2027-01-15"
   },
@@ -6961,7 +6981,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7b359d31c5f686edaca4@psc-calendar",
    "start_date": "2027-01-18"
   },
@@ -6983,30 +7003,8 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "0e5e3e90c7c2c4506882@psc-calendar",
-   "start_date": "2027-01-19"
-  },
-  {
-   "commission": "CO",
-   "commission_name": "Colorado Public Utilities Commission",
-   "state": "CO",
-   "tz": "America/Denver",
-   "title": "HRG: 26F-0436CP Roman Lysenko v On Location Events LLC, ALJ Garvey",
-   "start": "2027-01-19T16:00:00+00:00",
-   "end": "2027-01-19T20:00:00+00:00",
-   "all_day": false,
-   "location": "Hearing Room B/Remote",
-   "description": "",
-   "url": "https://puc.colorado.gov/puccalendar",
-   "source_url": "https://calendar.google.com/calendar/ical/state.co.us_mie9aqkvh15rk34shmhs6mnfq8%40group.calendar.google.com/public/basic.ics",
-   "dockets": [],
-   "event_type": "evidentiary_hearing",
-   "event_type_label": "Evidentiary Hearing",
-   "relevance": "High",
-   "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
-   "uid": "9cf58b518f7b5f5b0b55@psc-calendar",
    "start_date": "2027-01-19"
   },
   {
@@ -7027,8 +7025,30 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d13b35bcfd2d631c5d19@psc-calendar",
+   "start_date": "2027-01-19"
+  },
+  {
+   "commission": "CO",
+   "commission_name": "Colorado Public Utilities Commission",
+   "state": "CO",
+   "tz": "America/Denver",
+   "title": "HRG: 26F-0436CP Roman Lysenko v On Location Events LLC, ALJ Garvey",
+   "start": "2027-01-19T16:00:00+00:00",
+   "end": "2027-01-19T20:00:00+00:00",
+   "all_day": false,
+   "location": "Hearing Room B/Remote",
+   "description": "",
+   "url": "https://puc.colorado.gov/puccalendar",
+   "source_url": "https://calendar.google.com/calendar/ical/state.co.us_mie9aqkvh15rk34shmhs6mnfq8%40group.calendar.google.com/public/basic.ics",
+   "dockets": [],
+   "event_type": "evidentiary_hearing",
+   "event_type_label": "Evidentiary Hearing",
+   "relevance": "High",
+   "weight": 3,
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
+   "uid": "9cf58b518f7b5f5b0b55@psc-calendar",
    "start_date": "2027-01-19"
   },
   {
@@ -7049,7 +7069,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "6dae241f23410767e442@psc-calendar",
    "start_date": "2027-01-19"
   },
@@ -7071,7 +7091,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "6ec48d2a34c853097721@psc-calendar",
    "start_date": "2027-01-20"
   },
@@ -7093,7 +7113,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ae1ac5add46aa203a87b@psc-calendar",
    "start_date": "2027-01-20"
   },
@@ -7117,7 +7137,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cdccbebc82cd217376bb@psc-calendar",
    "start_date": "2027-01-20"
   },
@@ -7141,7 +7161,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "6e17d814fced67ced5ed@psc-calendar",
    "start_date": "2027-01-20"
   },
@@ -7165,7 +7185,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "dc29fa00c744e56a0479@psc-calendar",
    "start_date": "2027-01-20"
   },
@@ -7189,7 +7209,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ad7e14885f146e9359ec@psc-calendar",
    "start_date": "2027-01-20"
   },
@@ -7213,7 +7233,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d4b83ac8e12950373b6f@psc-calendar",
    "start_date": "2027-01-20"
   },
@@ -7235,7 +7255,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4a8def97bef705f439ec@psc-calendar",
    "start_date": "2027-01-20"
   },
@@ -7257,7 +7277,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "9e875ac9351c344f4d25@psc-calendar",
    "start_date": "2027-01-21"
   },
@@ -7279,32 +7299,8 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "421f28585dfc5f32389b@psc-calendar",
-   "start_date": "2027-01-21"
-  },
-  {
-   "commission": "TX-RRC",
-   "commission_name": "Railroad Commission of Texas",
-   "state": "TX",
-   "tz": "America/Chicago",
-   "title": "*EOG RESOURCES, INC.-DOCKET NO. OG-26-00030701",
-   "start": "2027-01-21T09:00:00-06:00",
-   "end": "2027-01-22T17:00:00-06:00",
-   "all_day": false,
-   "location": "12-124 Small Hearings Room",
-   "description": "*DOCKET NO. OG-26-00030701 EOG RESOURCES, INC. COMPLAINT PROCEEDING EAGLEVILLE (EAGLE FORD-1) FIELD GONZALES COUNTY ALJ: MANDY S. PATEL EXAMINER: ASHLEY CORRELL *IN-PERSON*",
-   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
-   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
-   "dockets": [
-    "OG-26-00030701"
-   ],
-   "event_type": "evidentiary_hearing",
-   "event_type_label": "Evidentiary Hearing",
-   "relevance": "High",
-   "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
-   "uid": "9a2a3ba25700f49f4724@psc-calendar",
    "start_date": "2027-01-21"
   },
   {
@@ -7327,8 +7323,32 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cff73fac172410809f11@psc-calendar",
+   "start_date": "2027-01-21"
+  },
+  {
+   "commission": "TX-RRC",
+   "commission_name": "Railroad Commission of Texas",
+   "state": "TX",
+   "tz": "America/Chicago",
+   "title": "*EOG RESOURCES, INC.-DOCKET NO. OG-26-00030701",
+   "start": "2027-01-21T09:00:00-06:00",
+   "end": "2027-01-22T17:00:00-06:00",
+   "all_day": false,
+   "location": "12-124 Small Hearings Room",
+   "description": "*DOCKET NO. OG-26-00030701 EOG RESOURCES, INC. COMPLAINT PROCEEDING EAGLEVILLE (EAGLE FORD-1) FIELD GONZALES COUNTY ALJ: MANDY S. PATEL EXAMINER: ASHLEY CORRELL *IN-PERSON*",
+   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
+   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
+   "dockets": [
+    "OG-26-00030701"
+   ],
+   "event_type": "evidentiary_hearing",
+   "event_type_label": "Evidentiary Hearing",
+   "relevance": "High",
+   "weight": 3,
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
+   "uid": "9a2a3ba25700f49f4724@psc-calendar",
    "start_date": "2027-01-21"
   },
   {
@@ -7349,7 +7369,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "67a10acecbe8cbcf9dce@psc-calendar",
    "start_date": "2027-01-21"
   },
@@ -7371,7 +7391,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "dee26c3ca0ea4e355c8d@psc-calendar",
    "start_date": "2027-01-21"
   },
@@ -7393,33 +7413,9 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1b5750f98b3043bd0a66@psc-calendar",
    "start_date": "2027-01-21"
-  },
-  {
-   "commission": "TX-RRC",
-   "commission_name": "Railroad Commission of Texas",
-   "state": "TX",
-   "tz": "America/Chicago",
-   "title": "*J.P. OIL COMPANY, INC.-DOCKET NO. OG-26-00033757",
-   "start": "2027-01-22T09:00:00-06:00",
-   "end": "2027-01-22T17:00:00-06:00",
-   "all_day": false,
-   "location": "12-126 Large Hearings Room",
-   "description": "*DOCKET NO. OG-26-00033757 J.P. OIL COMPANY, INC. CH4 APPLICATIONS- PERMIT TO OPERATE A WASTE MANAGEMENT FACILITY TITUS COUNTY EXAMINER: JAKE HALFHILL ALJ: ALISSA J. ZACHARY *VIDEO CONFERENCE*",
-   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
-   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
-   "dockets": [
-    "OG-26-00033757"
-   ],
-   "event_type": "evidentiary_hearing",
-   "event_type_label": "Evidentiary Hearing",
-   "relevance": "High",
-   "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
-   "uid": "f3f7ece4c80c995dfb7a@psc-calendar",
-   "start_date": "2027-01-22"
   },
   {
    "commission": "TX-RRC",
@@ -7441,8 +7437,32 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c3aee88eebbc4a688b31@psc-calendar",
+   "start_date": "2027-01-22"
+  },
+  {
+   "commission": "TX-RRC",
+   "commission_name": "Railroad Commission of Texas",
+   "state": "TX",
+   "tz": "America/Chicago",
+   "title": "*J.P. OIL COMPANY, INC.-DOCKET NO. OG-26-00033757",
+   "start": "2027-01-22T09:00:00-06:00",
+   "end": "2027-01-22T17:00:00-06:00",
+   "all_day": false,
+   "location": "12-126 Large Hearings Room",
+   "description": "*DOCKET NO. OG-26-00033757 J.P. OIL COMPANY, INC. CH4 APPLICATIONS- PERMIT TO OPERATE A WASTE MANAGEMENT FACILITY TITUS COUNTY EXAMINER: JAKE HALFHILL ALJ: ALISSA J. ZACHARY *VIDEO CONFERENCE*",
+   "url": "https://www.rrc.texas.gov/hearings/hearings-calendar/",
+   "source_url": "https://outlook.office365.com/owa/calendar/12df60392a5b4b46896cb5140c9bd191@rrc.texas.gov/811655264c4c474e8f9a144c8d0c56172702639553116114065/calendar.ics",
+   "dockets": [
+    "OG-26-00033757"
+   ],
+   "event_type": "evidentiary_hearing",
+   "event_type_label": "Evidentiary Hearing",
+   "relevance": "High",
+   "weight": 3,
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
+   "uid": "f3f7ece4c80c995dfb7a@psc-calendar",
    "start_date": "2027-01-22"
   },
   {
@@ -7465,7 +7485,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "77c7938dcde82a7c0036@psc-calendar",
    "start_date": "2027-01-22"
   },
@@ -7487,7 +7507,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c7a69822c8c4aa573055@psc-calendar",
    "start_date": "2027-01-25"
   },
@@ -7511,7 +7531,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a2889aba288d81beccd7@psc-calendar",
    "start_date": "2027-01-25"
   },
@@ -7535,7 +7555,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "364f2ef45d81d15c8894@psc-calendar",
    "start_date": "2027-01-25"
   },
@@ -7557,7 +7577,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "fc76909a9fa269fb99cb@psc-calendar",
    "start_date": "2027-01-25"
   },
@@ -7579,7 +7599,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "19f82c7db310aff32477@psc-calendar",
    "start_date": "2027-01-25"
   },
@@ -7603,7 +7623,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1174cae77b1b565a9e47@psc-calendar",
    "start_date": "2027-01-25"
   },
@@ -7627,7 +7647,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e89f184d303ef7833a32@psc-calendar",
    "start_date": "2027-01-25"
   },
@@ -7649,7 +7669,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d7c3316bd0428f45b3b8@psc-calendar",
    "start_date": "2027-01-26"
   },
@@ -7673,7 +7693,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "63307ffa4aedb8f0063b@psc-calendar",
    "start_date": "2027-01-26"
   },
@@ -7697,7 +7717,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "3c5a8f35100a2d34137f@psc-calendar",
    "start_date": "2027-01-26"
   },
@@ -7721,7 +7741,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1a17becd26509da8a130@psc-calendar",
    "start_date": "2027-01-26"
   },
@@ -7745,7 +7765,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5e83611f587269f54294@psc-calendar",
    "start_date": "2027-01-26"
   },
@@ -7767,7 +7787,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "beff804f5cfa119bf960@psc-calendar",
    "start_date": "2027-01-26"
   },
@@ -7789,7 +7809,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2c4fb217972feac42b2b@psc-calendar",
    "start_date": "2027-01-27"
   },
@@ -7813,7 +7833,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "05913c2e0e407056f608@psc-calendar",
    "start_date": "2027-01-27"
   },
@@ -7835,7 +7855,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5f01ab7e4e5d23c104c9@psc-calendar",
    "start_date": "2027-01-27"
   },
@@ -7860,7 +7880,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c7f1959425eae9641922@psc-calendar",
    "start_date": "2027-01-27"
   },
@@ -7884,7 +7904,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cd444beddc627bb26313@psc-calendar",
    "start_date": "2027-01-27"
   },
@@ -7906,7 +7926,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "bdbacd5e6ec9878d9e5d@psc-calendar",
    "start_date": "2027-01-27"
   },
@@ -7928,7 +7948,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2e6790e5e8a83e2d8a96@psc-calendar",
    "start_date": "2027-01-28"
   },
@@ -7952,7 +7972,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "779a6888189e183c14a7@psc-calendar",
    "start_date": "2027-01-28"
   },
@@ -7976,7 +7996,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "aab3b7cb47594c270571@psc-calendar",
    "start_date": "2027-01-28"
   },
@@ -7998,7 +8018,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f70228bd8664c4a0c6f0@psc-calendar",
    "start_date": "2027-01-28"
   },
@@ -8022,7 +8042,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "37124bb051c9123e0a6c@psc-calendar",
    "start_date": "2027-01-28"
   },
@@ -8046,7 +8066,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "168c9d393d8b05a06f79@psc-calendar",
    "start_date": "2027-01-28"
   },
@@ -8068,7 +8088,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c506bcf740f9a1747657@psc-calendar",
    "start_date": "2027-01-29"
   },
@@ -8092,7 +8112,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "962136969db2e20026ad@psc-calendar",
    "start_date": "2027-01-29"
   },
@@ -8114,7 +8134,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "58f6d8b177535886bbfb@psc-calendar",
    "start_date": "2027-02-01"
   },
@@ -8136,7 +8156,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2723a37e4c69f4ecc625@psc-calendar",
    "start_date": "2027-02-01"
   },
@@ -8160,7 +8180,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "748da692db0b296d27b5@psc-calendar",
    "start_date": "2027-02-02"
   },
@@ -8182,7 +8202,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7fe3f1b100933305f155@psc-calendar",
    "start_date": "2027-02-02"
   },
@@ -8204,7 +8224,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "08189bc1697ebbbba898@psc-calendar",
    "start_date": "2027-02-03"
   },
@@ -8226,7 +8246,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cebf76b84c37c1e35e32@psc-calendar",
    "start_date": "2027-02-03"
   },
@@ -8248,7 +8268,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "eeed6ce214c105630c89@psc-calendar",
    "start_date": "2027-02-03"
   },
@@ -8270,7 +8290,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "9c42108717ed9a5f3505@psc-calendar",
    "start_date": "2027-02-04"
   },
@@ -8292,7 +8312,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "fcd45e8f925c52be5d5f@psc-calendar",
    "start_date": "2027-02-04"
   },
@@ -8314,7 +8334,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e7da7155f4aecc29ba14@psc-calendar",
    "start_date": "2027-02-04"
   },
@@ -8336,7 +8356,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f9556913659645f02887@psc-calendar",
    "start_date": "2027-02-04"
   },
@@ -8358,7 +8378,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f132904e08db0ad28c95@psc-calendar",
    "start_date": "2027-02-04"
   },
@@ -8380,7 +8400,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d583d913da4f51357190@psc-calendar",
    "start_date": "2027-02-04"
   },
@@ -8402,7 +8422,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "faa67f1d239e54a254d7@psc-calendar",
    "start_date": "2027-02-04"
   },
@@ -8424,7 +8444,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "422268b75a29e87396b2@psc-calendar",
    "start_date": "2027-02-09"
   },
@@ -8446,7 +8466,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "356da60aae97b1ad98fd@psc-calendar",
    "start_date": "2027-02-09"
   },
@@ -8468,7 +8488,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4e2d4f20c847682b16c9@psc-calendar",
    "start_date": "2027-02-10"
   },
@@ -8490,7 +8510,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "448570cb3ea304e1a2c8@psc-calendar",
    "start_date": "2027-02-11"
   },
@@ -8512,7 +8532,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c5fe26cbef97b0eb8e01@psc-calendar",
    "start_date": "2027-02-11"
   },
@@ -8536,7 +8556,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "15f7e99bd3e0ce2f85dc@psc-calendar",
    "start_date": "2027-02-11"
   },
@@ -8558,7 +8578,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e37fa547edd2e77db20f@psc-calendar",
    "start_date": "2027-02-11"
   },
@@ -8582,7 +8602,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "49e3b1844954bb0cd47b@psc-calendar",
    "start_date": "2027-02-12"
   },
@@ -8604,7 +8624,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8ae76bbedc81b9f3298d@psc-calendar",
    "start_date": "2027-02-12"
   },
@@ -8626,7 +8646,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1535cde328d20786b7ed@psc-calendar",
    "start_date": "2027-02-15"
   },
@@ -8648,7 +8668,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f7ce15a22d5c493799a3@psc-calendar",
    "start_date": "2027-02-16"
   },
@@ -8670,7 +8690,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f171855c26b9b5bcc1fe@psc-calendar",
    "start_date": "2027-02-17"
   },
@@ -8692,7 +8712,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "64c03310bc8af2a4a9be@psc-calendar",
    "start_date": "2027-02-17"
   },
@@ -8714,7 +8734,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "be52044379f58d49379d@psc-calendar",
    "start_date": "2027-02-17"
   },
@@ -8736,7 +8756,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cf54a1cdcc3bac078c85@psc-calendar",
    "start_date": "2027-02-17"
   },
@@ -8760,7 +8780,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "baa8222cd4f3657a8104@psc-calendar",
    "start_date": "2027-02-17"
   },
@@ -8782,7 +8802,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "6110352327a6dbfc2371@psc-calendar",
    "start_date": "2027-02-18"
   },
@@ -8804,7 +8824,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e6ace389062480db238d@psc-calendar",
    "start_date": "2027-02-18"
   },
@@ -8826,7 +8846,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d933340aa965ff620184@psc-calendar",
    "start_date": "2027-02-18"
   },
@@ -8848,7 +8868,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "94aa806b9cd355efeaac@psc-calendar",
    "start_date": "2027-02-23"
   },
@@ -8870,7 +8890,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b534c9102403ac585a97@psc-calendar",
    "start_date": "2027-02-23"
   },
@@ -8894,7 +8914,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7289ef45f9adb693694b@psc-calendar",
    "start_date": "2027-02-23"
   },
@@ -8916,7 +8936,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "88e4f801159d6e0fd486@psc-calendar",
    "start_date": "2027-02-23"
   },
@@ -8938,7 +8958,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2ea0be1d18c32ac15352@psc-calendar",
    "start_date": "2027-02-23"
   },
@@ -8960,7 +8980,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5d8731014c4fbd04148c@psc-calendar",
    "start_date": "2027-02-24"
   },
@@ -8982,7 +9002,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ea463a9359e137930ccb@psc-calendar",
    "start_date": "2027-02-24"
   },
@@ -9004,7 +9024,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "729e7acd6589fcb28653@psc-calendar",
    "start_date": "2027-02-25"
   },
@@ -9028,7 +9048,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "06d6d5e0c7adfe2573e1@psc-calendar",
    "start_date": "2027-02-25"
   },
@@ -9050,7 +9070,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d877ed2846d9f7e73d9d@psc-calendar",
    "start_date": "2027-02-25"
   },
@@ -9072,7 +9092,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "90a57b7a48304e39bb46@psc-calendar",
    "start_date": "2027-02-25"
   },
@@ -9094,7 +9114,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "96957c03e682806e7ab6@psc-calendar",
    "start_date": "2027-02-25"
   },
@@ -9116,7 +9136,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "54d53041a8ef3484d65e@psc-calendar",
    "start_date": "2027-03-01"
   },
@@ -9138,7 +9158,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b03299833bfa6c1c6096@psc-calendar",
    "start_date": "2027-03-02"
   },
@@ -9160,7 +9180,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "785edc47cad66ccf93f8@psc-calendar",
    "start_date": "2027-03-03"
   },
@@ -9182,7 +9202,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d3713fce0bc64212ad31@psc-calendar",
    "start_date": "2027-03-04"
   },
@@ -9204,7 +9224,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c7925b05cac8c23449de@psc-calendar",
    "start_date": "2027-03-08"
   },
@@ -9226,7 +9246,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "122883056364f827c44a@psc-calendar",
    "start_date": "2027-03-09"
   },
@@ -9248,7 +9268,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "907eb2b570328e3f235a@psc-calendar",
    "start_date": "2027-03-09"
   },
@@ -9270,7 +9290,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8195cb96703789b71422@psc-calendar",
    "start_date": "2027-03-10"
   },
@@ -9292,7 +9312,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "3b310ee3cadfdc893912@psc-calendar",
    "start_date": "2027-03-10"
   },
@@ -9314,7 +9334,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "0a8d9dfa3e6cf703070d@psc-calendar",
    "start_date": "2027-03-11"
   },
@@ -9336,7 +9356,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5a43b9e6b3659a9c7a16@psc-calendar",
    "start_date": "2027-03-11"
   },
@@ -9358,7 +9378,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1a772af6f49b42cc7885@psc-calendar",
    "start_date": "2027-03-11"
   },
@@ -9380,7 +9400,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e31f8284e9fddeb361d4@psc-calendar",
    "start_date": "2027-03-11"
   },
@@ -9402,7 +9422,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "908386d85251af5d6bc1@psc-calendar",
    "start_date": "2027-03-17"
   },
@@ -9424,7 +9444,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1b5c31e253f20ea29754@psc-calendar",
    "start_date": "2027-03-17"
   },
@@ -9446,7 +9466,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c083e2946ea398be980b@psc-calendar",
    "start_date": "2027-03-18"
   },
@@ -9468,7 +9488,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "366142b9f8b12cd167df@psc-calendar",
    "start_date": "2027-03-23"
   },
@@ -9490,7 +9510,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7c62231ff7eb8d3020da@psc-calendar",
    "start_date": "2027-03-24"
   },
@@ -9512,7 +9532,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "de0caed400205abebb82@psc-calendar",
    "start_date": "2027-03-25"
   },
@@ -9534,7 +9554,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c8c6b5536e419cd9b9a5@psc-calendar",
    "start_date": "2027-03-25"
   },
@@ -9556,7 +9576,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "0c4022f323330a484f53@psc-calendar",
    "start_date": "2027-03-25"
   },
@@ -9578,7 +9598,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "0d301d09cab7295fc3b9@psc-calendar",
    "start_date": "2027-03-25"
   },
@@ -9600,7 +9620,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "554588a4eab086acbe56@psc-calendar",
    "start_date": "2027-03-25"
   },
@@ -9622,7 +9642,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "07337e3db0be23b9670f@psc-calendar",
    "start_date": "2027-03-30"
   },
@@ -9644,7 +9664,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d4ab97ee431f91c4a529@psc-calendar",
    "start_date": "2027-03-30"
   },
@@ -9666,7 +9686,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cccefd2ef898655241f0@psc-calendar",
    "start_date": "2027-03-31"
   },
@@ -9688,7 +9708,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f7b0a7287b4b2df88e76@psc-calendar",
    "start_date": "2027-03-31"
   },
@@ -9710,7 +9730,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8e6ec30aa6fdd65c5b27@psc-calendar",
    "start_date": "2027-04-01"
   },
@@ -9732,7 +9752,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "67d24155121892813b8f@psc-calendar",
    "start_date": "2027-04-01"
   },
@@ -9754,7 +9774,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8aec8392d9912aa10cff@psc-calendar",
    "start_date": "2027-04-08"
   },
@@ -9776,7 +9796,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a434a78887ad283e780c@psc-calendar",
    "start_date": "2027-04-08"
   },
@@ -9798,7 +9818,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b57dcf22492f142bde79@psc-calendar",
    "start_date": "2027-04-08"
   },
@@ -9820,7 +9840,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "25c54877ae030c558965@psc-calendar",
    "start_date": "2027-04-08"
   },
@@ -9842,7 +9862,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1a7ec539d38fde60d3a2@psc-calendar",
    "start_date": "2027-04-14"
   },
@@ -9864,7 +9884,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "59db2e81f2dd19764eb7@psc-calendar",
    "start_date": "2027-04-15"
   },
@@ -9888,7 +9908,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "17ba45b832b0a0832318@psc-calendar",
    "start_date": "2027-04-19"
   },
@@ -9910,7 +9930,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "aa5ed672f0ab34c16a63@psc-calendar",
    "start_date": "2027-04-20"
   },
@@ -9934,7 +9954,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "352cead1af96b3d48cf5@psc-calendar",
    "start_date": "2027-04-20"
   },
@@ -9956,7 +9976,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d48ce59feee5374ec3a5@psc-calendar",
    "start_date": "2027-04-21"
   },
@@ -9978,7 +9998,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "00cb98e3ec2e1afa4f85@psc-calendar",
    "start_date": "2027-04-21"
   },
@@ -10000,7 +10020,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "dded1df9babf2de5f50e@psc-calendar",
    "start_date": "2027-04-22"
   },
@@ -10022,7 +10042,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b321c0bfd99be4de73f8@psc-calendar",
    "start_date": "2027-04-22"
   },
@@ -10044,7 +10064,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "6286759942f59915d06c@psc-calendar",
    "start_date": "2027-04-27"
   },
@@ -10066,7 +10086,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f943471d100e592a20f6@psc-calendar",
    "start_date": "2027-04-27"
   },
@@ -10088,7 +10108,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2f5842c91d7b4006d8f7@psc-calendar",
    "start_date": "2027-04-28"
   },
@@ -10110,7 +10130,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "99b99a1d37b6e0e8bb46@psc-calendar",
    "start_date": "2027-04-29"
   },
@@ -10132,7 +10152,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "98f1f1657a9111fafe82@psc-calendar",
    "start_date": "2027-04-29"
   },
@@ -10154,7 +10174,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "bd94cd6d83d1fb2f932c@psc-calendar",
    "start_date": "2027-05-05"
   },
@@ -10176,7 +10196,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a36e40cf044c1e571541@psc-calendar",
    "start_date": "2027-05-06"
   },
@@ -10198,7 +10218,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "12f0236fd70b6bccc424@psc-calendar",
    "start_date": "2027-05-06"
   },
@@ -10220,7 +10240,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2c477952b8c134d61242@psc-calendar",
    "start_date": "2027-05-11"
   },
@@ -10242,7 +10262,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e3e959139d485cca10f9@psc-calendar",
    "start_date": "2027-05-13"
   },
@@ -10264,7 +10284,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8c079dc058a54a15c2aa@psc-calendar",
    "start_date": "2027-05-13"
   },
@@ -10286,7 +10306,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f4672c92cf03e8614654@psc-calendar",
    "start_date": "2027-05-13"
   },
@@ -10308,7 +10328,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4f63cf6e268bd3ed8d49@psc-calendar",
    "start_date": "2027-05-13"
   },
@@ -10330,7 +10350,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4a32fde25cbc3a5a110e@psc-calendar",
    "start_date": "2027-05-13"
   },
@@ -10352,7 +10372,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4e0c53f1dd37bca3f136@psc-calendar",
    "start_date": "2027-05-18"
   },
@@ -10374,7 +10394,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "db3355595f6f97c51f62@psc-calendar",
    "start_date": "2027-05-19"
   },
@@ -10396,7 +10416,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "3983b710602564baa166@psc-calendar",
    "start_date": "2027-05-20"
   },
@@ -10420,7 +10440,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e9ebece542d41865ed9a@psc-calendar",
    "start_date": "2027-05-20"
   },
@@ -10442,7 +10462,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "2a94289a176a3b3b21a8@psc-calendar",
    "start_date": "2027-05-20"
   },
@@ -10464,7 +10484,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b793520929b57bcb49eb@psc-calendar",
    "start_date": "2027-05-25"
   },
@@ -10486,7 +10506,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "73a1d433ec925dbad18d@psc-calendar",
    "start_date": "2027-05-27"
   },
@@ -10508,7 +10528,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4d29babd3b9a03e93e9c@psc-calendar",
    "start_date": "2027-05-27"
   },
@@ -10530,7 +10550,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "187b063456553afcaa6a@psc-calendar",
    "start_date": "2027-05-31"
   },
@@ -10552,7 +10572,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "6329f32918a0a958f6d5@psc-calendar",
    "start_date": "2027-06-03"
   },
@@ -10574,7 +10594,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "39659e4a83fcd82c7530@psc-calendar",
    "start_date": "2027-06-03"
   },
@@ -10596,7 +10616,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1e2aff2888d30fe79067@psc-calendar",
    "start_date": "2027-06-08"
   },
@@ -10618,7 +10638,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "3a7b94f22fbacb365439@psc-calendar",
    "start_date": "2027-06-08"
   },
@@ -10640,7 +10660,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b46143fe5e6ce23d5eeb@psc-calendar",
    "start_date": "2027-06-10"
   },
@@ -10662,7 +10682,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8df765fb568ef153115f@psc-calendar",
    "start_date": "2027-06-10"
   },
@@ -10684,7 +10704,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4eb52841c1a300f01aa8@psc-calendar",
    "start_date": "2027-06-11"
   },
@@ -10706,7 +10726,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1730593056619cb7eaae@psc-calendar",
    "start_date": "2027-06-14"
   },
@@ -10728,7 +10748,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ee5fa50523f015566720@psc-calendar",
    "start_date": "2027-06-16"
   },
@@ -10750,7 +10770,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ee5afddd33931d673a46@psc-calendar",
    "start_date": "2027-06-17"
   },
@@ -10772,7 +10792,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ddf0c003f3609aa605c1@psc-calendar",
    "start_date": "2027-06-24"
   },
@@ -10794,7 +10814,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "bbb14f60e547fcd2438a@psc-calendar",
    "start_date": "2027-06-24"
   },
@@ -10816,7 +10836,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cb2f9fc12bc1a7210329@psc-calendar",
    "start_date": "2027-06-29"
   },
@@ -10838,7 +10858,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "8fb9720789c8961af86c@psc-calendar",
    "start_date": "2027-06-29"
   },
@@ -10860,7 +10880,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "6e10cfd14ba17a9cf393@psc-calendar",
    "start_date": "2027-06-30"
   },
@@ -10882,7 +10902,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "50d67f32fa586ae5eb27@psc-calendar",
    "start_date": "2027-07-08"
   },
@@ -10904,7 +10924,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7b632c5d0930ee974572@psc-calendar",
    "start_date": "2027-07-08"
   },
@@ -10926,7 +10946,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ab02fe772691ba3597b5@psc-calendar",
    "start_date": "2027-07-08"
   },
@@ -10948,7 +10968,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "368ef9f8ff08b40f9cfb@psc-calendar",
    "start_date": "2027-07-08"
   },
@@ -10970,7 +10990,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "215ca5eb462490effc4f@psc-calendar",
    "start_date": "2027-07-13"
   },
@@ -10992,7 +11012,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e02e56a6935d2fbcae03@psc-calendar",
    "start_date": "2027-07-14"
   },
@@ -11014,7 +11034,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b72c6a3a8729ae13aad8@psc-calendar",
    "start_date": "2027-07-15"
   },
@@ -11036,7 +11056,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e087820ebae0b3c8f740@psc-calendar",
    "start_date": "2027-07-22"
   },
@@ -11058,7 +11078,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "614dc87a035d4a2203c3@psc-calendar",
    "start_date": "2027-07-27"
   },
@@ -11080,7 +11100,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "b7cd35ed57bb30b578c7@psc-calendar",
    "start_date": "2027-07-29"
   },
@@ -11102,7 +11122,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "847287496c386356daff@psc-calendar",
    "start_date": "2027-07-29"
   },
@@ -11124,7 +11144,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "21f0787b81c84ca51c01@psc-calendar",
    "start_date": "2027-07-29"
   },
@@ -11146,7 +11166,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "060528db612c5fcf4692@psc-calendar",
    "start_date": "2027-08-05"
   },
@@ -11168,7 +11188,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "f26a17e239cfe71b5f77@psc-calendar",
    "start_date": "2027-08-10"
   },
@@ -11190,7 +11210,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a88d62ba440587476f9b@psc-calendar",
    "start_date": "2027-08-12"
   },
@@ -11212,7 +11232,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1f397ee58c68dad610dd@psc-calendar",
    "start_date": "2027-08-18"
   },
@@ -11234,7 +11254,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "132f293df4c20f336403@psc-calendar",
    "start_date": "2027-08-18"
   },
@@ -11256,7 +11276,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c1e5f551cdb819635eb9@psc-calendar",
    "start_date": "2027-08-19"
   },
@@ -11278,7 +11298,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "fc6c1f7f080eedf0cd66@psc-calendar",
    "start_date": "2027-08-26"
   },
@@ -11300,7 +11320,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e1533b79ec94aa77ac12@psc-calendar",
    "start_date": "2027-08-31"
   },
@@ -11322,7 +11342,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "e08a394dd6a061e36cdd@psc-calendar",
    "start_date": "2027-09-02"
   },
@@ -11344,7 +11364,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "910bbfeae46538b6849f@psc-calendar",
    "start_date": "2027-09-02"
   },
@@ -11366,7 +11386,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "42b49845f5e7f5eeeb45@psc-calendar",
    "start_date": "2027-09-09"
   },
@@ -11388,7 +11408,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "dd0da37db3c19b9aed96@psc-calendar",
    "start_date": "2027-09-14"
   },
@@ -11410,7 +11430,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "abd8a1ad420fbcb2dae6@psc-calendar",
    "start_date": "2027-09-15"
   },
@@ -11432,7 +11452,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "31a300882810d15f6ecc@psc-calendar",
    "start_date": "2027-09-16"
   },
@@ -11454,7 +11474,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d7812a22bc82263e6ed7@psc-calendar",
    "start_date": "2027-09-23"
   },
@@ -11476,7 +11496,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "04d714b25bc6f1fb5a9f@psc-calendar",
    "start_date": "2027-09-28"
   },
@@ -11498,7 +11518,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "3c16d90715980376eac5@psc-calendar",
    "start_date": "2027-09-30"
   },
@@ -11520,7 +11540,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7df8b65c093e51d11529@psc-calendar",
    "start_date": "2027-09-30"
   },
@@ -11542,7 +11562,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c8c92251f002b6e2d936@psc-calendar",
    "start_date": "2027-10-07"
   },
@@ -11564,7 +11584,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "bc36a6da7846830be2a8@psc-calendar",
    "start_date": "2027-10-12"
   },
@@ -11586,7 +11606,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7c8d5457124ca2a3e9e5@psc-calendar",
    "start_date": "2027-10-14"
   },
@@ -11608,7 +11628,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "106d2d33584db4f86284@psc-calendar",
    "start_date": "2027-10-20"
   },
@@ -11630,7 +11650,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "c758fce10e64a77521de@psc-calendar",
    "start_date": "2027-10-26"
   },
@@ -11652,7 +11672,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "fb8c60d94b739c1f36a1@psc-calendar",
    "start_date": "2027-10-28"
   },
@@ -11674,7 +11694,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5cc684a0604f2ad1f288@psc-calendar",
    "start_date": "2027-10-28"
   },
@@ -11698,7 +11718,7 @@
    "event_type_label": "Evidentiary Hearing",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "bb6f4c75fc20dbfa53e0@psc-calendar",
    "start_date": "2027-11-03"
   },
@@ -11720,7 +11740,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4ef4e039c7d8e8e078c1@psc-calendar",
    "start_date": "2027-11-09"
   },
@@ -11742,7 +11762,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "7071e9d1a5e27a1eceb0@psc-calendar",
    "start_date": "2027-11-12"
   },
@@ -11764,7 +11784,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "cdb9a8962d928cc8d7ec@psc-calendar",
    "start_date": "2027-11-12"
   },
@@ -11786,7 +11806,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "07f8c54c3034627efb09@psc-calendar",
    "start_date": "2027-11-17"
   },
@@ -11808,7 +11828,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "5728ad8cb0902616036a@psc-calendar",
    "start_date": "2027-11-23"
   },
@@ -11830,7 +11850,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "464ab2d8861ad86b4d02@psc-calendar",
    "start_date": "2027-11-24"
   },
@@ -11852,7 +11872,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "a05e8021a38eeb2bcd7d@psc-calendar",
    "start_date": "2027-11-30"
   },
@@ -11874,7 +11894,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "667b5bad215882e8b1a7@psc-calendar",
    "start_date": "2027-12-01"
   },
@@ -11896,7 +11916,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "ce7d464b082f85c2ead6@psc-calendar",
    "start_date": "2027-12-02"
   },
@@ -11918,7 +11938,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "1872d387ebc4c5128646@psc-calendar",
    "start_date": "2027-12-09"
   },
@@ -11940,7 +11960,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "86e32efda4e2e2be8d47@psc-calendar",
    "start_date": "2027-12-14"
   },
@@ -11962,7 +11982,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "d6a39f16e4e01a8e3a47@psc-calendar",
    "start_date": "2027-12-16"
   },
@@ -11984,7 +12004,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "4d6cb7770913cc4fc3d0@psc-calendar",
    "start_date": "2027-12-23"
   },
@@ -12006,7 +12026,7 @@
    "event_type_label": "Open Meeting / Commission Meeting",
    "relevance": "High",
    "weight": 3,
-   "scraped_at": "2026-12-05T13:29:39.317020-05:00",
+   "scraped_at": "2026-12-06T13:20:36.247279-05:00",
    "uid": "084e3d24f8251c681b26@psc-calendar",
    "start_date": "2027-12-28"
   }
