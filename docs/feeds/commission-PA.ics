@@ -14,7 +14,7 @@ SUMMARY:[PA] Docket Number C-2026-3062105 Location 801 Market Street 4th F
  l & 1 copy/e-File) (Regular Delivery/21days) Judges: Barbara Shadie Nause
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:d5d6658238dfe73f3aa8@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -30,7 +30,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] *Please begin with last page from *
 DTSTART;TZID=America/New_York:20261207T130000
 DTEND;TZID=America/New_York:20261207T150000
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:15cd0836f6087b0d81b8@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -47,7 +47,7 @@ SUMMARY:[PA] Docket Number R-2026-3064271 Location Piatt Place 301 5th Ave
  e
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:62b911a261bee718fbc0@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -66,7 +66,7 @@ SUMMARY:[PA] Docket Number R-2026-3064275 Location Piatt Place 301 5th Ave
  e
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:cc8b4cda792c11c4c1e6@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -85,7 +85,7 @@ SUMMARY:[PA] Docket Number C-2026-3065254 Location Piatt Place 301 5th Ave
  r
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:13f4db5d8e2930091f74@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -104,7 +104,7 @@ SUMMARY:[PA] Docket Number C-2026-3063003 Location Piatt Place 301 5th Ave
  en
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:480d6f35bc49460bf73c@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -123,7 +123,7 @@ SUMMARY:[PA] Docket Number C-2026-3063843 Location Judge Chambers 400 Nort
   Gross
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:09a45795ac75245dfeed@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -142,7 +142,7 @@ SUMMARY:[PA] Docket Number C-2026-3062648 Location Judge Chambers 400 Nort
   Collins
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:976ba469c0a3db8dec6a@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -161,7 +161,7 @@ SUMMARY:[PA] Docket Number C-2018-3001474 Location Judge Chambers 400 Nort
  nsworth
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:b04b90d6fa7b41a60e09@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -179,7 +179,7 @@ SUMMARY:[PA] Docket Number C-2026-3064436 Location 801 Market Street 4th F
  l & 1 copy/e-File) (Regular Delivery/21days) Judges: Eranda Vero
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:add5e7769ee73be82a9b@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -197,7 +197,7 @@ SUMMARY:[PA] Docket Number F-2026-3064965 Location 801 Market Street 4th F
  l & 1 copy/e-File) (Regular Delivery/21days) Judges: Barbara Shadie Nause
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:57a9eb8b4f14c61bf449@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -215,7 +215,7 @@ SUMMARY:[PA] Docket Number C-2026-3061670 Location 801 Market Street 4th F
  l & 1 copy/e-File) (Regular Delivery/21days) Judges: Barbara Shadie Nause
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:f3e34f570da12a86c887@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -233,7 +233,7 @@ SUMMARY:[PA] Docket Number C-2026-3064066 Location 801 Market Street 4th F
  l & 1 copy/e-File) (Regular Delivery/21days) Judges: F Joseph Brady
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:90950dedb118f0e9fb13@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -251,7 +251,7 @@ SUMMARY:[PA] Docket Number C-2026-3065054 Location 801 Market Street 4th F
  l & 1 copy/e-File) (Regular Delivery/21days) Judges: Eranda Vero
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:acbf76d130a36ee35552@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -270,7 +270,7 @@ SUMMARY:[PA] Docket Number C-2026-3063947 Location Judge Chambers 400 Nort
  on
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:1e84883910a343056030@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -289,7 +289,7 @@ SUMMARY:[PA] Docket Number C-2026-3064126 Location Judge Chambers 400 Nort
   Gross
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:4edb49aafc42af2b4092@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -308,7 +308,7 @@ SUMMARY:[PA] Docket Number F-2026-3064828 Location Judge Chambers 400 Nort
  Haas
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:8697fa5afb6aa55a5b2e@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -327,7 +327,7 @@ SUMMARY:[PA] Docket Number C-2026-3064191 Location Judge Chambers 400 Nort
  arren
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:1925ac9afc00fdc9aa0b@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -346,7 +346,7 @@ SUMMARY:[PA] Docket Number R-2026-3064265 Location Piatt Place 301 5th Ave
  en Mark Hoyer
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:10c65a9d4a451305d5a9@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -365,7 +365,7 @@ SUMMARY:[PA] Docket Number C-2026-3062665 Location Piatt Place 301 5th Ave
  en
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:16f7c978f8bd6cb6e25a@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -383,7 +383,7 @@ SUMMARY:[PA] Docket Number C-2026-3063728 Location Piatt Place 301 5th Ave
   (Original & 1 copy/e-File) (Regular Delivery/21 days) Judges: Emily DeVoe
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:b90cfd1351c8dd42546b@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -402,7 +402,7 @@ SUMMARY:[PA] Docket Number C-2026-3063050 Location Judge Chambers 400 Nort
   Collins
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:95b5a144b274a6ea23c5@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -421,7 +421,7 @@ SUMMARY:[PA] Docket Number C-2026-3065178 Location Judge Chambers 400 Nort
   Gross
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:7b1238110b7081859339@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -439,7 +439,7 @@ SUMMARY:[PA] Docket Number C-2026-3064433 Location 801 Market Street 4th F
  l & 1 copy/e-File) (Regular Delivery/21days) Judges: Eranda Vero
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:2b4e6dea28520784f555@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -457,7 +457,7 @@ SUMMARY:[PA] Docket Number C-2026-3063921 Location 801 Market Street 4th F
  l & 1 copy/e-File) (Regular Delivery/21days) Judges: Alphonso Arnold III
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:a6e0088d3cd6ade27add@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -475,7 +475,7 @@ SUMMARY:[PA] Docket Number F-2026-3063800 Location 801 Market Street 4th F
  l & 1 copy/e-File) (Regular Delivery/21days) Judges: Alphonso Arnold III
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:67c8759bda232c6dd127@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -491,7 +491,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - December 17\, 2026
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:f0f1cc1d172805b1bb3a@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -505,7 +505,7 @@ SUMMARY:[PA] Next Public Meeting: Thursday\, December 17\, 2026 View 2026-
  2027 Meeting Schedule (PDF)
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:542504b1628ff36f9593@psc-calendar
 CATEGORIES:PA,Evidentiary Hearing
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -518,7 +518,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - January 14\, 2027
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:6aad46df23782fe6fdc7@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -531,7 +531,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - January 28\, 2027
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:2e6790e5e8a83e2d8a96@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -544,7 +544,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - February 18\, 2027
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:6110352327a6dbfc2371@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -557,7 +557,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - March 11\, 2027
 DTSTART;VALUE=DATE:20270311
 DTEND;VALUE=DATE:20270312
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:0a8d9dfa3e6cf703070d@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -570,7 +570,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - March 25\, 2027
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:de0caed400205abebb82@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -583,7 +583,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - April 08\, 2027
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:8aec8392d9912aa10cff@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -596,7 +596,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - April 29\, 2027
 DTSTART;VALUE=DATE:20270429
 DTEND;VALUE=DATE:20270430
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:99b99a1d37b6e0e8bb46@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -609,7 +609,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - May 13\, 2027
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:8c079dc058a54a15c2aa@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -622,7 +622,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - May 27\, 2027
 DTSTART;VALUE=DATE:20270527
 DTEND;VALUE=DATE:20270528
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:73a1d433ec925dbad18d@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -635,7 +635,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - June 10\, 2027
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:8df765fb568ef153115f@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -648,7 +648,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - July 08\, 2027
 DTSTART;VALUE=DATE:20270708
 DTEND;VALUE=DATE:20270709
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:50d67f32fa586ae5eb27@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -661,7 +661,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - July 29\, 2027
 DTSTART;VALUE=DATE:20270729
 DTEND;VALUE=DATE:20270730
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:b7cd35ed57bb30b578c7@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -674,7 +674,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - August 19\, 2027
 DTSTART;VALUE=DATE:20270819
 DTEND;VALUE=DATE:20270820
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:c1e5f551cdb819635eb9@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -687,7 +687,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - September 02\, 2027
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:e08a394dd6a061e36cdd@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:
@@ -700,7 +700,7 @@ BEGIN:VEVENT
 SUMMARY:[PA] Public Meeting - September 30\, 2027
 DTSTART;VALUE=DATE:20270930
 DTEND;VALUE=DATE:20271001
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:3c16d90715980376eac5@psc-calendar
 CATEGORIES:PA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Pennsylvania Public Utility Commission (PA)\nType:

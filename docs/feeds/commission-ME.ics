@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[ME] Deliberations Audio/Video
 DTSTART;TZID=America/New_York:20261208T100000
 DTEND;TZID=America/New_York:20261208T120000
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:8db3d1ac78cc0fb922de@psc-calendar
 CATEGORIES:ME,Decision / Order
 DESCRIPTION:Commission: Maine Public Utilities Commission (ME)\nType: Deci
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:[ME] Deliberations Audio/Video
 DTSTART;TZID=America/New_York:20261215T100000
 DTEND;TZID=America/New_York:20261215T120000
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:077d38268b6653a4d53b@psc-calendar
 CATEGORIES:ME,Decision / Order
 DESCRIPTION:Commission: Maine Public Utilities Commission (ME)\nType: Deci
@@ -42,7 +42,7 @@ BEGIN:VEVENT
 SUMMARY:[ME] Deliberations Audio/Video
 DTSTART;TZID=America/New_York:20261222T100000
 DTEND;TZID=America/New_York:20261222T120000
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:a83f61adbcd6c778b834@psc-calendar
 CATEGORIES:ME,Decision / Order
 DESCRIPTION:Commission: Maine Public Utilities Commission (ME)\nType: Deci
@@ -52,5 +52,35 @@ DESCRIPTION:Commission: Maine Public Utilities Commission (ME)\nType: Deci
 PRIORITY:5
 URL:https://www.maine.gov/tools/whatsnew/index.php?topic=puc-deliberations
  &id=13368816&v=Article088
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ME] Deliberations Audio/Video
+DTSTART;TZID=America/New_York:20270105T100000
+DTEND;TZID=America/New_York:20270105T120000
+DTSTAMP:20261207T232539Z
+UID:244bd86533f8b6163c7a@psc-calendar
+CATEGORIES:ME,Decision / Order
+DESCRIPTION:Commission: Maine Public Utilities Commission (ME)\nType: Deci
+ sion / Order\n\n1/5/2027 | Deliberations Audio/Video | 10:00 AM\n\nSource:
+  https://www.maine.gov/tools/whatsnew/index.php?topic=puc-deliberations&id
+ =13370050&v=Article088
+PRIORITY:5
+URL:https://www.maine.gov/tools/whatsnew/index.php?topic=puc-deliberations
+ &id=13370050&v=Article088
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ME] Deliberations Audio/Video
+DTSTART;TZID=America/New_York:20270112T100000
+DTEND;TZID=America/New_York:20270112T120000
+DTSTAMP:20261207T232539Z
+UID:5ce654d66cf503b6cd8d@psc-calendar
+CATEGORIES:ME,Decision / Order
+DESCRIPTION:Commission: Maine Public Utilities Commission (ME)\nType: Deci
+ sion / Order\n\n1/12/2027 | Deliberations Audio/Video | 10:00 AM\n\nSource
+ : https://www.maine.gov/tools/whatsnew/index.php?topic=puc-deliberations&i
+ d=13370051&v=Article088
+PRIORITY:5
+URL:https://www.maine.gov/tools/whatsnew/index.php?topic=puc-deliberations
+ &id=13370051&v=Article088
 END:VEVENT
 END:VCALENDAR

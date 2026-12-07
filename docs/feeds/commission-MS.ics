@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[MS] Notice of meeting
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:6fcc82f3fe9d907019fc@psc-calendar
 CATEGORIES:MS,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Mississippi Public Service Commission (MS)\nType: 
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:[MS] Notice of Meeting
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:e00783b67d0d462914ae@psc-calendar
 CATEGORIES:MS,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Mississippi Public Service Commission (MS)\nType: 
@@ -37,5 +37,20 @@ DESCRIPTION:Commission: Mississippi Public Service Commission (MS)\nType:
 PRIORITY:5
 URL:https://www.psc.ms.gov/sites/default/files/2026-11/NOTICE-MEETING-12-1
  -26.pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MS] Notice of Meeting
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+DTSTAMP:20261207T232539Z
+UID:f2cf26bc3b2b7e685cec@psc-calendar
+CATEGORIES:MS,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Mississippi Public Service Commission (MS)\nType: 
+ Open Meeting / Commission Meeting\n\nNotice of Meeting January 12th 2027\n
+ \nSource: https://www.psc.ms.gov/sites/default/files/2026-12/NOTICE-MEETIN
+ G-1-12-27.pdf
+PRIORITY:5
+URL:https://www.psc.ms.gov/sites/default/files/2026-12/NOTICE-MEETING-1-12
+ -27.pdf
 END:VEVENT
 END:VCALENDAR

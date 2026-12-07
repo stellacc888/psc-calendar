@@ -10,29 +10,12 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[NM] Docket 26-0000115 – Public Service Company of New Mexico Ap
- plication for Approval of Its 2027-2029 Transportation Electrification Pla
- n. This hearing is being streamed live today\, November 10\, 2026\, commen
- cing at 9:00 a.m. Click to watch the live
-DTSTART;VALUE=DATE:20261110
-DTEND;VALUE=DATE:20261111
-DTSTAMP:20261206T182036Z
-UID:1cc1148683ed778b1147@psc-calendar
-CATEGORIES:NM,Evidentiary Hearing
-DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
- : Evidentiary Hearing\nDocket: 26-0000115\n\nSource: https://www.prc.nm.go
- v/public-hearings/
-PRIORITY:5
-URL:https://www.prc.nm.gov/public-hearings/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NM] Docket 26-0000133 – El Paso Electric Application for Approv
- al of a its Transportation Electrification Plan for 2027-2029. This hearin
- g is set for December 7-8\, 2026\, at 9:00 a.m. Visit this site to watch t
- he proceeding via livestream or watch it
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-DTSTAMP:20261206T182036Z
+ al of a its Transportation Electrification Plan for 2027-2029. Click to wa
+ tch this hearing today
+DTSTART;TZID=America/Denver:20261207T090000
+DTEND;TZID=America/Denver:20261207T110000
+DTSTAMP:20261207T232539Z
 UID:ed49148986df6119a90f@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
@@ -42,26 +25,10 @@ PRIORITY:5
 URL:https://www.prc.nm.gov/public-hearings/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NM] Docket 25-00082-UT – El Paso Electric Application for Revis
- ion of Retail Electric Rates Pursuant to Advice Notice No. 317. This heari
- ng is set for December 9 – 22\, 2026\, at 9:00 a.m. Visit this site to w
- atch the proceeding via livestream or watc
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-DTSTAMP:20261206T182036Z
-UID:9dfb36c362fa50781924@psc-calendar
-CATEGORIES:NM,Evidentiary Hearing
-DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
- : Evidentiary Hearing\nDocket: 25-00082-UT\n\nSource: https://www.prc.nm.g
- ov/public-hearings/
-PRIORITY:5
-URL:https://www.prc.nm.gov/public-hearings/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NM] State Capitol Building\, Room 307\, Santa Fe
 DTSTART;TZID=America/Denver:20261217T100000
 DTEND;TZID=America/Denver:20261217T120000
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:e8247015225bef4d8e12@psc-calendar
 CATEGORIES:NM,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
@@ -72,13 +39,29 @@ PRIORITY:5
 URL:https://www.prc.nm.gov/2026/06/26/33071/
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NM] Docket 25-00082-UT – El Paso Electric Application for Revis
+ ion of Retail Electric Rates Pursuant to Advice Notice No. 317. This heari
+ ng is set for January 7 – 15\, 2027\, at 9:00 a.m. Visit this site to wa
+ tch the proceeding via livestream or watch
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+DTSTAMP:20261207T232539Z
+UID:2afaeed860f03b61c52e@psc-calendar
+CATEGORIES:NM,Evidentiary Hearing
+DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
+ : Evidentiary Hearing\nDocket: 25-00082-UT\n\nSource: https://www.prc.nm.g
+ ov/public-hearings/
+PRIORITY:5
+URL:https://www.prc.nm.gov/public-hearings/
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NM] This evidentiary hearing is set for January 19 to February 1
  \, 2027\, each day commencing at 9:00 a.m. (MT). Visit this site to watch 
  the proceeding via livestream or watch it on the Commission’s YouTube ch
  annel. Hearings may be rescheduled or vac
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261206T182036Z
+DTSTAMP:20261207T232539Z
 UID:0e5e3e90c7c2c4506882@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
