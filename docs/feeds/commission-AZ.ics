@@ -9,25 +9,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[AZ] Read Article: ACC to Vote on TEP Rate Case at Open Meeting
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-DTSTAMP:20261207T232539Z
-UID:f69d552f8546bdf64e82@psc-calendar
-CATEGORIES:AZ,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
- eting / Commission Meeting\n\nRead Article: ACC to Vote on TEP Rate Case a
- t November 17\, 2026 Open Meeting\n\nSource: http://www.azcc.gov/news/home
- /2026/11/10/acc-to-vote-on-tep-rate-case-at-november-17--2026-open-meeting
-PRIORITY:5
-URL:http://www.azcc.gov/news/home/2026/11/10/acc-to-vote-on-tep-rate-case-
- at-november-17--2026-open-meeting
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[AZ] 2026 Open Meeting Dates: December 2
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:d431db2eb660c4e6238e@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
@@ -40,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:[AZ] Read Article: ACC to Vote on APS Rate Case at Open Meeting
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:b080f7a4164e7d248461@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
@@ -55,7 +40,7 @@ BEGIN:VEVENT
 SUMMARY:[AZ] 2027 Open Meeting Dates: January 13
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:22493415eb399eda35de@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
@@ -68,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:[AZ] 2027 Open Meeting Dates: February 17
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:64c03310bc8af2a4a9be@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
@@ -81,7 +66,7 @@ BEGIN:VEVENT
 SUMMARY:[AZ] 2027 Open Meeting Dates: March 17
 DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:908386d85251af5d6bc1@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
@@ -94,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:[AZ] 2027 Open Meeting Dates: April 14
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:1a7ec539d38fde60d3a2@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
@@ -107,7 +92,7 @@ BEGIN:VEVENT
 SUMMARY:[AZ] 2027 Open Meeting Dates: May 5
 DTSTART;VALUE=DATE:20270505
 DTEND;VALUE=DATE:20270506
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:bd94cd6d83d1fb2f932c@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
@@ -120,7 +105,7 @@ BEGIN:VEVENT
 SUMMARY:[AZ] 2027 Open Meeting Dates: June 16
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270617
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:ee5fa50523f015566720@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
@@ -133,7 +118,7 @@ BEGIN:VEVENT
 SUMMARY:[AZ] 2027 Open Meeting Dates: July 14
 DTSTART;VALUE=DATE:20270714
 DTEND;VALUE=DATE:20270715
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:e02e56a6935d2fbcae03@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
@@ -146,7 +131,7 @@ BEGIN:VEVENT
 SUMMARY:[AZ] 2027 Open Meeting Dates: August 18
 DTSTART;VALUE=DATE:20270818
 DTEND;VALUE=DATE:20270819
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:1f397ee58c68dad610dd@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
@@ -159,7 +144,7 @@ BEGIN:VEVENT
 SUMMARY:[AZ] 2027 Open Meeting Dates: September 15
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:abd8a1ad420fbcb2dae6@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
@@ -172,7 +157,7 @@ BEGIN:VEVENT
 SUMMARY:[AZ] 2027 Open Meeting Dates: October 20
 DTSTART;VALUE=DATE:20271020
 DTEND;VALUE=DATE:20271021
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:106d2d33584db4f86284@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
@@ -185,7 +170,7 @@ BEGIN:VEVENT
 SUMMARY:[AZ] 2027 Open Meeting Dates: November 17
 DTSTART;VALUE=DATE:20271117
 DTEND;VALUE=DATE:20271118
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:07f8c54c3034627efb09@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me
@@ -198,7 +183,7 @@ BEGIN:VEVENT
 SUMMARY:[AZ] 2027 Open Meeting Dates: December 1
 DTSTART;VALUE=DATE:20271201
 DTEND;VALUE=DATE:20271202
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:667b5bad215882e8b1a7@psc-calendar
 CATEGORIES:AZ,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Arizona Corporation Commission (AZ)\nType: Open Me

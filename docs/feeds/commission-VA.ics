@@ -14,14 +14,14 @@ SUMMARY:[VA] PUR-2026-00018 - Application of NextEra Energy Transmission V
  videntiary proceeding)
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:a04aaae299fa73e607b0@psc-calendar
 CATEGORIES:VA,Evidentiary Hearing
 DESCRIPTION:Commission: Virginia State Corporation Commission (VA)\nType: 
  Evidentiary Hearing\n\nDec. 8\, 2026 | 10 a.m. | PUR-2026-00018 - Applicat
  ion of NextEra Energy Transmission Virginia\, Inc. for electric transmissi
- on facilities in Frederick County (Evidentiary proceeding) |\n\nSource: ht
- tps://www.scc.virginia.gov/docketsearch#/caseDetails/146788
+ on facilities in Frederick County (Evidentiary proceeding) | STREAM link\n
+ \nSource: https://www.scc.virginia.gov/docketsearch#/caseDetails/146788
 PRIORITY:5
 URL:https://www.scc.virginia.gov/docketsearch#/caseDetails/146788
 END:VEVENT
@@ -31,7 +31,7 @@ SUMMARY:[VA] PUR-2026-00014 - Petition of Columbia Gas of Virginia\, Inc.
  e to gas service
 DTSTART;VALUE=DATE:20261215
 DTEND;VALUE=DATE:20261216
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:cb8ab535c5a980a60286@psc-calendar
 CATEGORIES:VA,Evidentiary Hearing
 DESCRIPTION:Commission: Virginia State Corporation Commission (VA)\nType: 
@@ -46,7 +46,7 @@ BEGIN:VEVENT
 SUMMARY:[VA] Commonwealth Health Reinsurance Program Forum
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:11d405bd32c902ee8270@psc-calendar
 CATEGORIES:VA,Evidentiary Hearing
 DESCRIPTION:Commission: Virginia State Corporation Commission (VA)\nType: 
@@ -63,7 +63,7 @@ SUMMARY:[VA] PUR-2026-00076 - Application of Dominion Energy Virginia for
  4\, Corridor Optimization and Related P
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:4bc516bd6181d972619e@psc-calendar
 CATEGORIES:VA,Evidentiary Hearing
 DESCRIPTION:Commission: Virginia State Corporation Commission (VA)\nType: 
@@ -83,7 +83,7 @@ SUMMARY:[VA] PUR-2026-00102 - Application of Expedition Generating 1\, LLC
  ating facility and associated faciliti
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:b7d42f76ca3ae873a319@psc-calendar
 CATEGORIES:VA,Evidentiary Hearing
 DESCRIPTION:Commission: Virginia State Corporation Commission (VA)\nType: 
@@ -101,7 +101,7 @@ SUMMARY:[VA] PUR-2026-00126 - Petition of Virginia Electric and Power Comp
  any for revision of rate adjustment clause\, designated Rider DIST
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:f171855c26b9b5bcc1fe@psc-calendar
 CATEGORIES:VA,Evidentiary Hearing
 DESCRIPTION:Commission: Virginia State Corporation Commission (VA)\nType: 
@@ -118,7 +118,7 @@ SUMMARY:[VA] PUR-2026-00151 - Application of Tallmadge Power\, LLC for cer
  acility and associated facilities
 DTSTART;VALUE=DATE:20270309
 DTEND;VALUE=DATE:20270310
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:122883056364f827c44a@psc-calendar
 CATEGORIES:VA,Evidentiary Hearing
 DESCRIPTION:Commission: Virginia State Corporation Commission (VA)\nType: 
@@ -134,7 +134,7 @@ SUMMARY:[VA] PUR-2026-00095 - Application of Atmos Energy Corporation for
  a general increase in rates
 DTSTART;VALUE=DATE:20270323
 DTEND;VALUE=DATE:20270324
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:366142b9f8b12cd167df@psc-calendar
 CATEGORIES:VA,Evidentiary Hearing
 DESCRIPTION:Commission: Virginia State Corporation Commission (VA)\nType: 
@@ -150,7 +150,7 @@ SUMMARY:[VA] PUR-2026-00114 - Petition of Northern Virginia Electric Coope
  DPS\, HV-1\, and HV-2
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:d48ce59feee5374ec3a5@psc-calendar
 CATEGORIES:VA,Evidentiary Hearing
 DESCRIPTION:Commission: Virginia State Corporation Commission (VA)\nType: 
@@ -166,7 +166,7 @@ SUMMARY:[VA] PUR-2026-00167 - Petition of Virginia Electric and Power Comp
  any for revision of a rate adjustment clause designated Rider SNA
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:6286759942f59915d06c@psc-calendar
 CATEGORIES:VA,Evidentiary Hearing
 DESCRIPTION:Commission: Virginia State Corporation Commission (VA)\nType: 
@@ -178,12 +178,30 @@ PRIORITY:5
 URL:https://www.scc.virginia.gov/docketsearch#/caseDetails/147302
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[VA] PUR-2026-00155 - Application of Virginia Electric and Power C
+ ompany and OSW Project LLC for revision of rate adjustment clause: Rider O
+ SW\, Coastal Virginia Offshore Wind Commercial Project
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+DTSTAMP:20261208T213724Z
+UID:b451834aa9b3c5bb2272@psc-calendar
+CATEGORIES:VA,Evidentiary Hearing
+DESCRIPTION:Commission: Virginia State Corporation Commission (VA)\nType: 
+ Evidentiary Hearing\n\nMay 11\, 2027 | 10 a.m. | PUR-2026-00155 - Applicat
+ ion of Virginia Electric and Power Company and OSW Project LLC for revisio
+ n of rate adjustment clause: Rider OSW\, Coastal Virginia Offshore Wind Co
+ mmercial Project |\n\nSource: https://www.scc.virginia.gov/docketsearch#/c
+ aseDetails/147268
+PRIORITY:5
+URL:https://www.scc.virginia.gov/docketsearch#/caseDetails/147268
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[VA] PUR-2026-00036 - Application of Virginia Natural Gas\, Inc. f
  or a general rate increase\, for authority to revise the terms and conditi
  ons applicable to natural gas service
 DTSTART;VALUE=DATE:20270608
 DTEND;VALUE=DATE:20270609
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:1e2aff2888d30fe79067@psc-calendar
 CATEGORIES:VA,Evidentiary Hearing
 DESCRIPTION:Commission: Virginia State Corporation Commission (VA)\nType: 

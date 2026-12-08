@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[CO] RESET (11.19.2026) PUC: Show Cause Hearing
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261113
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:63f8d5ca5e1abd05a863@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -23,11 +23,11 @@ URL:https://puc.colorado.gov/puccalendar
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[CO] Remote HRG: Pro. No. 26A-0262E\, Public Service Company - 202
- 5 WMP Prudence Review\, ALJ Rosenberg (JS)
+ 5 WMP Prudence Review\, ALJ Rosenberg
 DTSTART;TZID=America/Denver:20261202T090000
 DTEND;TZID=America/Denver:20261202T170000
-DTSTAMP:20261207T232539Z
-UID:a37fd3c6f365c7bc5c1f@psc-calendar
+DTSTAMP:20261208T213724Z
+UID:167552d78b72c0421321@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
  videntiary Hearing\n\nSource: https://puc.colorado.gov/puccalendar
@@ -40,7 +40,7 @@ SUMMARY:[CO] V&R 12-14-26: HRG: 26F-0353TO Mohammad Alzaki v Maxx Auto Rec
  overy\, ALJ Garvey
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:2869ca3bf66a278ce041@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -53,7 +53,7 @@ BEGIN:VEVENT
 SUMMARY:[CO] PUC: Show Cause Hearing (JS)
 DTSTART;TZID=America/Denver:20261209T120000
 DTEND;TZID=America/Denver:20261209T140000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:6c6b4e7ddc9ebb8308f6@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -67,7 +67,7 @@ SUMMARY:[CO] HRG: 26F-0268EG\, William J. Kelso V. Public Service Co. - Fo
  rmal Complaint\, ALJ Farley (TB)
 DTSTART:20261210T160000Z
 DTEND:20261211T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:6e1ae22a69756fbd5fef@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -81,7 +81,7 @@ SUMMARY:[CO] Remote HRG: 26F-0353TO Mohammad Alzaki v Maxx Auto Recovery\,
   ALJ Garvey
 DTSTART:20261214T160000Z
 DTEND:20261215T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:215af8accf09f65b6860@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -95,7 +95,7 @@ SUMMARY:[CO] HRG: 26G-0229TO 145829 - CPAN - Park it Right\, Inc\, ALJ Far
  ley
 DTSTART:20261217T160000Z
 DTEND:20261218T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:0121422eaca16125eb8e@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -109,7 +109,7 @@ SUMMARY:[CO] HRG: 26F-0381G Aspen Distribution Inc. V Public Service - For
  mal Complaint\, ALJ Farley
 DTSTART:20261221T160000Z
 DTEND:20261221T200000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:598a084d20d2fc21ea6b@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -123,7 +123,7 @@ SUMMARY:[CO] HRG: 26F-0392EG Observatory Hometech LLLP v Public Service Co
  mpany\, ALJ Rosenberg
 DTSTART:20270105T160000Z
 DTEND:20270105T200000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:5f90d87ce34d414b589a@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -137,7 +137,7 @@ SUMMARY:[CO] HRG: 26A-0156CP Salida Summit Transport LLC - CPCN\, ALJ Rose
  nberg
 DTSTART:20270107T170000Z
 DTEND:20270108T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:276de6cfdd26797a5057@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -147,12 +147,12 @@ PRIORITY:5
 URL:https://puc.colorado.gov/puccalendar
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[CO] HRG: 26A-0338CP Colorado Ski Shuttle Company LLC - CPCN\, ALJ
-  Segev
-DTSTART:20270108T160000Z
-DTEND:20270109T000000Z
-DTSTAMP:20261207T232539Z
-UID:6d7d128d60ca21a39dd2@psc-calendar
+SUMMARY:[CO] V & R 1.11.2027: HRG: 26A-0338CP Colorado Ski Shuttle Company
+  LLC - CPCN\, ALJ Segev
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270110
+DTSTAMP:20261208T213724Z
+UID:1f99b6287ab73ebabdb7@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
  videntiary Hearing\n\nSource: https://puc.colorado.gov/puccalendar
@@ -161,11 +161,25 @@ PRIORITY:5
 URL:https://puc.colorado.gov/puccalendar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[CO] HRG: 26A-0338CP Colorado Ski Shuttle Company LLC - CPCN\, ALJ
+  Segev
+DTSTART:20270111T160000Z
+DTEND:20270112T000000Z
+DTSTAMP:20261208T213724Z
+UID:ada935f3715ad81e1055@psc-calendar
+CATEGORIES:CO,Evidentiary Hearing
+DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
+ videntiary Hearing\n\nSource: https://puc.colorado.gov/puccalendar
+LOCATION:Remote/Hearing Room B
+PRIORITY:5
+URL:https://puc.colorado.gov/puccalendar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[CO] HRG: 26AL-0232E Black Hills Colorado Electric - AL 912- Tarif
  f 11 - ERC\, C3
 DTSTART:20270113T200000Z
 DTEND:20270114T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:18a7f80c71f9f5770c08@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -179,7 +193,7 @@ SUMMARY:[CO] HRG: 26AL-0232E Black Hills Colorado Electric - AL 912- Tarif
  f 11 - ERC\, C3
 DTSTART;TZID=America/Denver:20270114T090000
 DTEND;TZID=America/Denver:20270114T170000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:f83e62d6363554f933c7@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -193,7 +207,7 @@ SUMMARY:[CO] HRG: 26AL-0232E Black Hills Colorado Electric - AL 912- Tarif
  f 11 - ERC\, C3
 DTSTART:20270119T160000Z
 DTEND:20270120T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:d13b35bcfd2d631c5d19@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -207,7 +221,7 @@ SUMMARY:[CO] HRG: 26F-0436CP Roman Lysenko v On Location Events LLC\, ALJ
  Garvey
 DTSTART:20270119T160000Z
 DTEND:20270119T200000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:9cf58b518f7b5f5b0b55@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -221,7 +235,7 @@ SUMMARY:[CO] HRG: 26AL-0232E Black Hills Colorado Electric - AL 912- Tarif
  f 11 - ERC\, C3
 DTSTART:20270120T200000Z
 DTEND:20270121T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:4a8def97bef705f439ec@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -235,7 +249,7 @@ SUMMARY:[CO] HRG: 26AL-0232E Black Hills Colorado Electric - AL 912- Tarif
  f 11 - ERC\, C3
 DTSTART;TZID=America/Denver:20270121T090000
 DTEND;TZID=America/Denver:20270121T170000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:67a10acecbe8cbcf9dce@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -251,7 +265,7 @@ SUMMARY:[CO] Remote HRG: Pro. No. 26F-0443TO\, Trevor Foust v Tri-County A
  uto Recovery LLC\; Formal Complaint\, ALJ Segev
 DTSTART:20270125T160000Z
 DTEND:20270126T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:fc76909a9fa269fb99cb@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -265,7 +279,7 @@ SUMMARY:[CO] HRG: 26A-0266G Atmos Energy Corp. - 2027-2028 DSM Plan\, ALJ
  Segev
 DTSTART;TZID=America/Denver:20270125T090000
 DTEND;TZID=America/Denver:20270125T170000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:19f82c7db310aff32477@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -279,7 +293,7 @@ SUMMARY:[CO] HRG: 26AL-0267E Public Service Company - AL 2030 - Tariff 8 -
   FE FI Electric\, ALJ Segev
 DTSTART;TZID=America/Denver:20270127T090000
 DTEND;TZID=America/Denver:20270127T170000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:5f01ab7e4e5d23c104c9@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -292,7 +306,7 @@ SUMMARY:[CO] Remote HRG: 25A-0539CP-EXT SKI TOWN TRANSPORTATION - 55991 -
  EXT\, ALJ Rosenberg
 DTSTART;TZID=America/Denver:20270128T090000
 DTEND;TZID=America/Denver:20270128T170000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:f70228bd8664c4a0c6f0@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -305,7 +319,7 @@ SUMMARY:[CO] Remote HRG: Pro. No. 26F-0450TO\, Samuel K. Giles v Dependabl
  e Junk Car Buyers LLC\, ALJ
 DTSTART:20270201T160000Z
 DTEND:20270202T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:58f6d8b177535886bbfb@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -319,7 +333,7 @@ SUMMARY:[CO] Remote HRG: Pro. No. 26F-0456EG\, Brandon Castle-Elkins V. Pu
  blic Service - Formal Complaint\, ALJ
 DTSTART:20270202T160000Z
 DTEND:20270203T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:7fe3f1b100933305f155@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -333,7 +347,7 @@ SUMMARY:[CO] Remote Continued HRG: 21A-0416R Greeley - UPRR -13th Street -
   dsgn/constr safety improvements\, ALJ Mirbaba
 DTSTART:20270203T160000Z
 DTEND:20270204T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:eeed6ce214c105630c89@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -347,7 +361,7 @@ SUMMARY:[CO] Remote Continued HRG: 21A-0416R Greeley - UPRR -13th Street -
   dsgn/constr safety improvements\, ALJ Mirbaba
 DTSTART:20270204T160000Z
 DTEND:20270205T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:f132904e08db0ad28c95@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -361,7 +375,7 @@ SUMMARY:[CO] Remote Formal Complaint HRG: Pro. No. 26F-0464EG\, Dejane Owe
  ns v. Public Service Company of Colorado\, ALJ
 DTSTART:20270209T160000Z
 DTEND:20270210T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:422268b75a29e87396b2@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -375,7 +389,7 @@ SUMMARY:[CO] Remote HRG: Pro. No. 26A-0366SE\, Black Hills Colorado Electr
  ic - Long Term Debt\, ALJ Garvey
 DTSTART;TZID=America/Denver:20270211T090000
 DTEND;TZID=America/Denver:20270211T170000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:c5fe26cbef97b0eb8e01@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -389,7 +403,7 @@ SUMMARY:[CO] HRG: 26A-0324E Black Hills Colorado - ECA Prudence Review\, A
  LJ Mirbaba
 DTSTART;TZID=America/Denver:20270216T090000
 DTEND;TZID=America/Denver:20270216T170000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:f7ce15a22d5c493799a3@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -404,7 +418,7 @@ SUMMARY:[CO] Remote HRG: 26A-0299R & 26A-0300R CDOT/JCMD No. 1 - UPRR - SH
  n xing\, ALJ Farley
 DTSTART;TZID=America/Denver:20270218T090000
 DTEND;TZID=America/Denver:20270218T170000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:d933340aa965ff620184@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -418,7 +432,7 @@ SUMMARY:[CO] Remote HRG: Pro. No. 26G-0382EC\, 149300 - CPAN - Hermosa Tou
  rs\, LLC\, ALJ Rosenberg
 DTSTART:20270223T170000Z
 DTEND:20270224T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:88e4f801159d6e0fd486@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -432,7 +446,7 @@ SUMMARY:[CO] Remote HRG: 26F-0050EG\, James Smelley v Public Service Compa
  ny - Formal Complaint\, ALJ Rosenberg
 DTSTART:20270308T160000Z
 DTEND:20270309T000000Z
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:c7925b05cac8c23449de@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
@@ -446,12 +460,26 @@ SUMMARY:[CO] HRG: 26A-0301R JCMD No. 1 - UPRR - SH 72 - Private to Public
  xing\, ALJ Mirbaba
 DTSTART;TZID=America/Denver:20270428T090000
 DTEND;TZID=America/Denver:20270428T170000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:2f5842c91d7b4006d8f7@psc-calendar
 CATEGORIES:CO,Evidentiary Hearing
 DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
  videntiary Hearing\n\nSource: https://puc.colorado.gov/puccalendar
 LOCATION:Remote/HR C
+PRIORITY:5
+URL:https://puc.colorado.gov/puccalendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CO] HRG: 26A-0302R JCMD No. 1 - UPRR - SH 93 & SH 72 - new public
+  xing\, ALJ Garvey
+DTSTART;TZID=America/Denver:20270525T090000
+DTEND;TZID=America/Denver:20270525T170000
+DTSTAMP:20261208T213724Z
+UID:c7f88b21f8e186af04a2@psc-calendar
+CATEGORIES:CO,Evidentiary Hearing
+DESCRIPTION:Commission: Colorado Public Utilities Commission (CO)\nType: E
+ videntiary Hearing\n\nSource: https://puc.colorado.gov/puccalendar
+LOCATION:Remote/Commission Zoom
 PRIORITY:5
 URL:https://puc.colorado.gov/puccalendar
 END:VEVENT

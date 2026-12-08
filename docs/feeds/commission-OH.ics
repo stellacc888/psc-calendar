@@ -9,14 +9,14 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[OH] Case No.26-594-EL-CSS
+SUMMARY:[OH] Case No. 26-851-EL-ORD
 DTSTART;TZID=America/New_York:20261208T100000
 DTEND;TZID=America/New_York:20261208T100000
-DTSTAMP:20261207T232539Z
-UID:1c878fc5351877b28d03@psc-calendar
+DTSTAMP:20261208T213724Z
+UID:19a97046938b606e635d@psc-calendar
 CATEGORIES:OH,Evidentiary Hearing
 DESCRIPTION:Commission: Public Utilities Commission of Ohio (OH)\nType: Ev
- identiary Hearing\nDocket: 26-594-EL\, 26-594-EL-CSS\n\nSource: https://pu
+ identiary Hearing\nDocket: 26-851-EL\, 26-851-EL-ORD\n\nSource: https://pu
  co.ohio.gov/agendas-and-hearings/hearing-schedule/
 LOCATION:180 East Broad Street\, Columbus\, Ohio 43215
 PRIORITY:5

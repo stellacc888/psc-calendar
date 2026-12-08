@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[OK] 2026 Commission Meetings: November 18\, 2026
 DTSTART;TZID=America/Chicago:20261118T133000
 DTEND;TZID=America/Chicago:20261118T153000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:4c2b62266553e67d627a@psc-calendar
 CATEGORIES:OK,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Oklahoma Corporation Commission (OK)\nType: Open M
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:[OK] Commission meeting
 DTSTART;TZID=America/Chicago:20261123T133000
 DTEND;TZID=America/Chicago:20261123T153000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:5a857bdfa347914d762b@psc-calendar
 CATEGORIES:OK,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Oklahoma Corporation Commission (OK)\nType: Open M
@@ -40,7 +40,7 @@ BEGIN:VEVENT
 SUMMARY:[OK] 2026 Commission Meetings: November 30\, 2026
 DTSTART;TZID=America/Chicago:20261130T133000
 DTEND;TZID=America/Chicago:20261130T153000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:c2d6c7514e754e462c5c@psc-calendar
 CATEGORIES:OK,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Oklahoma Corporation Commission (OK)\nType: Open M
@@ -51,10 +51,26 @@ PRIORITY:5
 URL:https://oklahoma.gov/occ/public-meetings/2026-commission-meetings.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[OK] Agenda Watch Now
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+DTSTAMP:20261208T213724Z
+UID:50739206c2755a1dade1@psc-calendar
+CATEGORIES:OK,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Oklahoma Corporation Commission (OK)\nType: Open M
+ eeting / Commission Meeting\n\nDecember 9\, 2026 Wednesday 1:30 p.m. | Reg
+ ular Meeting | Agenda Watch Now\n\nSource: https://oklahoma.gov/content/da
+ m/ok/en/occ/documents/ajls/jls-courts/court-clerk/meetings/2026/2026-12-09
+ -regular-meeting-agenda.pdf
+PRIORITY:5
+URL:https://oklahoma.gov/content/dam/ok/en/occ/documents/ajls/jls-courts/c
+ ourt-clerk/meetings/2026/2026-12-09-regular-meeting-agenda.pdf
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[OK] 2026 Commission Meetings: November 18\, 2026
 DTSTART;TZID=America/Chicago:20261209T133000
 DTEND;TZID=America/Chicago:20261209T153000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:ecc71e385ce1a7655787@psc-calendar
 CATEGORIES:OK,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Oklahoma Corporation Commission (OK)\nType: Open M
@@ -65,10 +81,26 @@ PRIORITY:5
 URL:https://oklahoma.gov/occ/public-meetings/2026-commission-meetings.html
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[OK] Agenda Watch Now
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+DTSTAMP:20261208T213724Z
+UID:bf40a186477a4bbd41e4@psc-calendar
+CATEGORIES:OK,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Oklahoma Corporation Commission (OK)\nType: Open M
+ eeting / Commission Meeting\n\nDecember 10\, 2026 Thursday 1:30 p.m. | Spe
+ cial Meeting | Agenda Watch Now\n\nSource: https://oklahoma.gov/content/da
+ m/ok/en/occ/documents/ajls/jls-courts/court-clerk/meetings/2026/2026-12-10
+ -special-meeting-agenda.pdf
+PRIORITY:5
+URL:https://oklahoma.gov/content/dam/ok/en/occ/documents/ajls/jls-courts/c
+ ourt-clerk/meetings/2026/2026-12-10-special-meeting-agenda.pdf
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[OK] Commission meeting
 DTSTART;TZID=America/Chicago:20261216T100000
 DTEND;TZID=America/Chicago:20261216T120000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:293c006ae64895899077@psc-calendar
 CATEGORIES:OK,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Oklahoma Corporation Commission (OK)\nType: Open M
@@ -82,7 +114,7 @@ BEGIN:VEVENT
 SUMMARY:[OK] 2026 Commission Meetings: November 30\, 2026
 DTSTART;TZID=America/Chicago:20261222T133000
 DTEND;TZID=America/Chicago:20261222T153000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:ad65708e2a4d76fd4854@psc-calendar
 CATEGORIES:OK,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Oklahoma Corporation Commission (OK)\nType: Open M

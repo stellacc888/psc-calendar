@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:[MA] 26-GC-27 - Boston Gas Company d/b/a National Grid - Contract
 DTSTART;TZID=America/New_York:20261120T140000
 DTEND;TZID=America/New_York:20261120T150000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:af6f21adaa2310d4871c@psc-calendar
 CATEGORIES:MA,Evidentiary Hearing
 DESCRIPTION:Commission: Massachusetts Department of Public Utilities (MA)
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:[MA] 26-125 - Town of Montague - Municipal Aggregation
 DTSTART;TZID=America/New_York:20261207T140000
 DTEND;TZID=America/New_York:20261207T150000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:37e1c6a5fd9069715b94@psc-calendar
 CATEGORIES:MA,Evidentiary Hearing
 DESCRIPTION:Commission: Massachusetts Department of Public Utilities (MA)
@@ -43,23 +43,29 @@ BEGIN:VEVENT
 SUMMARY:[MA] Notice of Hearings: DPU Transportation Oversight Division
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:75aacc3e6e2fd32df2a0@psc-calendar
 CATEGORIES:MA,Evidentiary Hearing
 DESCRIPTION:Commission: Massachusetts Department of Public Utilities (MA)
- \nType: Evidentiary Hearing\n\nDec 08 Notice of Hearings: DPU Transportati
- on Oversight Division One South Station\, 3rd floor\, Boston\, MA 02110 Tu
- esday\, December 8\, 2026 9 a.m. - 10 a.m.\n\nSource: https://www.mass.gov
- /event/notice-of-hearings-dpu-transportation-oversight-division-12-08-2026
+ \nType: Evidentiary Hearing\nDocket: 26-101\, 26-128\, 26-70\, 26-90\n\nDe
+ c 08 Notice of Hearings: DPU Transportation Oversight Division One South S
+ tation\, 3rd floor\, Boston\, MA 02110 Tuesday\, December 8\, 2026 9 a.m. 
+ - 10 a.m. Dec 08 Technical Session on TNC Rulemaking (DPU 26-90) One South
+  Station\, 3rd Floor\, Boston\, MA 02111 Tuesday\, December 8\, 2026 10 a.
+ m. - 5 p.m. Dec 14 Public Hearing for Liberty Forecast and Supply Plan (DP
+ U 26-128) Monday\, December 14\, 2026 2 p.m. - 3 p.m. Dec 15 Public Hearin
+ g for Issuance of Long-Term Debt (DPU 26-101) Tuesday\, December 15\, 2026
+  10 a.m. - 11 a.m. Dec 16 Public Hearing on Towing Regulations (DPU 26-70)
+  One South Station\, \n\nSource: https://www.mass.gov/orgs/department-of-p
+ ublic-utilities
 PRIORITY:5
-URL:https://www.mass.gov/event/notice-of-hearings-dpu-transportation-overs
- ight-division-12-08-2026
+URL:https://www.mass.gov/orgs/department-of-public-utilities
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[MA] 26-128 - Liberty Utilities - Forecast And Supply Plan
 DTSTART;TZID=America/New_York:20261214T140000
 DTEND;TZID=America/New_York:20261214T150000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:a0a897870d4b1461f0e7@psc-calendar
 CATEGORIES:MA,Evidentiary Hearing
 DESCRIPTION:Commission: Massachusetts Department of Public Utilities (MA)
@@ -75,7 +81,7 @@ SUMMARY:[MA] 26-101 - NSTAR Electric Company d/b/a Eversource Energy - Fin
  ancing
 DTSTART;TZID=America/New_York:20261215T100000
 DTEND;TZID=America/New_York:20261215T110000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:01d79a8621f024a859da@psc-calendar
 CATEGORIES:MA,Evidentiary Hearing
 DESCRIPTION:Commission: Massachusetts Department of Public Utilities (MA)
@@ -90,7 +96,7 @@ BEGIN:VEVENT
 SUMMARY:[MA] 26-70 - DPU - Rulemaking
 DTSTART;TZID=America/New_York:20261216T090000
 DTEND;TZID=America/New_York:20261216T170000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:b9120501559969760120@psc-calendar
 CATEGORIES:MA,Evidentiary Hearing
 DESCRIPTION:Commission: Massachusetts Department of Public Utilities (MA)
@@ -106,7 +112,7 @@ BEGIN:VEVENT
 SUMMARY:[MA] 26-GC-29 - Boston Gas Company d/b/a National Grid - Contract
 DTSTART;TZID=America/New_York:20261218T140000
 DTEND;TZID=America/New_York:20261218T150000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:88b2667b8bf77bd2c30b@psc-calendar
 CATEGORIES:MA,Evidentiary Hearing
 DESCRIPTION:Commission: Massachusetts Department of Public Utilities (MA)
@@ -121,7 +127,7 @@ BEGIN:VEVENT
 SUMMARY:[MA] 26-GC-28 - Boston Gas Company d/b/a National Grid - Contract
 DTSTART;TZID=America/New_York:20261218T140000
 DTEND;TZID=America/New_York:20261218T150000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:ba3b2383e76553be679f@psc-calendar
 CATEGORIES:MA,Evidentiary Hearing
 DESCRIPTION:Commission: Massachusetts Department of Public Utilities (MA)
@@ -137,7 +143,7 @@ SUMMARY:[MA] 26-126 - Eversource Gas Company of Massachusetts d/b/a Everso
  urce Energy - Financing
 DTSTART;TZID=America/New_York:20270302T100000
 DTEND;TZID=America/New_York:20270302T110000
-DTSTAMP:20261207T232539Z
+DTSTAMP:20261208T213724Z
 UID:b03299833bfa6c1c6096@psc-calendar
 CATEGORIES:MA,Evidentiary Hearing
 DESCRIPTION:Commission: Massachusetts Department of Public Utilities (MA)
