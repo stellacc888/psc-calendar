@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:[DC] Commission Open Meeting
 DTSTART;TZID=America/New_York:20261118T110000
 DTEND;TZID=America/New_York:20261118T130000
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:bafe59efad307ffc955a@psc-calendar
 CATEGORIES:DC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
@@ -30,7 +30,7 @@ SUMMARY:[DC] Calendar of Events: 8 4:30 PM DCPSC Winter Ready DC home weat
  free home weatherization item (while sup
 DTSTART;TZID=America/New_York:20261208T163000
 DTEND;TZID=America/New_York:20261208T183000
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:74fd09958b5fb05d8231@psc-calendar
 CATEGORIES:DC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
@@ -50,36 +50,36 @@ URL:https://dcpsc.org/Calendar/DCPSC-Winter-Ready-DC-home-weatherization-g
  ive-(6).aspx
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[DC] Calendar of Events: 15 4:00 PM DCPSC Winter Ready DC home wea
- therization giveaway — Ward 1 DCPSC Winter Ready DC home weatherization 
- giveaway — Ward 1 12/15/2026 4:00 PM | Karimah Bilal Sign up to receive 
- free home weatherization items (while su
-DTSTART;TZID=America/New_York:20261215T160000
-DTEND;TZID=America/New_York:20261215T180000
-DTSTAMP:20261208T213724Z
-UID:6bb1a754b8ce9e537d5f@psc-calendar
+SUMMARY:[DC] Calendar of Events: 15 2:00 PM GD-2020-02-M-115 - Notice of T
+ hirty Fifth Governance Board Meeting GD-2020-02-M-115 - Notice of Thirty F
+ ifth Governance Board Meeting 12/15/2026 2:00 PM | Dollie Banks Pursuant t
+ o Order No. 20286\, as modified by Or
+DTSTART;TZID=America/New_York:20261215T140000
+DTEND;TZID=America/New_York:20261215T160000
+DTSTAMP:20261210T002512Z
+UID:64384b0acca17043e7f5@psc-calendar
 CATEGORIES:DC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
- )\nType: Open Meeting / Commission Meeting\n\n13 | 14 | 15 4:00 PM DCPSC W
- inter Ready DC home weatherization giveaway — Ward 1 DCPSC Winter Ready 
- DC home weatherization giveaway — Ward 1 12/15/2026 4:00 PM | Karimah Bi
- lal Sign up to receive free home weatherization items (while supplies last
- ) and get information on utility assistance programs. | 16 11:00 AM Open C
- ommission Meeting for December 16\, 2026 Open Commission Meeting for Decem
- ber 16\, 2026 12/16/2026 11:00 AM | Brinda Westbrook A recording of the Op
- en Meeting will be available on the Commission’s website after the meeti
- ng concludes. 4:30 PM DCPSC Winter Ready DC home weatherizatio\n\nSource: 
- https://dcpsc.org/Calendar/DCPSC-Winter-Ready-DC-home-weatherization-give-
- (9).aspx
+ )\nType: Open Meeting / Commission Meeting\nDocket: 02-M-115\n\n13 | 14 | 
+ 15 2:00 PM GD-2020-02-M-115 - Notice of Thirty Fifth Governance Board Meet
+ ing GD-2020-02-M-115 - Notice of Thirty Fifth Governance Board Meeting 12/
+ 15/2026 2:00 PM | Dollie Banks Pursuant to Order No. 20286\, as modified b
+ y Order No. 20316\, the Commission will convene the 35th meeting of the Pi
+ lot Projects Governance Board. 4:00 PM DCPSC Winter Ready DC home weatheri
+ zation giveaway — Ward 1 DCPSC Winter Ready DC home weatherization givea
+ way — Ward 1 12/15/2026 4:00 PM | Karimah Bilal Sign up to receive free 
+ home weatherization items (while supplies last) and get information on uti
+ lity\n\nSource: https://dcpsc.org/Calendar/GD-2020-02-M-115-Notice-of-Thir
+ ty-Fifth-Governa.aspx
 PRIORITY:5
-URL:https://dcpsc.org/Calendar/DCPSC-Winter-Ready-DC-home-weatherization-g
- ive-(9).aspx
+URL:https://dcpsc.org/Calendar/GD-2020-02-M-115-Notice-of-Thirty-Fifth-Gov
+ erna.aspx
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[DC] Commission Open Meeting
 DTSTART;TZID=America/New_York:20261216T110000
 DTEND;TZID=America/New_York:20261216T130000
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:94844bb829c576cfa20e@psc-calendar
 CATEGORIES:DC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: District of Columbia Public Service Commission (DC

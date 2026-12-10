@@ -13,7 +13,7 @@ SUMMARY:[IA] Docket No. TF-2025-0047 | Open Meeting and Closed Session Del
  iberation
 DTSTART:20261117T220000Z
 DTEND:20261117T230000Z
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:20d4e4ceeb06a40f33b5@psc-calendar
 CATEGORIES:IA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting
@@ -33,7 +33,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Docket No. GCU-2026-0002 Hearing
 DTSTART:20261207T160000Z
 DTEND:20261207T230000Z
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:2c8e081a33af513b58ba@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -56,7 +56,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Docket No. GCU-2026-0002 Hearing
 DTSTART:20261208T140000Z
 DTEND:20261208T230000Z
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:4fdb80a3ff4050735c03@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -79,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Docket No. GCU-2026-0002 Hearing
 DTSTART:20261209T140000Z
 DTEND:20261209T230000Z
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:aeecb3bacaab748a061c@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -87,12 +87,12 @@ DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary
  t/d/1mDPjc9OZCSJSBxzEYkDYPzu30ONj-h9_NAgj7y_hfiw/edit?usp=sharing" target=
  "_blank">Notice of Public Hearing 12-9-26 Docket No. GCU-2026-0002</a><br>
  Docket No. GCU-2026-0002 public hearing for Interstate Power and Light Com
- pany’s Application for Electric Generating Certificate.<br>*The start ti
- me for any subsequent day necessary to complete the hearing will be announ
- ced at the end of each day. The hearing will conclude once all evidence an
- d witnesses have been presented.<br><br>_______________________<br><br><b>
- ***Livestream - Audio &amp\; Documents Only**\n\nSource: https://iuc.iowa.
- gov/commission-activity/hearing-meeting-calendar
+ pany’s Application for Electric Generating Certificate. Start time: 8:00
+  a.m.<br><br>*The start time for any subsequent day necessary to complete 
+ the hearing will be announced at the end of each day. The hearing will con
+ clude once all evidence and witnesses have been presented.<br><br>________
+ _______________<br><br><b>***Livestream - Au\n\nSource: https://iuc.iowa.g
+ ov/commission-activity/hearing-meeting-calendar
 LOCATION:Radisson Hotel Cedar Rapids\, 1200 Collins Rd NE\, Cedar Rapids\,
   IA 52402\, USA
 PRIORITY:5
@@ -102,7 +102,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Docket No. GCU-2026-0002 Hearing
 DTSTART:20261210T140000Z
 DTEND:20261210T230000Z
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:96d5e781b164042ba942@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -110,12 +110,12 @@ DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary
  t/d/1DjPDSN_N8Qw5Ey-Qq0d2Lgt7GisFTE6BjZyzwT2a4jQ/edit?usp=sharing" target=
  "_blank">Notice of Public Hearing 12-10-26 Docket No. GCU-2026-0002</a><br
  >Docket No. GCU-2026-0002 public hearing for Interstate Power and Light Co
- mpany’s Application for Electric Generating Certificate.<br>*The start t
- ime for any subsequent day necessary to complete the hearing will be annou
- nced at the end of each day. The hearing will conclude once all evidence a
- nd witnesses have been presented.<br><br>_______________________<br><br><b
- >***Livestream - Audio &amp\; Documents Only*\n\nSource: https://iuc.iowa.
- gov/commission-activity/hearing-meeting-calendar
+ mpany’s Application for Electric Generating Certificate. Start time: 8:0
+ 0 a.m.<br><br>*The start time for any subsequent day necessary to complete
+  the hearing will be announced at the end of each day. The hearing will co
+ nclude once all evidence and witnesses have been presented.<br><br>_______
+ ________________<br><br><b>***Livestream - A\n\nSource: https://iuc.iowa.g
+ ov/commission-activity/hearing-meeting-calendar
 LOCATION:Radisson Hotel Cedar Rapids\, 1200 Collins Rd NE\, Cedar Rapids\,
   IA 52402\, USA
 PRIORITY:5
@@ -126,7 +126,7 @@ SUMMARY:[IA] Docket Nos. E-22559 & E-22560 | Open Meeting & Closed Session
   Deliberation
 DTSTART:20261216T210000Z
 DTEND:20261216T220000Z
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:14393026152c2cf1a924@psc-calendar
 CATEGORIES:IA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting
@@ -145,7 +145,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Monthly Commission Meeting
 DTSTART;TZID=America/Chicago:20270120T090000
 DTEND;TZID=America/Chicago:20270120T120000
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:6ec48d2a34c853097721@psc-calendar
 CATEGORIES:IA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting
@@ -158,10 +158,53 @@ PRIORITY:5
 URL:https://iuc.iowa.gov/commission-activity/hearing-meeting-calendar
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[IA] Docket No. RPU-2026-0001 Hearing
+DTSTART:20270215T150000Z
+DTEND:20270215T230000Z
+DTSTAMP:20261210T002512Z
+UID:93b791ee1566943dda64@psc-calendar
+CATEGORIES:IA,Evidentiary Hearing
+DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
+ Hearing\nDocket: RPU-2026-0001\n\n<a href="https://www.google.com/url?q=ht
+ tps://docs.google.com/document/d/1_lkI05VJPIsLf31VRY8xvs5Nye3fZFdeS6LHwqQC
+ b_8/edit?usp%3Dsharing&amp\;sa=D&amp\;source=calendar&amp\;ust=17972827678
+ 49169&amp\;usg=AOvVaw3SvJH9DliiwU_o8p-L3Zwy" target="_blank">Notice of Pub
+ lic Hearing 2-15-27 Docket No. RPU-2026-0001</a><br>Docket No. RPU-2026-00
+ 01 Hearing regarding MidAmerican&#39\;s application for rate relief for na
+ tural gas service.\n\nSource: https://iuc.iowa.gov/commission-activity/hea
+ ring-meeting-calendar
+LOCATION:Hearing Room\, Iowa Utilities Commission\, 1375 E Court Ave\, Des
+  Moines\, IA 50319\, USA
+PRIORITY:5
+URL:https://iuc.iowa.gov/commission-activity/hearing-meeting-calendar
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IA] Docket No. RPU-2026-0001 Hearing
+DTSTART:20270216T150000Z
+DTEND:20270216T230000Z
+DTSTAMP:20261210T002512Z
+UID:268e36d3d26cdb42a0c0@psc-calendar
+CATEGORIES:IA,Evidentiary Hearing
+DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
+ Hearing\nDocket: RPU-2026-0001\n\n<a href="https://docs.google.com/documen
+ t/d/1aX-E9xO_AOetjzgGMUtEAZ0eky01nYc6BLMIVOoAeVs/edit?usp=sharing" target=
+ "_blank">Notice of Public Hearing 2-16-27 Docket No. RPU-2026-0001</a><br>
+ Docket No. RPU-2026-0001 Hearing regarding MidAmerican's application for r
+ ate relief for natural gas service.<br><br>*The start time for any subsequ
+ ent day necessary to complete the hearing will be announced at the end of 
+ each day. The hearing will conclude once all evidence and witnesses have b
+ een presented.\n\nSource: https://iuc.iowa.gov/commission-activity/hearing
+ -meeting-calendar
+LOCATION:Hearing Room\, Iowa Utilities Commission\, 1375 E Court Ave\, Des
+  Moines\, IA 50319\, USA
+PRIORITY:5
+URL:https://iuc.iowa.gov/commission-activity/hearing-meeting-calendar
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[IA] Monthly Commission Meeting
 DTSTART;TZID=America/Chicago:20270217T090000
 DTEND;TZID=America/Chicago:20270217T120000
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:be52044379f58d49379d@psc-calendar
 CATEGORIES:IA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting

@@ -10,25 +10,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[NM] Docket 26-0000133 – El Paso Electric Application for Approv
- al of a its Transportation Electrification Plan for 2027-2029. Click to wa
- tch this hearing today
-DTSTART;TZID=America/Denver:20261207T090000
-DTEND;TZID=America/Denver:20261207T110000
-DTSTAMP:20261208T213724Z
-UID:ed49148986df6119a90f@psc-calendar
-CATEGORIES:NM,Evidentiary Hearing
-DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
- : Evidentiary Hearing\nDocket: 26-0000133\n\nSource: https://www.prc.nm.go
- v/public-hearings/
-PRIORITY:5
-URL:https://www.prc.nm.gov/public-hearings/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NM] State Capitol Building\, Room 307\, Santa Fe
 DTSTART;TZID=America/Denver:20261217T100000
 DTEND;TZID=America/Denver:20261217T120000
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:e8247015225bef4d8e12@psc-calendar
 CATEGORIES:NM,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
@@ -45,12 +30,44 @@ SUMMARY:[NM] Docket 25-00082-UT – El Paso Electric Application for Revis
  tch the proceeding via livestream or watch
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:2afaeed860f03b61c52e@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
  : Evidentiary Hearing\nDocket: 25-00082-UT\n\nSource: https://www.prc.nm.g
  ov/public-hearings/
+PRIORITY:5
+URL:https://www.prc.nm.gov/public-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NM] Docket 26-0000192 – Southwestern Public Service Company (SP
+ S) request for authorization to issue and sell first mortgage bonds during
+  2027. This hearing is set for Monday\, January 7\, 2027\, at 9:00 a.m. Vi
+ sit this site to watch the proceeding via
+DTSTART;TZID=America/Denver:20270107T090000
+DTEND;TZID=America/Denver:20270107T110000
+DTSTAMP:20261210T002512Z
+UID:e43bc1d953b325dd8e74@psc-calendar
+CATEGORIES:NM,Evidentiary Hearing
+DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
+ : Evidentiary Hearing\nDocket: 26-0000192\n\nSource: https://www.prc.nm.go
+ v/public-hearings/
+PRIORITY:5
+URL:https://www.prc.nm.gov/public-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NM] Docket 26-0000213 – Public Service Company of New Mexico Ap
+ plication for Revision of Rates. This hearing is set for January 11\, 2027
+ \, commencing at 9:00 a.m. Visit this site to watch the proceeding via liv
+ estream or watch it on the Commission’s 
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+DTSTAMP:20261210T002512Z
+UID:1cd83793feb440f2bdfe@psc-calendar
+CATEGORIES:NM,Evidentiary Hearing
+DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
+ : Evidentiary Hearing\nDocket: 26-0000213\n\nSource: https://www.prc.nm.go
+ v/public-hearings/
 PRIORITY:5
 URL:https://www.prc.nm.gov/public-hearings/
 END:VEVENT
@@ -61,11 +78,27 @@ SUMMARY:[NM] This evidentiary hearing is set for January 19 to February 1
  annel. Hearings may be rescheduled or vac
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261208T213724Z
+DTSTAMP:20261210T002512Z
 UID:0e5e3e90c7c2c4506882@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
  : Evidentiary Hearing\n\nSource: https://www.prc.nm.gov/public-hearings/
+PRIORITY:5
+URL:https://www.prc.nm.gov/public-hearings/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NM] Docket 26-0000195 – Public Service Company of New Mexico (P
+ NM). Application for a right-of-way determination for the Mid-State 345 KV
+  Transmission Project. This hearing is set for February 10\, 2027\, commen
+ cing at 9:00 a.m. Visit this site to wat
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+DTSTAMP:20261210T002512Z
+UID:60b155af406aadcbd941@psc-calendar
+CATEGORIES:NM,Evidentiary Hearing
+DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
+ : Evidentiary Hearing\nDocket: 26-0000195\n\nSource: https://www.prc.nm.go
+ v/public-hearings/
 PRIORITY:5
 URL:https://www.prc.nm.gov/public-hearings/
 END:VEVENT
