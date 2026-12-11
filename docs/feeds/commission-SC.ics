@@ -10,18 +10,52 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[SC] Commission Business Meeting
+SUMMARY:[SC] 2026-186-EG
+DTSTART;TZID=America/New_York:20261210T090000
+DTEND;TZID=America/New_York:20261210T110000
+DTSTAMP:20261211T025636Z
+UID:8dd4ca8e3d07ef78b8e6@psc-calendar
+CATEGORIES:SC,Evidentiary Hearing
+DESCRIPTION:Commission: South Carolina Public Service Commission (SC)\nTyp
+ e: Evidentiary Hearing\n\n12/10/2026 9:00 AM Scheduled | 2026-186-EG | Loc
+ ation: PSC Hearing Room Summary: Joint Petition of Dominion Energy South C
+ arolina\, Inc.\, Dominion Energy\, Inc.\, and NextEra Energy\, Inc. for Re
+ view and Approval of a Proposed Business Combination Between Dominion Ener
+ gy\, Inc. and NextEra Energy\, Inc. Notes: *Continued as Necessary at the 
+ Call of the Chairman* - Southern Reporting Url: PSC Video Archive 2026-186
+ -EG PART 4 12-10-2026 Url: PSC Video Archive 2026-186-EG PART 5 12-10-2026
+  Applicant(s): Dominion Energy South Carolina\, Inc. NextEra Energy\, Inc.
+  Dominion Energy\, Inc.\n\nSource: https://dms.psc.sc.gov/Web/Dockets/Deta
+ il/119767
+PRIORITY:5
+URL:https://dms.psc.sc.gov/Web/Dockets/Detail/119767
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Subscribe to Commission Calendar: 12/10/2026 11:00 AM Schedul
+ ed
 DTSTART;TZID=America/New_York:20261210T110000
 DTEND;TZID=America/New_York:20261210T130000
-DTSTAMP:20261210T002512Z
-UID:8207a792bbecf089124e@psc-calendar
+DTSTAMP:20261211T025636Z
+UID:4825f120c3d356090c8d@psc-calendar
 CATEGORIES:SC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: South Carolina Public Service Commission (SC)\nTyp
  e: Open Meeting / Commission Meeting\n\n12/10/2026 11:00 AM Scheduled | N/
- A | Commission Business Meeting Url: https://www.scetv.org/live/public-ser
- vice-commission\n\nSource: https://dms.psc.sc.gov/Web/Calendar/Detail/8501
- 9
+ A | Commission Business Meeting Url: PSC Video Archive CBM 12-10-2026\n\nS
+ ource: https://dms.psc.sc.gov/Web/Calendar/Detail/85019
 PRIORITY:5
 URL:https://dms.psc.sc.gov/Web/Calendar/Detail/85019
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[SC] Commission Business Meeting
+DTSTART;TZID=America/New_York:20261210T110000
+DTEND;TZID=America/New_York:20261210T130000
+DTSTAMP:20261211T025636Z
+UID:8207a792bbecf089124e@psc-calendar
+CATEGORIES:SC,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: South Carolina Public Service Commission (SC)\nTyp
+ e: Open Meeting / Commission Meeting\n\n12/10/2026 11:00 AM | Scheduled | 
+ Commission Business Meeting\n\nSource: https://dms.psc.sc.gov/Web/Agendas
+PRIORITY:5
+URL:https://dms.psc.sc.gov/Web/Agendas
 END:VEVENT
 END:VCALENDAR
