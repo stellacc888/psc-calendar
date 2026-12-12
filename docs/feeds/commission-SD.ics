@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:[SD] Agenda of Commission Meeting
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:41729818d35012c7cd92@psc-calendar
 CATEGORIES:SD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: South Dakota Public Utilities Commission (SD)\nTyp
@@ -23,16 +23,17 @@ PRIORITY:5
 URL:https://puc.sd.gov/agendas/2026/1204.aspx
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[SD] Agenda of Commission Meeting
+SUMMARY:[SD] South Dakota Public Utilities Commission Meeting
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261211T025636Z
-UID:bc1bef485ad54d28cae0@psc-calendar
+DTSTAMP:20261212T025651Z
+UID:7bb59f6eaf1a2f83e11a@psc-calendar
 CATEGORIES:SD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: South Dakota Public Utilities Commission (SD)\nTyp
- e: Open Meeting / Commission Meeting\n\nDecember 17\, 2026\, Agenda of Com
- mission Meeting\n\nSource: https://puc.sd.gov/agendas/2026/1217.aspx
+ e: Open Meeting / Commission Meeting\n\n12/17/2026 | South Dakota Public U
+ tilities Commission Meeting\n\nSource: https://boardsandcommissions.sd.gov
+ /Meetings.aspx?BoardID=213
 PRIORITY:5
-URL:https://puc.sd.gov/agendas/2026/1217.aspx
+URL:https://boardsandcommissions.sd.gov/Meetings.aspx?BoardID=213
 END:VEVENT
 END:VCALENDAR

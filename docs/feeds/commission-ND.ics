@@ -9,24 +9,43 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
+SUMMARY:[ND] Work Session -Internet Broadcast Case No. PU-22-391 SCS Carbo
+ n Transport LLC Midwest Carbon Express CO2 Pipeline Project Siting Applica
+ tion
+DTSTART;TZID=America/Chicago:20261218T083000
+DTEND;TZID=America/Chicago:20261218T103000
+DTSTAMP:20261212T025651Z
+UID:15d6771f345906894ab8@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\nDocket: PU-22-391\n\nDecember 18\, 202
+ 6 - 08:30 am CST Work Session (82KB pdf) -Internet Broadcast Case No. PU-2
+ 2-391 SCS Carbon Transport LLC Midwest Carbon Express CO2 Pipeline Project
+  Siting Application\n\nSource: https://www.psc.nd.gov/webdocs/meeting/agen
+ da/2026/6559e7419d1s1.pdf
+PRIORITY:5
+URL:https://www.psc.nd.gov/webdocs/meeting/agenda/2026/6559e7419d1s1.pdf
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[ND] Special Meeting - Internet Broadcast Special Administrative
 DTSTART;TZID=America/Chicago:20261218T100000
 DTEND;TZID=America/Chicago:20261218T120000
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:7af433373cc7300e0aa8@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
   Open Meeting / Commission Meeting\n\nDecember 18\, 2026 - 10:00 am CST Sp
- ecial Meeting - Internet Broadcast Special Administrative\n\nSource: https
- ://apps.psc.nd.gov/events/meetings
+ ecial Meeting - Internet Broadcast Special (151KB pdf) Administrative (56K
+ B pdf)\n\nSource: https://www.psc.nd.gov/webdocs/meeting/agenda/2026/6543e
+ 7401d1s1.pdf
 PRIORITY:5
-URL:https://apps.psc.nd.gov/events/meetings
+URL:https://www.psc.nd.gov/webdocs/meeting/agenda/2026/6543e7401d1s1.pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20261230T100000
 DTEND;TZID=America/Chicago:20261230T120000
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:b6020138f7af3534af9e@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -41,7 +60,7 @@ SUMMARY:[ND] Notice of Opportunity for Hearing Case No. PU-26-327 Montana-
  Dakota Utilities Co. Generation Resource Cost Recovery Rates
 DTSTART;TZID=America/Chicago:20261230T170000
 DTEND;TZID=America/Chicago:20261230T190000
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:e4797b64eec001c412ac@psc-calendar
 CATEGORIES:ND,Evidentiary Hearing
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -58,7 +77,7 @@ SUMMARY:[ND] Notice of Opportunity for Hearing Case No. PU-26-174 Montana-
  n
 DTSTART;TZID=America/Chicago:20261231T170000
 DTEND;TZID=America/Chicago:20261231T190000
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:5b34f9b57048a3c7b4be@psc-calendar
 CATEGORIES:ND,Evidentiary Hearing
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -76,7 +95,7 @@ SUMMARY:[ND] Formal Hearing -Internet Broadcast Case No. PU-26-323 Basin E
   to Wheelock 230
 DTSTART;TZID=America/Chicago:20270127T100000
 DTEND;TZID=America/Chicago:20270127T120000
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:c7f1959425eae9641922@psc-calendar
 CATEGORIES:ND,Evidentiary Hearing
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:

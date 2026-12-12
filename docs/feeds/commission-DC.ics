@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:[DC] Commission Open Meeting
 DTSTART;TZID=America/New_York:20261118T110000
 DTEND;TZID=America/New_York:20261118T130000
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:bafe59efad307ffc955a@psc-calendar
 CATEGORIES:DC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
@@ -30,7 +30,7 @@ SUMMARY:[DC] Calendar of Events: 8 4:30 PM DCPSC Winter Ready DC home weat
  free home weatherization item (while sup
 DTSTART;TZID=America/New_York:20261208T163000
 DTEND;TZID=America/New_York:20261208T183000
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:74fd09958b5fb05d8231@psc-calendar
 CATEGORIES:DC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
@@ -56,7 +56,7 @@ SUMMARY:[DC] Calendar of Events: 15 2:00 PM GD-2020-02-M-115 - Notice of T
  o Order No. 20286\, as modified by Or
 DTSTART;TZID=America/New_York:20261215T140000
 DTEND;TZID=America/New_York:20261215T160000
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:64384b0acca17043e7f5@psc-calendar
 CATEGORIES:DC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
@@ -79,7 +79,7 @@ BEGIN:VEVENT
 SUMMARY:[DC] Commission Open Meeting
 DTSTART;TZID=America/New_York:20261216T110000
 DTEND;TZID=America/New_York:20261216T130000
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:94844bb829c576cfa20e@psc-calendar
 CATEGORIES:DC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: District of Columbia Public Service Commission (DC

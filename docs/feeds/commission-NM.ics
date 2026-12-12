@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:[NM] State Capitol Building\, Room 307\, Santa Fe
 DTSTART;TZID=America/Denver:20261217T100000
 DTEND;TZID=America/Denver:20261217T120000
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:e8247015225bef4d8e12@psc-calendar
 CATEGORIES:NM,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
@@ -30,7 +30,7 @@ SUMMARY:[NM] Docket 25-00082-UT – El Paso Electric Application for Revis
  tch the proceeding via livestream or watch
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:2afaeed860f03b61c52e@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
@@ -46,7 +46,7 @@ SUMMARY:[NM] Docket 26-0000192 – Southwestern Public Service Company (SP
  sit this site to watch the proceeding via
 DTSTART;TZID=America/Denver:20270107T090000
 DTEND;TZID=America/Denver:20270107T110000
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:e43bc1d953b325dd8e74@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
@@ -62,7 +62,7 @@ SUMMARY:[NM] Docket 26-0000213 – Public Service Company of New Mexico Ap
  estream or watch it on the Commission’s 
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:1cd83793feb440f2bdfe@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
@@ -78,7 +78,7 @@ SUMMARY:[NM] This evidentiary hearing is set for January 19 to February 1
  annel. Hearings may be rescheduled or vac
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:0e5e3e90c7c2c4506882@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
@@ -93,7 +93,7 @@ SUMMARY:[NM] Docket 26-0000195 – Public Service Company of New Mexico (P
  cing at 9:00 a.m. Visit this site to wat
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-DTSTAMP:20261211T025636Z
+DTSTAMP:20261212T025651Z
 UID:60b155af406aadcbd941@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
