@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] REGULAR MEETING
 DTSTART;TZID=America/New_York:20261216T090000
 DTEND;TZID=America/New_York:20261216T110000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:6fa7bd3bdbfc4fc91402@psc-calendar
 CATEGORIES:CT,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -29,7 +29,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] REGULAR MEETING
 DTSTART;TZID=America/New_York:20270113T090000
 DTEND;TZID=America/New_York:20270113T110000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:0d3559d2dab12e1c4639@psc-calendar
 CATEGORIES:CT,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -45,7 +45,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] REGULAR MEETING
 DTSTART;TZID=America/New_York:20270120T090000
 DTEND;TZID=America/New_York:20270120T110000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:1ee31d1e076b490c548c@psc-calendar
 CATEGORIES:CT,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -61,7 +61,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] REGULAR MEETING
 DTSTART;TZID=America/New_York:20270127T090000
 DTEND;TZID=America/New_York:20270127T110000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:79cf82aaa91e73099850@psc-calendar
 CATEGORIES:CT,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -77,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] REGULAR MEETING
 DTSTART;TZID=America/New_York:20270129T210000
 DTEND;TZID=America/New_York:20270129T230000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:5758adc58b93a0e4a4bd@psc-calendar
 CATEGORIES:CT,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -93,7 +93,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] 26-05-10 Eversource Rate Case Hearing (in-person) (HR1)
 DTSTART;TZID=America/New_York:20270201T100000
 DTEND;TZID=America/New_York:20270201T120000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:d31ac84f68303e78535b@psc-calendar
 CATEGORIES:CT,Evidentiary Hearing
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -107,7 +107,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] 26-05-10 Eversource Rate Case Hearing (in-person) (HR1)
 DTSTART;TZID=America/New_York:20270202T100000
 DTEND;TZID=America/New_York:20270202T120000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:c5f310d204c52df68976@psc-calendar
 CATEGORIES:CT,Evidentiary Hearing
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -121,7 +121,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] 26-05-10 Eversource Rate Case Hearing (in-person) (HR1)
 DTSTART;TZID=America/New_York:20270203T100000
 DTEND;TZID=America/New_York:20270203T120000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:2624cae81f9e20616108@psc-calendar
 CATEGORIES:CT,Evidentiary Hearing
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -135,7 +135,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] 26-05-10 Eversource Rate Case Hearing (in-person) (HR1)
 DTSTART;TZID=America/New_York:20270204T100000
 DTEND;TZID=America/New_York:20270204T120000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:f5003e6a438cad0887cc@psc-calendar
 CATEGORIES:CT,Evidentiary Hearing
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -149,7 +149,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] 26-05-10 Eversource Rate Case Hearing (in-person) (HR1)
 DTSTART;TZID=America/New_York:20270205T100000
 DTEND;TZID=America/New_York:20270205T120000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:51713e733830eff2b8ab@psc-calendar
 CATEGORIES:CT,Evidentiary Hearing
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -163,7 +163,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] 26-05-10 Eversource Rate Case Hearing (in-person) (HR1)
 DTSTART;TZID=America/New_York:20270217T100000
 DTEND;TZID=America/New_York:20270217T120000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:ca36c25b3715440de676@psc-calendar
 CATEGORIES:CT,Evidentiary Hearing
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -177,7 +177,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] 26-05-10 Eversource Rate Case Hearing (in-person) (HR1)
 DTSTART;TZID=America/New_York:20270218T100000
 DTEND;TZID=America/New_York:20270218T120000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:83a6468450b50242f631@psc-calendar
 CATEGORIES:CT,Evidentiary Hearing
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -191,7 +191,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] 26-05-10 Eversource Rate Case Hearing (in-person) (HR1)
 DTSTART;TZID=America/New_York:20270219T100000
 DTEND;TZID=America/New_York:20270219T120000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:4f8b5bcd2c20fdea5e98@psc-calendar
 CATEGORIES:CT,Evidentiary Hearing
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -205,7 +205,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] 26-05-10 Eversource Rate Case Hearing (in-person) (HR1)
 DTSTART;TZID=America/New_York:20270222T100000
 DTEND;TZID=America/New_York:20270222T120000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:764dbd6cabfecf4aa5fa@psc-calendar
 CATEGORIES:CT,Evidentiary Hearing
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
@@ -219,7 +219,7 @@ BEGIN:VEVENT
 SUMMARY:[CT] 26-05-10 Eversource Rate Case Hearing (in-person) (HR1)
 DTSTART;TZID=America/New_York:20270223T100000
 DTEND;TZID=America/New_York:20270223T120000
-DTSTAMP:20261214T012531Z
+DTSTAMP:20261215T070848Z
 UID:b3c15a67afb8edfdb56e@psc-calendar
 CATEGORIES:CT,Evidentiary Hearing
 DESCRIPTION:Commission: Connecticut Public Utilities Regulatory Authority 
