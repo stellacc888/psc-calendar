@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[FERC] Sunshine Act Meeting Notice
 DTSTART;TZID=America/New_York:20261217T100000
 DTEND;TZID=America/New_York:20261217T120000
-DTSTAMP:20261216T043448Z
+DTSTAMP:20261216T194229Z
 UID:70be641bf5fbec8471a8@psc-calendar
 CATEGORIES:FERC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Federal Energy Regulatory Commission (FERC)\nType:
