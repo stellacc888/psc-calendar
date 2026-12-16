@@ -9,66 +9,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[FERC] 1 Environmental Review and Compliance for Natural Gas Facil
- ities Seminar All day Notational Orders 2026- 10-01 All day
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-DTSTAMP:20261018T133852Z
-UID:fff7ff36f356e97616a5@psc-calendar
-CATEGORIES:FERC,Decision / Order
-DESCRIPTION:Commission: Federal Energy Regulatory Commission (FERC)\nType:
-  Decision / Order\n\n27 | 28 Notational Orders 2026-09-28 All day | 29 Not
- ational Orders 2026-09-29 All day Environmental Review and Compliance for 
- Natural Gas Facilities Seminar All day | 30 Environmental Review and Compl
- iance for Natural Gas Facilities Seminar All day Notational Orders 2026-09
- -30 All day | 1 Environmental Review and Compliance for Natural Gas Facili
- ties Seminar All day Notational Orders 2026- 10-01 All day | 2 Notational 
- Orders 2026-10-2 All day | 3\n\nSource: https://www.ferc.gov/news-events/e
- vents/notational-orders-2026-09-28-09282026
-PRIORITY:5
-URL:https://www.ferc.gov/news-events/events/notational-orders-2026-09-28-0
- 9282026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FERC] 6 Public Scoping Session for the Corpus Christi Liquefactio
- n Stage 4 Project and the CCPL Expansion Project (CP26-82-000\, CP26-87-00
- 0\, and CP18-513-000) 4:00 - 7:00pm Public Scoping Session for the Yuma Pi
- peline Project (PF25-8-000) 7:00 - 9:0
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-DTSTAMP:20261018T133852Z
-UID:c4f8558c23077fa076e9@psc-calendar
-CATEGORIES:FERC,Decision / Order
-DESCRIPTION:Commission: Federal Energy Regulatory Commission (FERC)\nType:
-  Decision / Order\nDocket: CP26-82\, CP26-87\, CP18-513\n\n4 | 5 Notationa
- l Orders 2026-10-05 All day | 6 Public Scoping Session for the Corpus Chri
- sti Liquefaction Stage 4 Project and the CCPL Expansion Project (CP26-82-0
- 00\, CP26-87-000\, and CP18-513-000) 4:00 - 7:00pm Public Scoping Session 
- for the Yuma Pipeline Project (PF25-8-000) 7:00 - 9:00pm | 7 Notational Or
- ders 2026- 10-07 All day | 8 Notational Orders 2026-10-8 All day | 9 Notat
- ional Orders 2026- 10-09 All day | 10\n\nSource: https://www.ferc.gov/news
- -events/events/notational-orders-2026-10-05-10052026
-PRIORITY:5
-URL:https://www.ferc.gov/news-events/events/notational-orders-2026-10-05-1
- 0052026
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FERC] 12 Columbus Day All day
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-DTSTAMP:20261018T133852Z
-UID:8bada4a471891406b412@psc-calendar
+SUMMARY:[FERC] Sunshine Act Meeting Notice
+DTSTART;TZID=America/New_York:20261217T100000
+DTEND;TZID=America/New_York:20261217T120000
+DTSTAMP:20261216T043448Z
+UID:70be641bf5fbec8471a8@psc-calendar
 CATEGORIES:FERC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Federal Energy Regulatory Commission (FERC)\nType:
-  Open Meeting / Commission Meeting\n\n11 | 12 Columbus Day All day | 13 No
- tational Orders 2026-10-13 All day | 14 Notational Order 2026-10-14 All da
- y Environmental Site Review for the Pontook Hydroelectric Project (P-2861-
- 056) 10:00 - 11:00am | 15 Daytime and Evening Public Scoping Sessions for 
- the Pontook Hydroelectric Project (P-2861-056) All day Notational Order 20
- 26-10-15 All day October 15\, 2026 Open Meeting 10:00 - 11:00am | 16 Notat
- ional Orders 2026-10-16 All day | 17\n\nSource: https://www.ferc.gov/news-
- events/events/columbus-day-10122026
+  Open Meeting / Commission Meeting\n\nSource: https://www.federalregister.
+ gov/documents/2026/12/15/2026-25455/sunshine-act-meeting-notice
 PRIORITY:5
-URL:https://www.ferc.gov/news-events/events/columbus-day-10122026
+URL:https://www.federalregister.gov/documents/2026/12/15/2026-25455/sunshi
+ ne-act-meeting-notice
 END:VEVENT
 END:VCALENDAR

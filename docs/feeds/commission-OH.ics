@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[OH] Case No. 26-498-EL-BGN Barr Energy
-DTSTART;TZID=America/New_York:20261215T180000
-DTEND;TZID=America/New_York:20261215T180000
-DTSTAMP:20261215T070848Z
-UID:7fd9947d1d6f993f7c21@psc-calendar
+SUMMARY:[OH] Case No. 26-882-EL-CSS
+DTSTART;TZID=America/New_York:20261216T100000
+DTEND;TZID=America/New_York:20261216T100000
+DTSTAMP:20261216T043448Z
+UID:4d2a64f0bf5562d3c97e@psc-calendar
 CATEGORIES:OH,Evidentiary Hearing
 DESCRIPTION:Commission: Public Utilities Commission of Ohio (OH)\nType: Ev
- identiary Hearing\nDocket: 26-498-EL\, 26-498-EL-BGN\n\nSource: https://pu
+ identiary Hearing\nDocket: 26-882-EL\, 26-882-EL-CSS\n\nSource: https://pu
  co.ohio.gov/agendas-and-hearings/hearing-schedule/
-LOCATION:100 Hobart Dr.\, Hillsboro\, Ohio 45133
+LOCATION:180 East Broad Street\, Columbus\, Ohio 43215
 PRIORITY:5
 URL:https://puco.ohio.gov/agendas-and-hearings/hearing-schedule/
 END:VEVENT

@@ -13,7 +13,7 @@ SUMMARY:[UT] CONCLUDED ON 11/18/2026 - Hearing on General Rate Case (26-26
  66-01\, Corix GRC)
 DTSTART:20261119T160000Z
 DTEND:20261120T000000Z
-DTSTAMP:20261215T070848Z
+DTSTAMP:20261216T043448Z
 UID:56f0cb4978f2aa977b10@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -32,7 +32,7 @@ SUMMARY:[UT] Virtual Consolidated Hearing (26-035-49 and 26-035-50\, RMP's
   PPAs w/ Kennecott Refinery and Smelter)
 DTSTART:20261210T170000Z
 DTEND:20261210T180000Z
-DTSTAMP:20261215T070848Z
+DTSTAMP:20261216T043448Z
 UID:7c157dd5f96e847d3859@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -54,45 +54,29 @@ SUMMARY:[UT] Virtual Consolidated Hearing (26-057-19 et al.\, EGU's Applic
  ations)
 DTSTART:20261215T160000Z
 DTEND:20261215T190000Z
-DTSTAMP:20261215T070848Z
+DTSTAMP:20261216T043448Z
 UID:f3949100014672e91c88@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
  iary Hearing\nDocket: 26-057-19\, 26-057-20\, 26-057-21\, 26-057-22\, 26-0
- 57-23\, 26-057-24\n\n<a href="https://psc.utah.gov/2026/11/02/docket-no-26
- -057-19/" target="_blank"><u>Docket No. 26-057-19</u></a> - <i>Pass-Throug
- h Application of Enbridge Gas Utah for an Adjustment in Rates and Charges 
- for Natural Gas Service in Utah</i><br><i><br></i><a href="https://psc.uta
- h.gov/2026/10/30/docket-no-26-057-20/" target="_blank"><u>Docket No. 26-05
- 7-20</u></a> - <i>Application of Enbridge Gas Utah for an Adjustment to th
- e Daily Transportation Imbalance Charge</i><br><br><a href="https://psc.ut
- ah.gov/2026/11/05/docket-no-26-057-21/">Docket No. 26-057-21</a> - Applica
- tion of Enbridge Gas Utah to \n\nSource: https://psc.utah.gov/
+ 57-23\, 26-057-24\n\n<a href="https://youtube.com/live/1xECkOX1bfs?feature
+ =share">Live stream</a><br><br><a href="https://psc.utah.gov/2026/11/02/do
+ cket-no-26-057-19/" target="_blank"><u>Docket No. 26-057-19</u></a> - <i>P
+ ass-Through Application of Enbridge Gas Utah for an Adjustment in Rates an
+ d Charges for Natural Gas Service in Utah</i><br><i><br></i><a href="https
+ ://psc.utah.gov/2026/10/30/docket-no-26-057-20/" target="_blank"><u>Docket
+  No. 26-057-20</u></a> - <i>Application of Enbridge Gas Utah for an Adjust
+ ment to the Daily Transportation Imbalance Charge</i><br><br><a href="http
+ s://psc.utah.gov/2026/11/05/d\n\nSource: https://psc.utah.gov/
 PRIORITY:5
 URL:https://psc.utah.gov/
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[UT] Virtual Consolidated Hearing (26-057-19\, 26-057-20\, 26-057-
- 21\, 26-057-22\, 26-057-23\, 26-057-24\, and 26-057-25\, EGU's Application
- s)
-DTSTART;TZID=America/Denver:20261215T090000
-DTEND;TZID=America/Denver:20261215T110000
-DTSTAMP:20261215T070848Z
-UID:31555ea7125dc7f6279a@psc-calendar
-CATEGORIES:UT,Evidentiary Hearing
-DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
- iary Hearing\nDocket: 26-057-19\, 26-057-20\, 26-057-21\, 26-057-22\, 26-0
- 57-23\, 26-057-24\n\nSource: https://www.utah.gov/pmn/sitemap/notice/11223
- 59.html
-PRIORITY:5
-URL:https://www.utah.gov/pmn/sitemap/notice/1122359.html
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[UT] HEARING VACATED - Hearing (26-035-20\, Sale of Washington Ser
  vice Area)
 DTSTART:20270113T160000Z
 DTEND:20270114T000000Z
-DTSTAMP:20261215T070848Z
+DTSTAMP:20261216T043448Z
 UID:08b5b9a34055996c1d3d@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -111,7 +95,7 @@ SUMMARY:[UT] HEARING VACATED - Hearing (26-035-20\, Sale of Washington Ser
  vice Area)
 DTSTART:20270114T160000Z
 DTEND:20270115T000000Z
-DTSTAMP:20261215T070848Z
+DTSTAMP:20261216T043448Z
 UID:5835d403d62d545ee025@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -132,7 +116,7 @@ SUMMARY:[UT] HEARING VACATED - Hearing (26-035-20\, Sale of Washington Ser
  vice Area)
 DTSTART:20270115T160000Z
 DTEND:20270116T000000Z
-DTSTAMP:20261215T070848Z
+DTSTAMP:20261216T043448Z
 UID:c5b36ba731b334de09f9@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -152,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:[UT] Hearing (26-035-01\, RMP's 2026 EBA)
 DTSTART:20270126T160000Z
 DTEND:20270127T000000Z
-DTSTAMP:20261215T070848Z
+DTSTAMP:20261216T043448Z
 UID:3c5a8f35100a2d34137f@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident
@@ -170,7 +154,7 @@ SUMMARY:[UT] Hearing (25-035-47\, 2026 Inter-Jurisdictional Cost Allocatio
  n Protocol)
 DTSTART:20270127T160000Z
 DTEND:20270128T000000Z
-DTSTAMP:20261215T070848Z
+DTSTAMP:20261216T043448Z
 UID:cd444beddc627bb26313@psc-calendar
 CATEGORIES:UT,Evidentiary Hearing
 DESCRIPTION:Commission: Utah Public Service Commission (UT)\nType: Evident

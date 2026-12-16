@@ -10,24 +10,17 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[SC] 2026-186-EG
-DTSTART;TZID=America/New_York:20261211T090000
-DTEND;TZID=America/New_York:20261211T110000
-DTSTAMP:20261212T025651Z
-UID:071013f09183cf42033e@psc-calendar
-CATEGORIES:SC,Evidentiary Hearing
+SUMMARY:[SC] Commission Business Meeting
+DTSTART;TZID=America/New_York:20261217T090000
+DTEND;TZID=America/New_York:20261217T110000
+DTSTAMP:20261216T043448Z
+UID:ffcf4094d8513b894bb2@psc-calendar
+CATEGORIES:SC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: South Carolina Public Service Commission (SC)\nTyp
- e: Evidentiary Hearing\n\n12/11/2026 9:00 AM Scheduled | 2026-186-EG | Loc
- ation: PSC Hearing Room Summary: Joint Petition of Dominion Energy South C
- arolina\, Inc.\, Dominion Energy\, Inc.\, and NextEra Energy\, Inc. for Re
- view and Approval of a Proposed Business Combination Between Dominion Ener
- gy\, Inc. and NextEra Energy\, Inc. Notes: *Continued as Necessary at the 
- Call of the Chairman* - Southern Reporting - US Toll-free Listen Line: +1-
- 877-309-2073 Access Code: 601 673 909 Url: Public Service Commission | Sou
- th Carolina ETV Url: PSC Video Archive 2026-186-EG PART 7 12-11-2026 Appli
- cant(s): Dominion Energy South Carolina\, \n\nSource: https://dms.psc.sc.g
- ov/Web/Dockets/Detail/119767
+ e: Open Meeting / Commission Meeting\n\n12/17/2026 9:00 AM Scheduled | N/A
+  | Commission Business Meeting Url: https://www.scetv.org/live/public-serv
+ ice-commission\n\nSource: https://dms.psc.sc.gov/Web/Calendar/Detail/85040
 PRIORITY:5
-URL:https://dms.psc.sc.gov/Web/Dockets/Detail/119767
+URL:https://dms.psc.sc.gov/Web/Calendar/Detail/85040
 END:VEVENT
 END:VCALENDAR
