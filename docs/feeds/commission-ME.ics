@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[ME] Deliberations Audio/Video
 DTSTART;TZID=America/New_York:20261222T100000
 DTEND;TZID=America/New_York:20261222T120000
-DTSTAMP:20261216T194229Z
+DTSTAMP:20261217T160759Z
 UID:a83f61adbcd6c778b834@psc-calendar
 CATEGORIES:ME,Decision / Order
 DESCRIPTION:Commission: Maine Public Utilities Commission (ME)\nType: Deci
@@ -24,10 +24,25 @@ URL:https://www.maine.gov/tools/whatsnew/index.php?topic=puc-deliberations
  &id=13368816&v=Article088
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[ME] Hearing CASD No. 2026-V-00614
+DTSTART;TZID=America/New_York:20270104T130000
+DTEND;TZID=America/New_York:20270104T150000
+DTSTAMP:20261217T160759Z
+UID:d90736828126eddf535c@psc-calendar
+CATEGORIES:ME,Evidentiary Hearing
+DESCRIPTION:Commission: Maine Public Utilities Commission (ME)\nType: Evid
+ entiary Hearing\n\n1/4/2027 | Hearing | Hearing CASD No. 2026-V-00614 | Si
+ mpson Room | 1:00 PM | | 2026-00322\n\nSource: https://www.maine.gov/tools
+ /whatsnew/index.php?topic=puc-otherevents&id=13370179&v=article088
+PRIORITY:5
+URL:https://www.maine.gov/tools/whatsnew/index.php?topic=puc-otherevents&i
+ d=13370179&v=article088
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[ME] Deliberations Audio/Video
 DTSTART;TZID=America/New_York:20270105T100000
 DTEND;TZID=America/New_York:20270105T120000
-DTSTAMP:20261216T194229Z
+DTSTAMP:20261217T160759Z
 UID:244bd86533f8b6163c7a@psc-calendar
 CATEGORIES:ME,Decision / Order
 DESCRIPTION:Commission: Maine Public Utilities Commission (ME)\nType: Deci
@@ -39,10 +54,25 @@ URL:https://www.maine.gov/tools/whatsnew/index.php?topic=puc-deliberations
  &id=13370050&v=Article088
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[ME] Hearing CASD No. 2026-V-00186
+DTSTART;TZID=America/New_York:20270105T130000
+DTEND;TZID=America/New_York:20270105T150000
+DTSTAMP:20261217T160759Z
+UID:b046926f60690bbfb4f7@psc-calendar
+CATEGORIES:ME,Evidentiary Hearing
+DESCRIPTION:Commission: Maine Public Utilities Commission (ME)\nType: Evid
+ entiary Hearing\n\n1/5/2027 | Hearing | Hearing CASD No. 2026-V-00186 | Si
+ mpson Room | 1:00 PM | | 2026-00287\n\nSource: https://www.maine.gov/tools
+ /whatsnew/index.php?topic=puc-otherevents&id=13370180&v=article088
+PRIORITY:5
+URL:https://www.maine.gov/tools/whatsnew/index.php?topic=puc-otherevents&i
+ d=13370180&v=article088
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[ME] Deliberations Audio/Video
 DTSTART;TZID=America/New_York:20270112T100000
 DTEND;TZID=America/New_York:20270112T120000
-DTSTAMP:20261216T194229Z
+DTSTAMP:20261217T160759Z
 UID:5ce654d66cf503b6cd8d@psc-calendar
 CATEGORIES:ME,Decision / Order
 DESCRIPTION:Commission: Maine Public Utilities Commission (ME)\nType: Deci
