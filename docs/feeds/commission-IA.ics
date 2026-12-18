@@ -9,31 +9,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[IA] Docket No. TF-2025-0047 | Open Meeting and Closed Session Del
- iberation
-DTSTART:20261117T220000Z
-DTEND:20261117T230000Z
-DTSTAMP:20261217T160759Z
-UID:20d4e4ceeb06a40f33b5@psc-calendar
-CATEGORIES:IA,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting
-  / Commission Meeting\nDocket: TF-2025-0047\, GCU-2026-0001\n\n<a href="ht
- tps://docs.google.com/document/d/1aDvAiYzr2ZFxGbcyzbi9Has2ujDLGgTK7J_zVOZ3
- TG4/edit?usp=sharing" target="_blank"><u>Notice of Public Meeting 11-17-26
-  Docket No. TF-2025-0047</u></a><br>Docket No. TF-2025-0047 Open Meeting &
- amp\; Closed Session Deliberation immediately following Docket No. GCU-202
- 6-0001 Hearing or at 4:00 p.m.\, whichever occurs first.\n\nSource: https:
- //iuc.iowa.gov/commission-activity/hearing-meeting-calendar
-LOCATION:DoubleTree by Hilton Davenport\, 111 E 2nd St\, Davenport\, IA 52
- 801\, USA
-PRIORITY:5
-URL:https://iuc.iowa.gov/commission-activity/hearing-meeting-calendar
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[IA] Docket No. GCU-2026-0002 Hearing
 DTSTART:20261207T160000Z
 DTEND:20261207T230000Z
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:2c8e081a33af513b58ba@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -56,7 +35,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Docket No. GCU-2026-0002 Hearing
 DTSTART:20261208T140000Z
 DTEND:20261208T230000Z
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:4fdb80a3ff4050735c03@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -79,7 +58,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Docket No. GCU-2026-0002 Hearing
 DTSTART:20261209T140000Z
 DTEND:20261209T230000Z
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:aeecb3bacaab748a061c@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -102,7 +81,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Docket No. GCU-2026-0002 Hearing
 DTSTART:20261210T140000Z
 DTEND:20261210T230000Z
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:96d5e781b164042ba942@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -126,7 +105,7 @@ SUMMARY:[IA] Docket Nos. E-22559 & E-22560 | Open Meeting & Closed Session
   Deliberation
 DTSTART:20261216T210000Z
 DTEND:20261216T220000Z
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:14393026152c2cf1a924@psc-calendar
 CATEGORIES:IA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting
@@ -149,7 +128,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Monthly Commission Meeting
 DTSTART;TZID=America/Chicago:20270120T090000
 DTEND;TZID=America/Chicago:20270120T120000
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:6ec48d2a34c853097721@psc-calendar
 CATEGORIES:IA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting
@@ -165,7 +144,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Docket No. RPU-2026-0001 Hearing
 DTSTART:20270215T150000Z
 DTEND:20270215T230000Z
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:93b791ee1566943dda64@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -186,7 +165,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Docket No. RPU-2026-0001 Hearing
 DTSTART:20270216T150000Z
 DTEND:20270216T230000Z
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:268e36d3d26cdb42a0c0@psc-calendar
 CATEGORIES:IA,Evidentiary Hearing
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Evidentiary 
@@ -208,7 +187,7 @@ BEGIN:VEVENT
 SUMMARY:[IA] Monthly Commission Meeting
 DTSTART;TZID=America/Chicago:20270217T090000
 DTEND;TZID=America/Chicago:20270217T120000
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:be52044379f58d49379d@psc-calendar
 CATEGORIES:IA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Iowa Utilities Commission (IA)\nType: Open Meeting

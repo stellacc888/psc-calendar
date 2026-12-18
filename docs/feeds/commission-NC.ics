@@ -14,7 +14,7 @@ SUMMARY:[NC] Expert Witness Hearing - Application of Western Carolina Univ
   and Charges Applicable to Electric Service
 DTSTART;TZID=America/New_York:20270201T140000
 DTEND;TZID=America/New_York:20270201T160000
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:2723a37e4c69f4ecc625@psc-calendar
 CATEGORIES:NC,Evidentiary Hearing
 DESCRIPTION:Commission: North Carolina Utilities Commission (NC)\nType: Ev
@@ -35,7 +35,7 @@ SUMMARY:[NC] Expert Witness Hearing - Joint Application of Duke Energy Pro
  l Gas-Fueled Combined Cycle Electric G
 DTSTART;TZID=America/New_York:20270203T103000
 DTEND;TZID=America/New_York:20270203T123000
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:cebf76b84c37c1e35e32@psc-calendar
 CATEGORIES:NC,Evidentiary Hearing
 DESCRIPTION:Commission: North Carolina Utilities Commission (NC)\nType: Ev
@@ -58,7 +58,7 @@ SUMMARY:[NC] Expert Witness Hearing - Application of Merry Hill PV I\, LLC
  ion Line in Bertie County\, North Caro
 DTSTART;TZID=America/New_York:20270204T100000
 DTEND;TZID=America/New_York:20270204T120000
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:9c42108717ed9a5f3505@psc-calendar
 CATEGORIES:NC,Evidentiary Hearing
 DESCRIPTION:Commission: North Carolina Utilities Commission (NC)\nType: Ev
@@ -74,13 +74,55 @@ URL:https://starw1.ncuc.gov/NCUC/page/docket-docs/PSC/DocketDetails.aspx?D
  ocketId=92347c3c-b815-4ca3-88b3-a1e6b14deb94
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NC] Expert Witness Hearing - Application of Currituck Solar\, LLC
+  for a Certificate of Public Convenience and Necessity to Construct an 80 
+ MWAC Solar Facility in Currituck County\, North Carolina
+DTSTART;TZID=America/New_York:20270215T100000
+DTEND;TZID=America/New_York:20270215T120000
+DTSTAMP:20261218T155832Z
+UID:5903cfac511874a0395c@psc-calendar
+CATEGORIES:NC,Evidentiary Hearing
+DESCRIPTION:Commission: North Carolina Utilities Commission (NC)\nType: Ev
+ identiary Hearing\n\n02/15/2027 | 10:00am | Hearing Room 2115\, Dobbs Buil
+ ding\, 430 N Salisbury St. Raleigh | EMP-129 Sub 0 | Expert Witness Hearin
+ g - Application of Currituck Solar\, LLC for a Certificate of Public Conve
+ nience and Necessity to Construct an 80 MWAC Solar Facility in Currituck C
+ ounty\, North Carolina |\n\nSource: https://starw1.ncuc.gov/NCUC/page/dock
+ et-docs/PSC/DocketDetails.aspx?DocketId=dd4060d1-3198-4152-989e-1f07488877
+ 36
+PRIORITY:5
+URL:https://starw1.ncuc.gov/NCUC/page/docket-docs/PSC/DocketDetails.aspx?D
+ ocketId=dd4060d1-3198-4152-989e-1f0748887736
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NC] Expert Witness Hearing - Application of Sandbar Solar I\, LLC
+  for a Certificate of Public Convenience and Necessity and Registration as
+  a New Clean Energy Facility in Washington County\, North Carolina
+DTSTART;TZID=America/New_York:20270217T100000
+DTEND;TZID=America/New_York:20270217T120000
+DTSTAMP:20261218T155832Z
+UID:185ed937a3ee94a105ad@psc-calendar
+CATEGORIES:NC,Evidentiary Hearing
+DESCRIPTION:Commission: North Carolina Utilities Commission (NC)\nType: Ev
+ identiary Hearing\n\n02/17/2027 | 10:00am | Hearing Room 2115\, Dobbs Buil
+ ding\, 430 N Salisbury St. Raleigh | EMP-128 Sub 0 | Expert Witness Hearin
+ g - Application of Sandbar Solar I\, LLC for a Certificate of Public Conve
+ nience and Necessity and Registration as a New Clean Energy Facility in Wa
+ shington County\, North Carolina |\n\nSource: https://starw1.ncuc.gov/NCUC
+ /page/docket-docs/PSC/DocketDetails.aspx?DocketId=bdcf1e52-0c87-4eae-8b2e-
+ 1ce6772a6112
+PRIORITY:5
+URL:https://starw1.ncuc.gov/NCUC/page/docket-docs/PSC/DocketDetails.aspx?D
+ ocketId=bdcf1e52-0c87-4eae-8b2e-1ce6772a6112
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NC] Expert Witness Hearing: Joint Application of Dominion Energy
  \, Inc.\, Virginia Electric and Power Company\, d/b/a Dominion Energy Nort
  h Carolina\, NextEra Energy\, Inc.\, WG Development Corp.\, and CS Holdco
  \, LLC for Approval of Proposed Merge
 DTSTART;TZID=America/New_York:20270223T100000
 DTEND;TZID=America/New_York:20270223T120000
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:b534c9102403ac585a97@psc-calendar
 CATEGORIES:NC,Evidentiary Hearing
 DESCRIPTION:Commission: North Carolina Utilities Commission (NC)\nType: Ev
@@ -101,7 +143,7 @@ SUMMARY:[NC] Public/Expert Witness Hearing - Application of Tesla Energy O
  n Electric Generator Lessor
 DTSTART;TZID=America/New_York:20270301T140000
 DTEND;TZID=America/New_York:20270301T160000
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:54d53041a8ef3484d65e@psc-calendar
 CATEGORIES:NC,Evidentiary Hearing
 DESCRIPTION:Commission: North Carolina Utilities Commission (NC)\nType: Ev
@@ -116,13 +158,31 @@ URL:https://starw1.ncuc.gov/NCUC/page/docket-docs/PSC/DocketDetails.aspx?D
  ocketId=44d95397-0321-4249-aac9-8e0bf75ee259
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[NC] Public and Expert Witness Hearing - Application of Frontier N
+ atural Gas Company for Annual Review of Gas Costs
+DTSTART;TZID=America/New_York:20270302T100000
+DTEND;TZID=America/New_York:20270302T120000
+DTSTAMP:20261218T155832Z
+UID:ed2bdc4537e93a7b11c4@psc-calendar
+CATEGORIES:NC,Evidentiary Hearing
+DESCRIPTION:Commission: North Carolina Utilities Commission (NC)\nType: Ev
+ identiary Hearing\n\n03/02/2027 | 10:00am | Hearing Room 2115\, Dobbs Buil
+ ding\, 430 N Salisbury St. Raleigh | G-40 Sub 188 | Public and Expert Witn
+ ess Hearing - Application of Frontier Natural Gas Company for Annual Revie
+ w of Gas Costs |\n\nSource: https://starw1.ncuc.gov/NCUC/page/docket-docs/
+ PSC/DocketDetails.aspx?DocketId=6ff43edb-62c7-4fac-bb1b-ad52293f9c06
+PRIORITY:5
+URL:https://starw1.ncuc.gov/NCUC/page/docket-docs/PSC/DocketDetails.aspx?D
+ ocketId=6ff43edb-62c7-4fac-bb1b-ad52293f9c06
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[NC] Expert Witness Hearing - Application of Duke Energy Carolinas
  \, LLC for a Certificate of Public Convenience and Necessity to Construct 
  an 850 MW Natural Gas-Fired Combustion Turbine Electric Generating Facilit
  y in Catawba County\, North Carolina
 DTSTART;TZID=America/New_York:20270325T110000
 DTEND;TZID=America/New_York:20270325T130000
-DTSTAMP:20261217T160759Z
+DTSTAMP:20261218T155832Z
 UID:0c4022f323330a484f53@psc-calendar
 CATEGORIES:NC,Evidentiary Hearing
 DESCRIPTION:Commission: North Carolina Utilities Commission (NC)\nType: Ev

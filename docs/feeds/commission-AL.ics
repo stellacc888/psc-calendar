@@ -9,23 +9,18 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[AL] LINEVILLE HOUSING AUTHORITY
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-DTSTAMP:20261215T070848Z
-UID:e42d52b45df0ddabd5a7@psc-calendar
+SUMMARY:[AL] Upcoming Hearings Hearings scheduled from 12/18/2026 through 
+ 1/18/2027 No Hearings Scheduled
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+DTSTAMP:20261218T155832Z
+UID:55ab22656e59dbd85201@psc-calendar
 CATEGORIES:AL,Evidentiary Hearing
 DESCRIPTION:Commission: Alabama Public Service Commission (AL)\nType: Evid
- entiary Hearing\n\n12/8/2026 | TR2641556 TRANSCRIPT FOR HEARING HELD NOVEM
- BER 19 \, 2026 FOR LINEVILLE HOUSING AUTHORITY Status: Pending Synopsis: T
- RANSCRIPT FOR HEARING HELD NOVEMBER 19 \, 2026 FOR LINEVILLE HOUSING AUTHO
- RITY | TR2641556 TRANSCRIPT FOR HEARING HELD NOVEMBER 19 \, 2026 FOR LINEV
- ILLE HOUSING AUTHORITY Status: Pending Synopsis: TRANSCRIPT FOR HEARING HE
- LD NOVEMBER 19 \, 2026 FOR LINEVILLE HOUSING AUTHORITY | LINEVILLE HOUSING
-  AUTHORITY\n\nSource: https://www.pscpublicaccess.alabama.gov/pscpublicacc
- ess/page/default/portal.aspx
+ entiary Hearing\n\nSource: https://www.pscpublicaccess.alabama.gov/pscpubl
+ icaccess/RSS/PSC/RecentHearingsRssFeed.aspx
 PRIORITY:5
-URL:https://www.pscpublicaccess.alabama.gov/pscpublicaccess/page/default/p
- ortal.aspx
+URL:https://www.pscpublicaccess.alabama.gov/pscpublicaccess/RSS/PSC/Recent
+ HearingsRssFeed.aspx
 END:VEVENT
 END:VCALENDAR
