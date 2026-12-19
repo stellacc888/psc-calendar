@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting (Virtual)
 DTSTART;TZID=America/New_York:20261124T100000
 DTEND;TZID=America/New_York:20261124T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:788e7dda4de870dfef55@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -25,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20261202T100000
 DTEND;TZID=America/New_York:20261202T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:9ec5ffd85ba3cefeec2a@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -38,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Legislative-Style Hearing—Large Load Tariffs—PC72
 DTSTART;TZID=America/New_York:20261208T100000
 DTEND;TZID=America/New_York:20261208T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:7711b1b6513248941f79@psc-calendar
 CATEGORIES:MD,Evidentiary Hearing
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Evi
@@ -51,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Virtual Administrative Meeting
 DTSTART;TZID=America/New_York:20261209T100000
 DTEND;TZID=America/New_York:20261209T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:b96171c958f002be60c4@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -64,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Legislative-Style Hearing—Large Load Tariffs—PC72
 DTSTART;TZID=America/New_York:20261209T100000
 DTEND;TZID=America/New_York:20261209T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:46646dda51a8f02fa036@psc-calendar
 CATEGORIES:MD,Evidentiary Hearing
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Evi
@@ -77,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] PC 59 Limited-Income Mechanism Work Group Regular Meeting
 DTSTART;TZID=America/New_York:20261210T100000
 DTEND;TZID=America/New_York:20261210T110000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:fe9f217e0d17d5046b9b@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -90,7 +90,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Legislative-Style Hearing—Large Load Tariffs—PC72
 DTSTART;TZID=America/New_York:20261210T100000
 DTEND;TZID=America/New_York:20261210T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:21580790401db415e1f7@psc-calendar
 CATEGORIES:MD,Evidentiary Hearing
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Evi
@@ -103,7 +103,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20261216T100000
 DTEND;TZID=America/New_York:20261216T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:27b28c3e4c71d1c86c7f@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -116,7 +116,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Virtual Administrative Meeting
 DTSTART;TZID=America/New_York:20261222T100000
 DTEND;TZID=America/New_York:20261222T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:87700ada65d661a54f01@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -129,7 +129,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] PC 59 Limited-Income Mechanism Work Group Regular Meeting
 DTSTART;TZID=America/New_York:20261224T100000
 DTEND;TZID=America/New_York:20261224T110000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:97d6f72ab1b64c351a99@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -142,7 +142,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20270106T100000
 DTEND;TZID=America/New_York:20270106T000000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:da0b55093d6807c98128@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -155,7 +155,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] PC 59 Limited-Income Mechanism Work Group Regular Meeting
 DTSTART;TZID=America/New_York:20270107T100000
 DTEND;TZID=America/New_York:20270107T110000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:eadb16c3c0650d065815@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -168,7 +168,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20270113T100000
 DTEND;TZID=America/New_York:20270113T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:e6e75dccd2324313977c@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -181,7 +181,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20270120T100000
 DTEND;TZID=America/New_York:20270120T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:ae1ac5add46aa203a87b@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -194,7 +194,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] PC 59 Limited-Income Mechanism Work Group Regular Meeting
 DTSTART;TZID=America/New_York:20270121T100000
 DTEND;TZID=America/New_York:20270121T110000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:421f28585dfc5f32389b@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -208,7 +208,7 @@ SUMMARY:[MD] Chaberton Solar Peters Holdings LLC (Harford Co.)—Evidentia
  ry Hearing—9847
 DTSTART;TZID=America/New_York:20270125T100000
 DTEND;TZID=America/New_York:20270125T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:c7a69822c8c4aa573055@psc-calendar
 CATEGORIES:MD,Evidentiary Hearing
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Evi
@@ -221,7 +221,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20270127T100000
 DTEND;TZID=America/New_York:20270127T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:2c4fb217972feac42b2b@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -234,7 +234,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20270203T100000
 DTEND;TZID=America/New_York:20270203T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:08189bc1697ebbbba898@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -247,7 +247,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20270210T100000
 DTEND;TZID=America/New_York:20270210T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:4e2d4f20c847682b16c9@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -260,7 +260,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Rosehip Cleantech\, LLC—Evidentiary Hearing—Case No. 9684
 DTSTART;TZID=America/New_York:20270216T100000
 DTEND;TZID=America/New_York:20270216T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:cd3c1aecd57a37106770@psc-calendar
 CATEGORIES:MD,Evidentiary Hearing
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Evi
@@ -273,7 +273,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20270217T100000
 DTEND;TZID=America/New_York:20270217T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:cf54a1cdcc3bac078c85@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -286,7 +286,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20270224T100000
 DTEND;TZID=America/New_York:20270224T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:5d8731014c4fbd04148c@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -300,7 +300,7 @@ SUMMARY:[MD] Hemlock Lane Solar 1\, LLC—Evidentiary Hearing—Case No. 9
  824
 DTSTART;TZID=America/New_York:20270224T100000
 DTEND;TZID=America/New_York:20270224T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:15b100f00476e7f6007b@psc-calendar
 CATEGORIES:MD,Evidentiary Hearing
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Evi
@@ -313,7 +313,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20270303T100000
 DTEND;TZID=America/New_York:20270303T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:785edc47cad66ccf93f8@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -326,7 +326,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20270310T100000
 DTEND;TZID=America/New_York:20270310T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:8195cb96703789b71422@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -339,7 +339,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20270317T100000
 DTEND;TZID=America/New_York:20270317T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:1b5c31e253f20ea29754@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -352,7 +352,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20270324T100000
 DTEND;TZID=America/New_York:20270324T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:7c62231ff7eb8d3020da@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -365,7 +365,7 @@ BEGIN:VEVENT
 SUMMARY:[MD] Administrative Meeting
 DTSTART;TZID=America/New_York:20270331T100000
 DTEND;TZID=America/New_York:20270331T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:cccefd2ef898655241f0@psc-calendar
 CATEGORIES:MD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Ope
@@ -379,7 +379,7 @@ SUMMARY:[MD] Dorchester Horns Point Solar 1\, LLC—Evidentiary Hearing—
  Case No. 9901
 DTSTART;TZID=America/New_York:20271103T100000
 DTEND;TZID=America/New_York:20271103T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:bb6f4c75fc20dbfa53e0@psc-calendar
 CATEGORIES:MD,Evidentiary Hearing
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Evi
@@ -393,7 +393,7 @@ SUMMARY:[MD] Gude Landfill Solar 1 LLC—Evidentiary Hearing—Case No. 99
  02
 DTSTART;TZID=America/New_York:20271209T100000
 DTEND;TZID=America/New_York:20271209T120000
-DTSTAMP:20261218T155832Z
+DTSTAMP:20261219T151457Z
 UID:071c3f5b0eeb2bf0c0c8@psc-calendar
 CATEGORIES:MD,Evidentiary Hearing
 DESCRIPTION:Commission: Maryland Public Service Commission (MD)\nType: Evi

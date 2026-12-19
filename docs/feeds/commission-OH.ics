@@ -9,16 +9,16 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[OH] Case No. 26-1077-TR-CVF and 26-1086-TR-CVF
-DTSTART;TZID=America/New_York:20261218T100000
-DTEND;TZID=America/New_York:20261218T100000
-DTSTAMP:20261218T155832Z
-UID:f86a7dedaefa079a0553@psc-calendar
+SUMMARY:[OH] Case No. 26-746-EL-BGN Portsmouth Gas DevCo LLC/ The Ports En
+ ergy Center
+DTSTART;TZID=America/New_York:20261229T100000
+DTEND;TZID=America/New_York:20261229T100000
+DTSTAMP:20261219T151457Z
+UID:f33c4e374a1ce526598c@psc-calendar
 CATEGORIES:OH,Evidentiary Hearing
 DESCRIPTION:Commission: Public Utilities Commission of Ohio (OH)\nType: Ev
- identiary Hearing\nDocket: 26-1077-TR\, 26-1077-TR-CVF\, 26-1086-TR\, 26-1
- 086-TR-CVF\n\nSource: https://puco.ohio.gov/agendas-and-hearings/hearing-s
- chedule/
+ identiary Hearing\nDocket: 26-746-EL\, 26-746-EL-BGN\n\nSource: https://pu
+ co.ohio.gov/agendas-and-hearings/hearing-schedule/
 LOCATION:Teleconference
 PRIORITY:5
 URL:https://puco.ohio.gov/agendas-and-hearings/hearing-schedule/
