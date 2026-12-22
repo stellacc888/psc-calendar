@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[GA] Administrative Session 12-1-2026
 DTSTART;TZID=America/New_York:20261201T093000
 DTEND;TZID=America/New_York:20261201T113000
-DTSTAMP:20261221T193510Z
+DTSTAMP:20261222T171734Z
 UID:7926cc6a5b893410d4ed@psc-calendar
 CATEGORIES:GA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Georgia Public Service Commission (GA)\nType: Open
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:[GA] Administrative Session 12-15-2026
 DTSTART;TZID=America/New_York:20261215T093000
 DTEND;TZID=America/New_York:20261215T113000
-DTSTAMP:20261221T193510Z
+DTSTAMP:20261222T171734Z
 UID:8aa7737defb1970a8cb9@psc-calendar
 CATEGORIES:GA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Georgia Public Service Commission (GA)\nType: Open
@@ -35,5 +35,19 @@ DESCRIPTION:Commission: Georgia Public Service Commission (GA)\nType: Open
 PRIORITY:5
 URL:https://psc.ga.gov/agendas-calendars/commission-calendar/administrativ
  e-session-12-15-2026/?date=1797345000
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[GA] Administrative Session 1-5-2027
+DTSTART;TZID=America/New_York:20270105T093000
+DTEND;TZID=America/New_York:20270105T113000
+DTSTAMP:20261222T171734Z
+UID:78aa9db4459ae018d06c@psc-calendar
+CATEGORIES:GA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Georgia Public Service Commission (GA)\nType: Open
+  Meeting / Commission Meeting\n\nSource: https://psc.ga.gov/agendas-calend
+ ars/commission-calendar/administrative-session-1-5-2027/?date=1799159400
+PRIORITY:5
+URL:https://psc.ga.gov/agendas-calendars/commission-calendar/administrativ
+ e-session-1-5-2027/?date=1799159400
 END:VEVENT
 END:VCALENDAR

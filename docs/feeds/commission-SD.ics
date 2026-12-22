@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:[SD] Agenda of Commission Meeting
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-DTSTAMP:20261221T193510Z
+DTSTAMP:20261222T171734Z
 UID:41729818d35012c7cd92@psc-calendar
 CATEGORIES:SD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: South Dakota Public Utilities Commission (SD)\nTyp
@@ -26,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:[SD] South Dakota Public Utilities Commission Meeting
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261221T193510Z
+DTSTAMP:20261222T171734Z
 UID:7bb59f6eaf1a2f83e11a@psc-calendar
 CATEGORIES:SD,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: South Dakota Public Utilities Commission (SD)\nTyp

@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20261230T100000
 DTEND;TZID=America/Chicago:20261230T120000
-DTSTAMP:20261221T193510Z
+DTSTAMP:20261222T171734Z
 UID:b6020138f7af3534af9e@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -27,7 +27,7 @@ SUMMARY:[ND] Notice of Opportunity for Hearing Case No. PU-26-327 Montana-
  Dakota Utilities Co. Generation Resource Cost Recovery Rates
 DTSTART;TZID=America/Chicago:20261230T170000
 DTEND;TZID=America/Chicago:20261230T190000
-DTSTAMP:20261221T193510Z
+DTSTAMP:20261222T171734Z
 UID:e4797b64eec001c412ac@psc-calendar
 CATEGORIES:ND,Evidentiary Hearing
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -44,7 +44,7 @@ SUMMARY:[ND] Notice of Opportunity for Hearing Case No. PU-26-174 Montana-
  n
 DTSTART;TZID=America/Chicago:20261231T170000
 DTEND;TZID=America/Chicago:20261231T190000
-DTSTAMP:20261221T193510Z
+DTSTAMP:20261222T171734Z
 UID:5b34f9b57048a3c7b4be@psc-calendar
 CATEGORIES:ND,Evidentiary Hearing
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -56,13 +56,41 @@ PRIORITY:5
 URL:https://www.psc.nd.gov/webdocs/case/26-0174/003-010.pdf
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270113T100000
+DTEND;TZID=America/Chicago:20270113T120000
+DTSTAMP:20261222T171734Z
+UID:5a5f2bcea170dffd8780@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nJanuary 13\, 2027 - 10:00 am CST Reg
+ ular Meeting - Internet Broadcast Formal Administrative\n\nSource: https:/
+ /apps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270127T083000
+DTEND;TZID=America/Chicago:20270127T103000
+DTSTAMP:20261222T171734Z
+UID:dd495c35db66e42e1ce8@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nJanuary 27\, 2027 - 08:30 am CST Reg
+ ular Meeting - Internet Broadcast Formal Administrative\n\nSource: https:/
+ /apps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[ND] Formal Hearing -Internet Broadcast Case No. PU-26-323 Basin E
  lectric Power Cooperative Amend AVS-Neset 345kV Trans Ln - Williams Cty Si
  ting Application Case No. PU-26-324 Basin Electric Power Cooperative Bison
   to Wheelock 230
 DTSTART;TZID=America/Chicago:20270127T100000
 DTEND;TZID=America/Chicago:20270127T120000
-DTSTAMP:20261221T193510Z
+DTSTAMP:20261222T171734Z
 UID:c7f1959425eae9641922@psc-calendar
 CATEGORIES:ND,Evidentiary Hearing
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -75,5 +103,299 @@ DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
  ov/webdocs/meeting/agenda/2027/6551e7411d1s1.pdf
 PRIORITY:5
 URL:https://www.psc.nd.gov/webdocs/meeting/agenda/2027/6551e7411d1s1.pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270217T100000
+DTEND;TZID=America/Chicago:20270217T120000
+DTSTAMP:20261222T171734Z
+UID:74ca5b55083a00014f70@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nFebruary 17\, 2027 - 10:00 am CST Re
+ gular Meeting - Internet Broadcast Formal Administrative\n\nSource: https:
+ //apps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270310T100000
+DTEND;TZID=America/Chicago:20270310T120000
+DTSTAMP:20261222T171734Z
+UID:33f9b726a759b2b6f11c@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nMarch 10\, 2027 - 10:00 am CST Regul
+ ar Meeting - Internet Broadcast Formal Administrative\n\nSource: https://a
+ pps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270331T100000
+DTEND;TZID=America/Chicago:20270331T120000
+DTSTAMP:20261222T171734Z
+UID:52f02b452b72c98384b8@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nMarch 31\, 2027 - 10:00 am CDT Regul
+ ar Meeting - Internet Broadcast Formal Administrative\n\nSource: https://a
+ pps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270414T100000
+DTEND;TZID=America/Chicago:20270414T120000
+DTSTAMP:20261222T171734Z
+UID:bc4da74220d9d4ec1bb6@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nApril 14\, 2027 - 10:00 am CDT Regul
+ ar Meeting - Internet Broadcast Formal Administrative\n\nSource: https://a
+ pps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270428T100000
+DTEND;TZID=America/Chicago:20270428T120000
+DTSTAMP:20261222T171734Z
+UID:b90f0b6a87e580ff4cc2@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nApril 28\, 2027 - 10:00 am CDT Regul
+ ar Meeting - Internet Broadcast Formal Administrative\n\nSource: https://a
+ pps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270513T100000
+DTEND;TZID=America/Chicago:20270513T120000
+DTSTAMP:20261222T171734Z
+UID:d1954f061180578e382e@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nMay 13\, 2027 - 10:00 am CDT Regular
+  Meeting - Internet Broadcast Formal Administrative\n\nSource: https://app
+ s.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270526T100000
+DTEND;TZID=America/Chicago:20270526T120000
+DTSTAMP:20261222T171734Z
+UID:826b6c9a8a36b2e7f02b@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nMay 26\, 2027 - 10:00 am CDT Regular
+  Meeting - Internet Broadcast Formal Administrative\n\nSource: https://app
+ s.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270609T100000
+DTEND;TZID=America/Chicago:20270609T120000
+DTSTAMP:20261222T171734Z
+UID:1603941a3cffb7a2577a@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nJune 09\, 2027 - 10:00 am CDT Regula
+ r Meeting - Internet Broadcast Formal Administrative\n\nSource: https://ap
+ ps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270630T100000
+DTEND;TZID=America/Chicago:20270630T120000
+DTSTAMP:20261222T171734Z
+UID:4034ed4b2219b289c1d5@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nJune 30\, 2027 - 10:00 am CDT Regula
+ r Meeting - Internet Broadcast Formal Administrative\n\nSource: https://ap
+ ps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270714T100000
+DTEND;TZID=America/Chicago:20270714T120000
+DTSTAMP:20261222T171734Z
+UID:aeee75d728e107947a01@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nJuly 14\, 2027 - 10:00 am CDT Regula
+ r Meeting - Internet Broadcast Formal Administrative\n\nSource: https://ap
+ ps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270728T100000
+DTEND;TZID=America/Chicago:20270728T120000
+DTSTAMP:20261222T171734Z
+UID:d2e75ad4d46909756889@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nJuly 28\, 2027 - 10:00 am CDT Regula
+ r Meeting - Internet Broadcast Formal Administrative\n\nSource: https://ap
+ ps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270811T100000
+DTEND;TZID=America/Chicago:20270811T120000
+DTSTAMP:20261222T171734Z
+UID:15648140d3da47906773@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nAugust 11\, 2027 - 10:00 am CDT Regu
+ lar Meeting - Internet Broadcast Formal Administrative\n\nSource: https://
+ apps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270901T100000
+DTEND;TZID=America/Chicago:20270901T120000
+DTSTAMP:20261222T171734Z
+UID:bdf338ede058b319c7b0@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nSeptember 01\, 2027 - 10:00 am CDT R
+ egular Meeting - Internet Broadcast Formal Administrative\n\nSource: https
+ ://apps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20270922T100000
+DTEND;TZID=America/Chicago:20270922T120000
+DTSTAMP:20261222T171734Z
+UID:f75ad9683bdccd01ebb4@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nSeptember 22\, 2027 - 10:00 am CDT R
+ egular Meeting - Internet Broadcast Formal Administrative\n\nSource: https
+ ://apps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20271005T100000
+DTEND;TZID=America/Chicago:20271005T120000
+DTSTAMP:20261222T171734Z
+UID:6021ceeee5089aa9dd2c@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nOctober 05\, 2027 - 10:00 am CDT Reg
+ ular Meeting - Internet Broadcast Formal Administrative\n\nSource: https:/
+ /apps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20271021T100000
+DTEND;TZID=America/Chicago:20271021T120000
+DTSTAMP:20261222T171734Z
+UID:c4aa8e7ab8ee691d90b4@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nOctober 21\, 2027 - 10:00 am CDT Reg
+ ular Meeting - Internet Broadcast Formal Administrative\n\nSource: https:/
+ /apps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20271104T100000
+DTEND;TZID=America/Chicago:20271104T120000
+DTSTAMP:20261222T171734Z
+UID:03c9568a79bcf6018569@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nNovember 04\, 2027 - 10:00 am CDT Re
+ gular Meeting - Internet Broadcast Formal Administrative\n\nSource: https:
+ //apps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20271117T100000
+DTEND;TZID=America/Chicago:20271117T120000
+DTSTAMP:20261222T171734Z
+UID:07dcc0324ffb2a808d34@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nNovember 17\, 2027 - 10:00 am CST Re
+ gular Meeting - Internet Broadcast Formal Administrative\n\nSource: https:
+ //apps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20271201T100000
+DTEND;TZID=America/Chicago:20271201T120000
+DTSTAMP:20261222T171734Z
+UID:f7d8f7e427c5b71b6a71@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nDecember 01\, 2027 - 10:00 am CST Re
+ gular Meeting - Internet Broadcast Formal Administrative\n\nSource: https:
+ //apps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20271216T100000
+DTEND;TZID=America/Chicago:20271216T120000
+DTSTAMP:20261222T171734Z
+UID:16dfe318deade9c48f15@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nDecember 16\, 2027 - 10:00 am CST Re
+ gular Meeting - Internet Broadcast Formal Administrative\n\nSource: https:
+ //apps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
+DTSTART;TZID=America/Chicago:20271229T100000
+DTEND;TZID=America/Chicago:20271229T120000
+DTSTAMP:20261222T171734Z
+UID:77a19599a641ed17b1d4@psc-calendar
+CATEGORIES:ND,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
+  Open Meeting / Commission Meeting\n\nDecember 29\, 2027 - 10:00 am CST Re
+ gular Meeting - Internet Broadcast Formal Administrative\n\nSource: https:
+ //apps.psc.nd.gov/events/meetings
+PRIORITY:5
+URL:https://apps.psc.nd.gov/events/meetings
 END:VEVENT
 END:VCALENDAR
