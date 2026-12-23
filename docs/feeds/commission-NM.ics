@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:[NM] State Capitol Building\, Room 307\, Santa Fe
 DTSTART;TZID=America/Denver:20261217T100000
 DTEND;TZID=America/Denver:20261217T120000
-DTSTAMP:20261222T171734Z
+DTSTAMP:20261223T165525Z
 UID:e8247015225bef4d8e12@psc-calendar
 CATEGORIES:NM,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
@@ -26,11 +26,11 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NM] Docket 25-00082-UT – El Paso Electric Application for Revis
  ion of Retail Electric Rates Pursuant to Advice Notice No. 317. This heari
- ng is set for January 7 – 15\, 2027\, at 9:00 a.m. Visit this site to wa
- tch the proceeding via livestream or watch
+ ng is set for January 7 – 15\, 2027\, at 9:00 a.m. via Zoom teleconferen
+ ce. Visit this site to watch the proceedin
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261222T171734Z
+DTSTAMP:20261223T165525Z
 UID:2afaeed860f03b61c52e@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
@@ -40,30 +40,14 @@ PRIORITY:5
 URL:https://www.prc.nm.gov/public-hearings/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NM] Docket 26-0000192 – Southwestern Public Service Company (SP
- S) request for authorization to issue and sell first mortgage bonds during
-  2027. This hearing is set for Monday\, January 7\, 2027\, at 9:00 a.m. Vi
- sit this site to watch the proceeding via
-DTSTART;TZID=America/Denver:20270107T090000
-DTEND;TZID=America/Denver:20270107T110000
-DTSTAMP:20261222T171734Z
-UID:e43bc1d953b325dd8e74@psc-calendar
-CATEGORIES:NM,Evidentiary Hearing
-DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
- : Evidentiary Hearing\nDocket: 26-0000192\n\nSource: https://www.prc.nm.go
- v/public-hearings/
-PRIORITY:5
-URL:https://www.prc.nm.gov/public-hearings/
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NM] This evidentiary hearing is set for January 19 to February 1
- \, 2027\, each day commencing at 9:00 a.m. (MT). Visit this site to watch 
- the proceeding via livestream or watch it on the Commission’s YouTube ch
- annel. Hearings may be rescheduled or vac
+ \, 2027\, each day commencing at 9:00 a.m. (MT)\, via Zoom teleconference.
+  Visit this site to watch the proceeding via livestream or watch it on the
+  Commission’s YouTube channel. Hearings 
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261222T171734Z
-UID:0e5e3e90c7c2c4506882@psc-calendar
+DTSTAMP:20261223T165525Z
+UID:c148c1eee2327bd99b86@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
  : Evidentiary Hearing\n\nSource: https://www.prc.nm.gov/public-hearings/
@@ -71,18 +55,17 @@ PRIORITY:5
 URL:https://www.prc.nm.gov/public-hearings/
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NM] Docket 26-0000195 – Public Service Company of New Mexico (P
- NM). Application for a right-of-way determination for the Mid-State 345 KV
-  Transmission Project. This hearing is set for February 10\, 2027\, commen
- cing at 9:00 a.m. Visit this site to wat
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-DTSTAMP:20261222T171734Z
-UID:60b155af406aadcbd941@psc-calendar
+SUMMARY:[NM] This hearing is set to commence on and will continue thereaft
+ er through \, each day at 9:00 a.m
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+DTSTAMP:20261223T165525Z
+UID:2944d4d2064c6a063eb4@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
- : Evidentiary Hearing\nDocket: 26-0000195\n\nSource: https://www.prc.nm.go
- v/public-hearings/
+ : Evidentiary Hearing\n\nThis hearing is set to commence on May 10 and wil
+ l continue thereafter through May 21\, 2027\, each day at 9:00 a.m.\n\nSou
+ rce: https://www.prc.nm.gov/public-hearings/
 PRIORITY:5
 URL:https://www.prc.nm.gov/public-hearings/
 END:VEVENT
