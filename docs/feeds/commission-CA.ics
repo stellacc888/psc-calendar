@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] 2026 Voting Meetings: 12/17/2026 San Francisco
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:264357a2a8eb1b6d7eb2@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -27,7 +27,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 01-14-27
 DTSTART;TZID=America/Los_Angeles:20270114T110000
 DTEND;TZID=America/Los_Angeles:20270114T130000
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:3221744e7fdc72fa0dab@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -43,7 +43,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 02-04-27
 DTSTART;TZID=America/Los_Angeles:20270204T110000
 DTEND;TZID=America/Los_Angeles:20270204T130000
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:faa67f1d239e54a254d7@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -59,7 +59,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 02-25-27
 DTSTART;TZID=America/Los_Angeles:20270225T110000
 DTEND;TZID=America/Los_Angeles:20270225T130000
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:96957c03e682806e7ab6@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -75,7 +75,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 03-11-27
 DTSTART;TZID=America/Los_Angeles:20270311T110000
 DTEND;TZID=America/Los_Angeles:20270311T130000
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:1501c1af2f80fc382034@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -91,7 +91,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] Low Income Oversight Board Quarterly Meeting 03-25-27
 DTSTART;TZID=America/Los_Angeles:20270325T090000
 DTEND;TZID=America/Los_Angeles:20270325T110000
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:1953c536a10f319a4e28@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -109,7 +109,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 04-01-27
 DTSTART;TZID=America/Los_Angeles:20270401T110000
 DTEND;TZID=America/Los_Angeles:20270401T130000
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:a10e51a050ba79707dc2@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -125,7 +125,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 04-22-27
 DTSTART;TZID=America/Los_Angeles:20270422T110000
 DTEND;TZID=America/Los_Angeles:20270422T130000
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:b29702a099d06b683045@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -140,7 +140,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 05-13-27
 DTSTART;TZID=America/Los_Angeles:20270513T110000
 DTEND;TZID=America/Los_Angeles:20270513T130000
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:841c70f0ffb14f66eda7@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -156,7 +156,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 06-03-27
 DTSTART;TZID=America/Los_Angeles:20270603T110000
 DTEND;TZID=America/Los_Angeles:20270603T130000
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:3e88e268a965e3e84e28@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:

@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] DECEMBER 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:70c7b5605ed04309e21e@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -26,42 +26,24 @@ URL:https://dps.ny.gov/event/december-2027-public-service-commission-sessi
  on
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NY] DECEMBER 2020 Public Service Commission Session
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-DTSTAMP:20261223T165525Z
-UID:ee9b380f06c8d35edc31@psc-calendar
-CATEGORIES:NY,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
- n Meeting / Commission Meeting\n\nDEC 17 Past Commission Sessions\, Commis
- sion Sessions DECEMBER 2020 Public Service Commission Session Dec 17\, 202
- 0 10:30 AM ET — 12:30 PM ET Via Webcast\n\nSource: https://dps.ny.gov/ev
- ent/december-2020-public-service-commission-session
+SUMMARY:[NY] Wethersfield Wind Public Statement Hearing
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+DTSTAMP:20261224T165346Z
+UID:b23b443d26f21e4eafbf@psc-calendar
+CATEGORIES:NY,Evidentiary Hearing
+DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Evi
+ dentiary Hearing\n\nJAN 14 Hearings Wethersfield Wind Public Statement Hea
+ ring Jan 14\, 2027 1:00 PM ET Via WebEx\n\nSource: https://dps.ny.gov/even
+ t/wethersfield-wind-public-statement-hearing
 PRIORITY:5
-URL:https://dps.ny.gov/event/december-2020-public-service-commission-sessi
- on
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NY] JANUARY 2021 Public Service Commission Session
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-DTSTAMP:20261223T165525Z
-UID:1c1a9a667303fd925f37@psc-calendar
-CATEGORIES:NY,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
- n Meeting / Commission Meeting\n\nJAN 21 Past Commission Sessions\, Commis
- sion Sessions JANUARY 2021 Public Service Commission Session Jan 21\, 2021
-  10:30 AM ET — 12:30 PM ET Via Webcast\n\nSource: https://dps.ny.gov/eve
- nt/january-2021-public-service-commission-session
-PRIORITY:5
-URL:https://dps.ny.gov/event/january-2021-public-service-commission-sessio
- n
+URL:https://dps.ny.gov/event/wethersfield-wind-public-statement-hearing
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NY] JANUARY 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:9e875ac9351c344f4d25@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -75,26 +57,10 @@ URL:https://dps.ny.gov/event/january-2027-public-service-commission-sessio
  n
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NY] FEBRUARY 2021 Public Service Commission Session
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
-DTSTAMP:20261223T165525Z
-UID:b351035426ef57278a17@psc-calendar
-CATEGORIES:NY,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
- n Meeting / Commission Meeting\n\nFEB 11 Past Commission Sessions\, Commis
- sion Sessions FEBRUARY 2021 Public Service Commission Session Feb 11\, 202
- 1 10:30 AM ET — 12:30 PM ET Via Webcast\n\nSource: https://dps.ny.gov/ev
- ent/february-2021-public-service-commission-session
-PRIORITY:5
-URL:https://dps.ny.gov/event/february-2021-public-service-commission-sessi
- on
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NY] FEBRUARY 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:448570cb3ea304e1a2c8@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -108,25 +74,10 @@ URL:https://dps.ny.gov/event/february-2027-public-service-commission-sessi
  on
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NY] MARCH 2021 Public Service Commission Session
-DTSTART;VALUE=DATE:20270318
-DTEND;VALUE=DATE:20270319
-DTSTAMP:20261223T165525Z
-UID:983baca5c3fc1413c854@psc-calendar
-CATEGORIES:NY,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
- n Meeting / Commission Meeting\n\nMAR 18 Past Commission Sessions\, Commis
- sion Sessions MARCH 2021 Public Service Commission Session Mar 18\, 2021 1
- 0:30 AM ET — 12:30 PM ET Via Webcast\n\nSource: https://dps.ny.gov/event
- /march-2021-public-service-commission-session
-PRIORITY:5
-URL:https://dps.ny.gov/event/march-2021-public-service-commission-session
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NY] MARCH 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:c083e2946ea398be980b@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -139,25 +90,10 @@ PRIORITY:5
 URL:https://dps.ny.gov/event/march-2027-public-service-commission-session
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NY] APRIL 2021 Public Service Commission Session
-DTSTART;VALUE=DATE:20270415
-DTEND;VALUE=DATE:20270416
-DTSTAMP:20261223T165525Z
-UID:c7eb01e19e44e939d464@psc-calendar
-CATEGORIES:NY,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
- n Meeting / Commission Meeting\n\nAPR 15 Past Commission Sessions\, Commis
- sion Sessions APRIL 2021 Public Service Commission Session Apr 15\, 2021 1
- 0:30 AM ET — 12:30 PM ET Via Webcast\n\nSource: https://dps.ny.gov/event
- /april-2021-public-service-commission-session
-PRIORITY:5
-URL:https://dps.ny.gov/event/april-2021-public-service-commission-session
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NY] APRIL 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:59db2e81f2dd19764eb7@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -170,25 +106,10 @@ PRIORITY:5
 URL:https://dps.ny.gov/event/april-2027-public-service-commission-session
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NY] MAY 2021 Public Service Commission Session
-DTSTART;VALUE=DATE:20270513
-DTEND;VALUE=DATE:20270514
-DTSTAMP:20261223T165525Z
-UID:eed85ec438a2451cb16e@psc-calendar
-CATEGORIES:NY,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
- n Meeting / Commission Meeting\n\nMAY 13 Past Commission Sessions\, Commis
- sion Sessions MAY 2021 Public Service Commission Session May 13\, 2021 10:
- 30 AM ET — 12:30 PM ET Via Webcast\n\nSource: https://dps.ny.gov/event/m
- ay-2021-public-service-commission-session
-PRIORITY:5
-URL:https://dps.ny.gov/event/may-2021-public-service-commission-session
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NY] MAY 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:e3e959139d485cca10f9@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -201,26 +122,10 @@ PRIORITY:5
 URL:https://dps.ny.gov/event/may-2027-public-service-commission-session
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NY] MAY 19\, 2021 Public Service Commission Special Session
-DTSTART;VALUE=DATE:20270519
-DTEND;VALUE=DATE:20270520
-DTSTAMP:20261223T165525Z
-UID:59c672d7b0fc6a41248d@psc-calendar
-CATEGORIES:NY,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
- n Meeting / Commission Meeting\n\nMAY 19 Past Commission Sessions\, Commis
- sion Sessions MAY 19\, 2021 Public Service Commission Special Session May 
- 19\, 2021 1:00 — 3:00 PM ET Via Webcast\n\nSource: https://dps.ny.gov/ev
- ent/may-19-2021-public-service-commission-special-session
-PRIORITY:5
-URL:https://dps.ny.gov/event/may-19-2021-public-service-commission-special
- -session
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NY] JUNE 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:b46143fe5e6ce23d5eeb@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -233,41 +138,10 @@ PRIORITY:5
 URL:https://dps.ny.gov/event/june-2027-public-service-commission-session
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NY] JUNE 2021 Public Service Commission Session
-DTSTART;VALUE=DATE:20270617
-DTEND;VALUE=DATE:20270618
-DTSTAMP:20261223T165525Z
-UID:088e34af459c734f05d6@psc-calendar
-CATEGORIES:NY,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
- n Meeting / Commission Meeting\n\nJUN 17 Past Commission Sessions\, Commis
- sion Sessions JUNE 2021 Public Service Commission Session Jun 17\, 2021 10
- :30 AM ET — 12:30 PM ET Via Webcast\n\nSource: https://dps.ny.gov/event/
- june-2021-public-service-commission-session
-PRIORITY:5
-URL:https://dps.ny.gov/event/june-2021-public-service-commission-session
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[NY] JULY 2021 Public Service Commission Session
-DTSTART;VALUE=DATE:20270715
-DTEND;VALUE=DATE:20270716
-DTSTAMP:20261223T165525Z
-UID:9614bb857730ba0914cf@psc-calendar
-CATEGORIES:NY,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
- n Meeting / Commission Meeting\n\nJUL 15 Past Commission Sessions\, Commis
- sion Sessions JULY 2021 Public Service Commission Session Jul 15\, 2021 10
- :30 AM ET — 12:30 PM ET In Person and via Webcast Empire State Plaza Age
- ncy Building 3 Albany \, NY 12223 United States\n\nSource: https://dps.ny.
- gov/event/july-2021-public-service-commission-session
-PRIORITY:5
-URL:https://dps.ny.gov/event/july-2021-public-service-commission-session
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[NY] JULY 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:b72c6a3a8729ae13aad8@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -283,7 +157,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] AUGUST 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270813
-DTSTAMP:20261223T165525Z
+DTSTAMP:20261224T165346Z
 UID:89fb556fce4953e71a1f@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
