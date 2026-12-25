@@ -13,7 +13,7 @@ BEGIN:VEVENT
 SUMMARY:[NM] State Capitol Building\, Room 307\, Santa Fe
 DTSTART;TZID=America/Denver:20261217T100000
 DTEND;TZID=America/Denver:20261217T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:e8247015225bef4d8e12@psc-calendar
 CATEGORIES:NM,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
@@ -30,7 +30,7 @@ SUMMARY:[NM] Docket 25-00082-UT – El Paso Electric Application for Revis
  ce. Visit this site to watch the proceedin
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:2afaeed860f03b61c52e@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
@@ -46,7 +46,7 @@ SUMMARY:[NM] This evidentiary hearing is set for January 19 to February 1
   Commission’s YouTube channel. Hearings 
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:c148c1eee2327bd99b86@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType
@@ -59,7 +59,7 @@ SUMMARY:[NM] This hearing is set to commence on and will continue thereaft
  er through \, each day at 9:00 a.m
 DTSTART;VALUE=DATE:20270510
 DTEND;VALUE=DATE:20270511
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:2944d4d2064c6a063eb4@psc-calendar
 CATEGORIES:NM,Evidentiary Hearing
 DESCRIPTION:Commission: New Mexico Public Regulation Commission (NM)\nType

@@ -9,27 +9,48 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[NY] DECEMBER 2027 Public Service Commission Session
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-DTSTAMP:20261224T165346Z
-UID:70c7b5605ed04309e21e@psc-calendar
-CATEGORIES:NY,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
- n Meeting / Commission Meeting\n\nDEC 16 Commission Sessions DECEMBER 2027
-  Public Service Commission Session Dec 16\, 2027 10:30 AM ET In Person and
-  Via Webcast 3 Empire State Plaza 19th Floor Boardroom Albany \, NY 12223 
- United States\n\nSource: https://dps.ny.gov/event/december-2027-public-ser
- vice-commission-session
+SUMMARY:[NY] Valcour Clinton Wind PSL Sec. 68 Virtual Public Statement Hea
+ ring...
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+DTSTAMP:20261225T165502Z
+UID:f6c732f500423387be37@psc-calendar
+CATEGORIES:NY,Evidentiary Hearing
+DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Evi
+ dentiary Hearing\n\nJAN 12 Hearings Valcour Clinton Wind PSL Sec. 68 Virtu
+ al Public Statement Hearing... Register by 4:30 p.m. 1/11/27 to provide a 
+ statement on the record during the virtual public statement hearing. Jan 1
+ 2\, 2027 5:30 PM ET Via WebEx\n\nSource: https://dps.ny.gov/event/valcour-
+ clinton-wind-psl-sec-68-virtual-public-statement-hearing-and-procedural-co
+ nference
 PRIORITY:5
-URL:https://dps.ny.gov/event/december-2027-public-service-commission-sessi
- on
+URL:https://dps.ny.gov/event/valcour-clinton-wind-psl-sec-68-virtual-publi
+ c-statement-hearing-and-procedural-conference
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NY] Valcour Chateaugay Wind PSL Sec. 68 Virtual Public Statement 
+ Hear...
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+DTSTAMP:20261225T165502Z
+UID:b95b246497f1c7448289@psc-calendar
+CATEGORIES:NY,Evidentiary Hearing
+DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Evi
+ dentiary Hearing\n\nJAN 13 Hearings Valcour Chateaugay Wind PSL Sec. 68 Vi
+ rtual Public Statement Hear... Register by 3:00 p.m. on 1/12/27 to provide
+  a statement on the record during the virtual public statement hearing. Ja
+ n 13\, 2027 1:00 PM ET Via WebEx\n\nSource: https://dps.ny.gov/event/valco
+ ur-chateaugay-wind-psl-sec-68-virtual-public-statement-hearing-and-procedu
+ ral-conference
+PRIORITY:5
+URL:https://dps.ny.gov/event/valcour-chateaugay-wind-psl-sec-68-virtual-pu
+ blic-statement-hearing-and-procedural-conference
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NY] Wethersfield Wind Public Statement Hearing
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:b23b443d26f21e4eafbf@psc-calendar
 CATEGORIES:NY,Evidentiary Hearing
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Evi
@@ -43,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] JANUARY 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:9e875ac9351c344f4d25@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -60,7 +81,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] FEBRUARY 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:448570cb3ea304e1a2c8@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -77,7 +98,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] MARCH 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:c083e2946ea398be980b@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -93,7 +114,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] APRIL 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:59db2e81f2dd19764eb7@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -109,7 +130,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] MAY 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:e3e959139d485cca10f9@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -125,7 +146,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] JUNE 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:b46143fe5e6ce23d5eeb@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -141,7 +162,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] JULY 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:b72c6a3a8729ae13aad8@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -157,7 +178,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] AUGUST 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270813
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:89fb556fce4953e71a1f@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope

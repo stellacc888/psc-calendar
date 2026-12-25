@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20261230T100000
 DTEND;TZID=America/Chicago:20261230T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:b6020138f7af3534af9e@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -28,7 +28,7 @@ SUMMARY:[ND] Notice of Opportunity for Hearing Case No. PU-26-327 Montana-
  Dakota Utilities Co. Generation Resource Cost Recovery Rates
 DTSTART;TZID=America/Chicago:20261230T170000
 DTEND;TZID=America/Chicago:20261230T190000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:e4797b64eec001c412ac@psc-calendar
 CATEGORIES:ND,Evidentiary Hearing
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -45,7 +45,7 @@ SUMMARY:[ND] Notice of Opportunity for Hearing Case No. PU-26-174 Montana-
  n
 DTSTART;TZID=America/Chicago:20261231T170000
 DTEND;TZID=America/Chicago:20261231T190000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:5b34f9b57048a3c7b4be@psc-calendar
 CATEGORIES:ND,Evidentiary Hearing
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -60,7 +60,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270113T100000
 DTEND;TZID=America/Chicago:20270113T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:5a5f2bcea170dffd8780@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -74,7 +74,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270127T083000
 DTEND;TZID=America/Chicago:20270127T103000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:dd495c35db66e42e1ce8@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -91,7 +91,7 @@ SUMMARY:[ND] Formal Hearing -Internet Broadcast Case No. PU-26-323 Basin E
   to Wheelock 230
 DTSTART;TZID=America/Chicago:20270127T100000
 DTEND;TZID=America/Chicago:20270127T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:c7f1959425eae9641922@psc-calendar
 CATEGORIES:ND,Evidentiary Hearing
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -109,7 +109,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270217T100000
 DTEND;TZID=America/Chicago:20270217T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:74ca5b55083a00014f70@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -123,7 +123,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270310T100000
 DTEND;TZID=America/Chicago:20270310T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:33f9b726a759b2b6f11c@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -137,7 +137,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270331T100000
 DTEND;TZID=America/Chicago:20270331T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:52f02b452b72c98384b8@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -151,7 +151,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270414T100000
 DTEND;TZID=America/Chicago:20270414T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:bc4da74220d9d4ec1bb6@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -165,7 +165,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270428T100000
 DTEND;TZID=America/Chicago:20270428T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:b90f0b6a87e580ff4cc2@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -179,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270513T100000
 DTEND;TZID=America/Chicago:20270513T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:d1954f061180578e382e@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -193,7 +193,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270526T100000
 DTEND;TZID=America/Chicago:20270526T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:826b6c9a8a36b2e7f02b@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -207,7 +207,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270609T100000
 DTEND;TZID=America/Chicago:20270609T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:1603941a3cffb7a2577a@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -221,7 +221,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270630T100000
 DTEND;TZID=America/Chicago:20270630T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:4034ed4b2219b289c1d5@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -235,7 +235,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270714T100000
 DTEND;TZID=America/Chicago:20270714T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:aeee75d728e107947a01@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -249,7 +249,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270728T100000
 DTEND;TZID=America/Chicago:20270728T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:d2e75ad4d46909756889@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -263,7 +263,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270811T100000
 DTEND;TZID=America/Chicago:20270811T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:15648140d3da47906773@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -277,7 +277,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270901T100000
 DTEND;TZID=America/Chicago:20270901T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:bdf338ede058b319c7b0@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -291,7 +291,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20270922T100000
 DTEND;TZID=America/Chicago:20270922T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:f75ad9683bdccd01ebb4@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -305,7 +305,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20271005T100000
 DTEND;TZID=America/Chicago:20271005T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:6021ceeee5089aa9dd2c@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -319,7 +319,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20271021T100000
 DTEND;TZID=America/Chicago:20271021T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:c4aa8e7ab8ee691d90b4@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -333,7 +333,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20271104T100000
 DTEND;TZID=America/Chicago:20271104T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:03c9568a79bcf6018569@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -347,7 +347,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20271117T100000
 DTEND;TZID=America/Chicago:20271117T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:07dcc0324ffb2a808d34@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -361,7 +361,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20271201T100000
 DTEND;TZID=America/Chicago:20271201T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:f7d8f7e427c5b71b6a71@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -375,7 +375,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20271216T100000
 DTEND;TZID=America/Chicago:20271216T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:16dfe318deade9c48f15@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:
@@ -389,7 +389,7 @@ BEGIN:VEVENT
 SUMMARY:[ND] Regular Meeting - Internet Broadcast Formal Administrative
 DTSTART;TZID=America/Chicago:20271229T100000
 DTEND;TZID=America/Chicago:20271229T120000
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:77a19599a641ed17b1d4@psc-calendar
 CATEGORIES:ND,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: North Dakota Public Service Commission (ND)\nType:

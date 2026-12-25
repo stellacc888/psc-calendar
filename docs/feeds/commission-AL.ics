@@ -15,7 +15,7 @@ SUMMARY:[AL] 33738 ...APPLICATION FOR A CERTIFICATE OF PUBLIC CONVENIENCE
   Order Description: ORDER APPROVING TH
 DTSTART;VALUE=DATE:20261222
 DTEND;VALUE=DATE:20261223
-DTSTAMP:20261224T165346Z
+DTSTAMP:20261225T165502Z
 UID:750ba67c588083f7585e@psc-calendar
 CATEGORIES:AL,Evidentiary Hearing
 DESCRIPTION:Commission: Alabama Public Service Commission (AL)\nType: Evid
@@ -34,12 +34,12 @@ URL:https://www.pscpublicaccess.alabama.gov/pscpublicaccess/RSS/PSC/Recent
  OrdersRssFeed.aspx
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[AL] Upcoming Hearings Hearings scheduled from 12/24/2026 through 
- 1/24/2027 No Hearings Scheduled
-DTSTART;VALUE=DATE:20261224
-DTEND;VALUE=DATE:20261225
-DTSTAMP:20261224T165346Z
-UID:7748b2b6af783e94b06b@psc-calendar
+SUMMARY:[AL] Upcoming Hearings Hearings scheduled from 12/25/2026 through 
+ 1/25/2027 No Hearings Scheduled
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+DTSTAMP:20261225T165502Z
+UID:cae11edefabee3c46a58@psc-calendar
 CATEGORIES:AL,Evidentiary Hearing
 DESCRIPTION:Commission: Alabama Public Service Commission (AL)\nType: Evid
  entiary Hearing\n\nSource: https://www.pscpublicaccess.alabama.gov/pscpubl
