@@ -13,7 +13,7 @@ SUMMARY:[NY] Valcour Clinton Wind PSL Sec. 68 Virtual Public Statement Hea
  ring...
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-DTSTAMP:20261227T164247Z
+DTSTAMP:20261228T202525Z
 UID:f6c732f500423387be37@psc-calendar
 CATEGORIES:NY,Evidentiary Hearing
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Evi
@@ -32,7 +32,7 @@ SUMMARY:[NY] Valcour Chateaugay Wind PSL Sec. 68 Virtual Public Statement
  Hear...
 DTSTART;VALUE=DATE:20270113
 DTEND;VALUE=DATE:20270114
-DTSTAMP:20261227T164247Z
+DTSTAMP:20261228T202525Z
 UID:b95b246497f1c7448289@psc-calendar
 CATEGORIES:NY,Evidentiary Hearing
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Evi
@@ -48,15 +48,16 @@ URL:https://dps.ny.gov/event/valcour-chateaugay-wind-psl-sec-68-virtual-pu
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[NY] Wethersfield Wind Public Statement Hearing
-DTSTART;VALUE=DATE:20270114
-DTEND;VALUE=DATE:20270115
-DTSTAMP:20261227T164247Z
-UID:b23b443d26f21e4eafbf@psc-calendar
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+DTSTAMP:20261228T202525Z
+UID:c6fe69aeb354e484f468@psc-calendar
 CATEGORIES:NY,Evidentiary Hearing
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Evi
- dentiary Hearing\n\nJAN 14 Hearings Wethersfield Wind Public Statement Hea
- ring Jan 14\, 2027 1:00 PM ET Via WebEx\n\nSource: https://dps.ny.gov/even
- t/wethersfield-wind-public-statement-hearing
+ dentiary Hearing\n\nJAN 20 Hearings Wethersfield Wind Public Statement Hea
+ ring Register by 3pm 1/19/27 to provide public statement during the hearin
+ g. Jan 20\, 2027 1:00 PM ET Via WebEx\n\nSource: https://dps.ny.gov/event/
+ wethersfield-wind-public-statement-hearing
 PRIORITY:5
 URL:https://dps.ny.gov/event/wethersfield-wind-public-statement-hearing
 END:VEVENT
@@ -64,7 +65,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] JANUARY 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261227T164247Z
+DTSTAMP:20261228T202525Z
 UID:9e875ac9351c344f4d25@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -81,7 +82,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] FEBRUARY 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-DTSTAMP:20261227T164247Z
+DTSTAMP:20261228T202525Z
 UID:448570cb3ea304e1a2c8@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -98,7 +99,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] MARCH 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-DTSTAMP:20261227T164247Z
+DTSTAMP:20261228T202525Z
 UID:c083e2946ea398be980b@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -114,7 +115,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] APRIL 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270415
 DTEND;VALUE=DATE:20270416
-DTSTAMP:20261227T164247Z
+DTSTAMP:20261228T202525Z
 UID:59db2e81f2dd19764eb7@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -130,7 +131,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] MAY 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270514
-DTSTAMP:20261227T164247Z
+DTSTAMP:20261228T202525Z
 UID:e3e959139d485cca10f9@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -146,7 +147,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] JUNE 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
-DTSTAMP:20261227T164247Z
+DTSTAMP:20261228T202525Z
 UID:b46143fe5e6ce23d5eeb@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -162,7 +163,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] JULY 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270715
 DTEND;VALUE=DATE:20270716
-DTSTAMP:20261227T164247Z
+DTSTAMP:20261228T202525Z
 UID:b72c6a3a8729ae13aad8@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
@@ -178,7 +179,7 @@ BEGIN:VEVENT
 SUMMARY:[NY] AUGUST 2027 Public Service Commission Session
 DTSTART;VALUE=DATE:20270812
 DTEND;VALUE=DATE:20270813
-DTSTAMP:20261227T164247Z
+DTSTAMP:20261228T202525Z
 UID:89fb556fce4953e71a1f@psc-calendar
 CATEGORIES:NY,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New York Public Service Commission (NY)\nType: Ope
