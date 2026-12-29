@@ -15,7 +15,7 @@ SUMMARY:[RI] PUC - Notice of Open Meeting - Tuesday December 29\, 2026 at
   Island
 DTSTART;TZID=America/New_York:20261229T120000
 DTEND;TZID=America/New_York:20261229T140000
-DTSTAMP:20261228T202525Z
+DTSTAMP:20261229T173722Z
 UID:d867339127b08eb52747@psc-calendar
 CATEGORIES:RI,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Rhode Island Public Utilities Commission (RI)\nTyp
@@ -25,5 +25,21 @@ DESCRIPTION:Commission: Rhode Island Public Utilities Commission (RI)\nTyp
 PRIORITY:5
 URL:https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2026-12/Open%20Meet
  ing%20Notice%2012-29-2026%20Final.pdf
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[RI] PUC - Notice of Open Meeting - Thursday December 31\, 2026 at
+  10:30 a.m. at the PUC Hearing Room A\, 89 Jefferson Blvd\, Warwick\, Rhod
+ e Island
+DTSTART;TZID=America/New_York:20261231T103000
+DTEND;TZID=America/New_York:20261231T123000
+DTSTAMP:20261229T173722Z
+UID:f65eef261da1d4524db9@psc-calendar
+CATEGORIES:RI,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Rhode Island Public Utilities Commission (RI)\nTyp
+ e: Open Meeting / Commission Meeting\n\nSource: https://ripuc.ri.gov/sites
+ /g/files/xkgbur841/files/2026-12/Open%20Meeting%20Notice%2012-31-2026.pdf
+PRIORITY:5
+URL:https://ripuc.ri.gov/sites/g/files/xkgbur841/files/2026-12/Open%20Meet
+ ing%20Notice%2012-31-2026.pdf
 END:VEVENT
 END:VCALENDAR
