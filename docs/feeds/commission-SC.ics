@@ -10,17 +10,20 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[SC] Commission Business Meeting
-DTSTART;TZID=America/New_York:20261217T090000
-DTEND;TZID=America/New_York:20261217T110000
-DTSTAMP:20261217T160759Z
-UID:ffcf4094d8513b894bb2@psc-calendar
+SUMMARY:[SC] Commission Business Meeting Notes: US Toll-free Listen Line: 
+ +1-877-309-2073&nbsp\;Access Code: 601 673 909
+DTSTART;TZID=America/New_York:20270107T110000
+DTEND;TZID=America/New_York:20270107T130000
+DTSTAMP:20261230T210435Z
+UID:a97abce42a86f7883111@psc-calendar
 CATEGORIES:SC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: South Carolina Public Service Commission (SC)\nTyp
- e: Open Meeting / Commission Meeting\n\n12/17/2026 9:00 AM Scheduled | N/A
-  | Commission Business Meeting Url: https://www.scetv.org/live/public-serv
- ice-commission\n\nSource: https://dms.psc.sc.gov/Web/Calendar/Detail/85040
+ e: Open Meeting / Commission Meeting\n\n1/7/2027 11:00 AM Scheduled | N/A 
+ | Commission Business Meeting Notes: US Toll-free Listen Line: +1-877-309-
+ 2073&nbsp\;Access Code: 601 673 909 Url: https://www.scetv.org/live/public
+ -service-commission\n\nSource: https://dms.psc.sc.gov/Web/Calendar/Detail/
+ 85075
 PRIORITY:5
-URL:https://dms.psc.sc.gov/Web/Calendar/Detail/85040
+URL:https://dms.psc.sc.gov/Web/Calendar/Detail/85075
 END:VEVENT
 END:VCALENDAR

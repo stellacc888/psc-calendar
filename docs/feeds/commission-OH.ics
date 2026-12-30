@@ -9,15 +9,14 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[OH] Case No. 26-746-EL-BGN Portsmouth Gas DevCo LLC/ The Ports En
- ergy Center
-DTSTART;TZID=America/New_York:20261229T100000
-DTEND;TZID=America/New_York:20261229T100000
-DTSTAMP:20261229T173722Z
-UID:f33c4e374a1ce526598c@psc-calendar
+SUMMARY:[OH] Case No. 26-498-EL-BGN Barr Energy
+DTSTART;TZID=America/New_York:20270105T100000
+DTEND;TZID=America/New_York:20270105T100000
+DTSTAMP:20261230T210435Z
+UID:1d4e4602c458ae2f2ec1@psc-calendar
 CATEGORIES:OH,Evidentiary Hearing
 DESCRIPTION:Commission: Public Utilities Commission of Ohio (OH)\nType: Ev
- identiary Hearing\nDocket: 26-746-EL\, 26-746-EL-BGN\n\nSource: https://pu
+ identiary Hearing\nDocket: 26-498-EL\, 26-498-EL-BGN\n\nSource: https://pu
  co.ohio.gov/agendas-and-hearings/hearing-schedule/
 LOCATION:Teleconference
 PRIORITY:5

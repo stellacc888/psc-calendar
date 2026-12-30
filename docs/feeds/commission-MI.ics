@@ -12,7 +12,7 @@ BEGIN:VEVENT
 SUMMARY:[MI] December 8\, 2026 Commission Meeting
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:c73e308bc100d69454cb@psc-calendar
 CATEGORIES:MI,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
@@ -28,7 +28,7 @@ BEGIN:VEVENT
 SUMMARY:[MI] December 17\, 2026 Commission Meeting
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:ef52f80fe95e7213e3bd@psc-calendar
 CATEGORIES:MI,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
@@ -44,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:[MI] January 21\, 2027 Commission Meeting
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:e6c1111407c4995c4e7e@psc-calendar
 CATEGORIES:MI,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
@@ -54,9 +54,9 @@ DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
  grated Resource Plans submitted by Consumers Energy and DTE Energy 6 PM to
   8 PM Teleconference Only December 17 December 17\, 2026 Commission Meetin
  g 1:00 PM to 2:00 PM Teleconference and In-Person Location: Michigan Publi
- c Service Commission December 08 December 8\, 2026 Commission Meeting 1:00
-  PM to 2:00 PM Teleconference and In-Person Location: Michigan Public Serv
- ice Commission November 17 Affordability in F\n\nSource: https://www.michi
+ c Service Commission December 10 Multi-Utility Emergency Cooperability Wor
+ kgroup December 08 December 8\, 2026 Commission Meeting 1:00 PM to 2:00 PM
+  Teleconference and In-Person Location: Michi\n\nSource: https://www.michi
  gan.gov/mpsc/commission/events/2027/01/21/january-21-2027-commission-meeti
  ng
 PRIORITY:5

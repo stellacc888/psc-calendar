@@ -9,99 +9,36 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[IN] PETITION OF INDIANA MICHIGAN POWER COMPANY\, AN INDIANA CORPO
- RATION\, FOR APPROVAL WITHIN THE MULTI-YEAR RATE PLAN (MYRP) FRAMEWORK UND
- ER IND. CODE CH. 8-1-46 AND AN ALTERNATIVE REGULATORY PLAN (ARP) PURSUANT 
- TO IND. CODE
-DTSTART;TZID=America/Indiana/Indianapolis:20261130T143000
-DTEND;TZID=America/Indiana/Indianapolis:20261130T163000
-DTSTAMP:20261229T173722Z
-UID:d1fedb967fd340c3dd5c@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
+SUMMARY:[IN] LOCAL TIME\, in the IURC Conference Center
+DTSTART;TZID=America/Indiana/Indianapolis:20261202T100000
+DTEND;TZID=America/Indiana/Indianapolis:20261202T120000
+DTSTAMP:20261230T210435Z
+UID:830f9dcff2395cc9b717@psc-calendar
+CATEGORIES:IN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/files/Hearings%20Li
- st for wk of November 30\, 2026.pdf
-LOCATION:PNC\, Room 222 BAIN
+ Open Meeting / Commission Meeting\n\nSource: https://www.in.gov/iurc/files
+ /Final%20Agenda 12-02-2026.pdf
 PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of November 30, 2
- 026.pdf
+URL:https://www.in.gov/iurc/files/Final%20Agenda 12-02-2026.pdf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[IN] VERIFIED PETITION OF INDIANA MICHIGAN POWER COMPANY (I&M) FOR
-  (1) ISSUANCE OF A CERTIFICATE OF PUBLIC CONVENIENCE AND NECESSITY UNDER I
- ND. CODE § 8-1-8.5-2 FOR THE CONSTRUCTION OF THE 1\,520 MW ROCKPORT ENERG
- Y CENTER (ROC
-DTSTART;TZID=America/Indiana/Indianapolis:20261201T093000
-DTEND;TZID=America/Indiana/Indianapolis:20261201T113000
-DTSTAMP:20261229T173722Z
-UID:8dea7e42ab326e5ec684@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
+SUMMARY:[IN] Conference to be held on LOCAL TIME\, IURC
+DTSTART;TZID=America/Indiana/Indianapolis:20261202T100000
+DTEND;TZID=America/Indiana/Indianapolis:20261202T120000
+DTSTAMP:20261230T210435Z
+UID:c8deb7e9916db17a25f8@psc-calendar
+CATEGORIES:IN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/files/Hearings%20Li
- st for wk of November 30\, 2026.pdf
-LOCATION:PNC\, Room 222
+ Open Meeting / Commission Meeting\n\nSource: https://www.in.gov/iurc/files
+ /Final%20Agenda 12-02-2026.pdf
 PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of November 30, 2
- 026.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] IN THE MATTER OF THE VERIFIED PETITION OF STATELINE ENERGY CE
- NTER\, LLC FOR CERTAIN DETERMINATIONS BY THE COMMISSION WITH RESPECT TO IT
- S JURISDICTION OVER PETITIONER’S ELECTRIC TRANSMISSION FACILITIES (Cause
-  46473)
-DTSTART;TZID=America/Indiana/Indianapolis:20261208T090000
-DTEND;TZID=America/Indiana/Indianapolis:20261208T110000
-DTSTAMP:20261229T173722Z
-UID:b704abe66467a287fc08@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\nDocket: 46473\n\nSource: https://www.in.gov/iurc/file
- s/Hearings%20List for wk of December 7\, 2026.pdf
-LOCATION:PNC\, Room 222
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 7, 20
- 26.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] VERIFIED APPLICATION OF MAPLE CREEK ENERGY II\, LLC FOR A CER
- TIFICATE OF PUBLIC CONVENIENCE AND NECESSITY PURSUANT TO IND. CODE § 8-1-
- 2-87.5 (Cause 46457)
-DTSTART;TZID=America/Indiana/Indianapolis:20261208T093000
-DTEND;TZID=America/Indiana/Indianapolis:20261208T113000
-DTSTAMP:20261229T173722Z
-UID:a4c00de86c22468ed09b@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\nDocket: 46457\n\nSource: https://www.in.gov/iurc/file
- s/Hearings%20List for wk of December 7\, 2026.pdf
-LOCATION:PNC\, Room 222
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 7, 20
- 26.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] VERIFIED PETITION OF NORTHERN INDIANA PUBLIC SERVICE COMPANY
- \, LLC FOR APPROVAL OF ITS PROPOSED 2027 2029 ENERGY EFFICIENCY PLAN FOR G
- AS SERVICE AND ASSOCIATED RATEMAKING AND ACCOUNTING TREATMENT INCLUDING TI
- ME‐LY RECOVER
-DTSTART;TZID=America/Indiana/Indianapolis:20261208T100000
-DTEND;TZID=America/Indiana/Indianapolis:20261208T120000
-DTSTAMP:20261229T173722Z
-UID:5b6f163808ced5414872@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/files/Hearings%20Li
- st for wk of December 7\, 2026.pdf
-LOCATION:PNC\, Room 222
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 7, 20
- 26.pdf
+URL:https://www.in.gov/iurc/files/Final%20Agenda 12-02-2026.pdf
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[IN] LOCAL TIME\, in the IURC Hearing Room\, Lower
 DTSTART;TZID=America/Indiana/Indianapolis:20261209T100000
 DTEND;TZID=America/Indiana/Indianapolis:20261209T120000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:677e76b1e2dc643869ad@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -114,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:[IN] Conference to be held on LOCAL TIME\, IURC
 DTSTART;TZID=America/Indiana/Indianapolis:20261209T100000
 DTEND;TZID=America/Indiana/Indianapolis:20261209T120000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:d81928341d88fed82f3f@psc-calendar
 CATEGORIES:IN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -124,151 +61,10 @@ PRIORITY:5
 URL:https://www.in.gov/iurc/files/Final%20Agenda 12-09-2026.pdf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[IN] PETITION OF DUKE ENERGY INDIANA\, LLC SEEKING APPROVAL OF AN 
- ADJUSTMENT TO ITS RATES THROUGH ITS ENVIRONMENTAL COMPLIANCE ADJUSTMENT TA
- RIFF NO. 62 IN ACCORDANCE WITH IND. CODE 8-1-8.4 AND 8-1-8.8 AND 170 I.A.C
- . 4-6 (Cause
-DTSTART;TZID=America/Indiana/Indianapolis:20261209T133000
-DTEND;TZID=America/Indiana/Indianapolis:20261209T153000
-DTSTAMP:20261229T173722Z
-UID:2c87b172f8c92c43243b@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/files/Hearings%20Li
- st for wk of December 7\, 2026.pdf
-LOCATION:PNC\, Room 222
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 7, 20
- 26.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] VERIFIED PETITION OF NORTHERN INDIANA PUBLIC SERVICE COMPANY
- \, LLC (“NIPSCO”) FOR AUTHORITY TO PASS BACK NET PROCEEDS ASSOCIATED W
- ITH TRANSFERS OF LAND FROM DATA CENTER DEVELOPMENT DIRECTLY TO NIPSCO’S 
- EXISTING RETAIL ELE
-DTSTART;TZID=America/Indiana/Indianapolis:20261209T140000
-DTEND;TZID=America/Indiana/Indianapolis:20261209T160000
-DTSTAMP:20261229T173722Z
-UID:df6f36411fecbe7a2387@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/files/Hearings%20Li
- st for wk of December 7\, 2026.pdf
-LOCATION:PNC\, Room 222
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 7, 20
- 26.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] VERIFIED PETITION OF THE INDIANA OFFICE OF UTILITY CONSUMER C
- OUNSELOR FOR A COMMISSION INVESTIGATION INTO NORTHERN INDIANA PUBLIC SERVI
- CE COMPANY\, LLC (“NIPSCO”) REGARDING THE POWER OUTAGE AND RESTORATION
-  AFTER THE AUGUS
-DTSTART;TZID=America/Indiana/Indianapolis:20261210T170000
-DTEND;TZID=America/Indiana/Indianapolis:20261210T190000
-DTSTAMP:20261229T173722Z
-UID:eb03c1a1b7dc3b5f0988@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/files/Hearings%20Li
- st for wk of December 7\, 2026.pdf
-LOCATION:Mark Spencer Auditorium
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 7, 20
- 26.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] VERIFIED PETITION OF INDIANA MICHIGAN POWER COMPANY (I&M)\, A
- N INDIANA CORPORATION\, FOR APPROVAL OF AN ADJUSTMENT TO ITS RATES THROUGH
-  ITS RESOURCE ADEQUACY RIDER AND APPROVAL OF A METHODOLOGY TO ALLOCATE CAP
- ACITY SALES R
-DTSTART;TZID=America/Indiana/Indianapolis:20261214T093000
-DTEND;TZID=America/Indiana/Indianapolis:20261214T113000
-DTSTAMP:20261229T173722Z
-UID:7c5b32677d0bf114c6b9@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/files/Hearings%20Li
- st for wk of December 14\, 2026.pdf
-LOCATION:PNC\, Room 222
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 14, 2
- 026.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] PETITION OF SOUTH EASTERN INDIANA NATURAL GAS CO. FOR APPROVA
- L OF CHANGES TO ITS GCA RATES IN ACCORDANCE WITH INDIANA CODE § 8-1-2-42(
- G) (Cause 37785-GCA141)
-DTSTART;TZID=America/Indiana/Indianapolis:20261214T103000
-DTEND;TZID=America/Indiana/Indianapolis:20261214T123000
-DTSTAMP:20261229T173722Z
-UID:9efc6f4823546067fe26@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\nDocket: 37785-GCA141\n\nSource: https://www.in.gov/iu
- rc/files/Hearings%20List for wk of December 14\, 2026.pdf
-LOCATION:PNC\, Room 222
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 14, 2
- 026.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] PETITION OF FOUNTAINTOWN GAS COMPANY FOR APPROVAL OF CHANGES 
- TO ITS GCA RATES IN ACCORDANCE WITH INDIANA CODE § 8-1-2-42(G) (Cause 379
- 13-GCA155)
-DTSTART;TZID=America/Indiana/Indianapolis:20261214T104000
-DTEND;TZID=America/Indiana/Indianapolis:20261214T124000
-DTSTAMP:20261229T173722Z
-UID:3d588988974e01c0ae89@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\nDocket: 37913-GCA155\n\nSource: https://www.in.gov/iu
- rc/files/Hearings%20List for wk of December 14\, 2026.pdf
-LOCATION:PNC\, Room 222
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 14, 2
- 026.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] PETITION OF OHIO VALLEY GAS CORPORATION FOR APPROVAL OF CHANG
- ES TO ITS GCA RATES IN ACCORDANCE WITH INDIANA CODE § 8-1- 2-42(G) (Cause
-  44147-GCA56)
-DTSTART;TZID=America/Indiana/Indianapolis:20261214T105000
-DTEND;TZID=America/Indiana/Indianapolis:20261214T125000
-DTSTAMP:20261229T173722Z
-UID:42ff455219db6433f479@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\nDocket: 44147-GCA56\n\nSource: https://www.in.gov/iur
- c/files/Hearings%20List for wk of December 14\, 2026.pdf
-LOCATION:PNC\, Room 222
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 14, 2
- 026.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] APPLICATION OF DUKE ENERGY INDIANA\, LLC FOR APPROVAL OF A CH
- ANGE IN ITS FUEL COST ADJUSTMENT FOR ELECTRIC SERVICE AND FOR APPROVAL OF 
- A CHANGE IN ITS FUEL COST ADJUSTMENT FOR HIGH PRESSURE STEAM SERVICE IN AC
- CORDANCE WIT
-DTSTART;TZID=America/Indiana/Indianapolis:20261216T093000
-DTEND;TZID=America/Indiana/Indianapolis:20261216T113000
-DTSTAMP:20261229T173722Z
-UID:26bfb247abd28436e2b3@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/files/Hearings%20Li
- st for wk of December 14\, 2026.pdf
-LOCATION:PNC\, Room 222
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 14, 2
- 026.pdf
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[IN] Conference to be held on LOCAL TIME\, IURC
 DTSTART;TZID=America/Indiana/Indianapolis:20261216T100000
 DTEND;TZID=America/Indiana/Indianapolis:20261216T120000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:013d1289e73379c7358b@psc-calendar
 CATEGORIES:IN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -278,99 +74,10 @@ PRIORITY:5
 URL:https://www.in.gov/iurc/files/Final%20Agenda 12-16-2026.pdf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[IN] PETITION OF AMERICAN SUBURBAN UTILITIES\, INC. FOR AUTHORITY 
- TO (1) ISSUE LONG-TERM DEBT AND ENCUMBER ITS ASSETS AS SECURITY FOR SUCH D
- EBT\, (2) USE THE PROCEEDS TO REIMBURSE ITS TREASURY\, REFINANCE EXISTING 
- INDEBTEDNESS
-DTSTART;TZID=America/Indiana/Indianapolis:20261216T133000
-DTEND;TZID=America/Indiana/Indianapolis:20261216T153000
-DTSTAMP:20261229T173722Z
-UID:45bff65911efacf2dbfe@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/files/Hearings%20Li
- st for wk of December 14\, 2026.pdf
-LOCATION:PNC\, Room 222
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 14, 2
- 026.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] PETITION OF DUKE ENERGY INDIANA\, LLC\, AN INDIANA LIMITED LI
- ABILITY COMPANY\, FOR AUTHORITY (i) TO ISSUE UP TO $3 BILLION PRINCIPAL AM
- OUNT OF DEBT SECURITIES TO BE COMPRISED OF PETITIONER’S SECURED FIRST MO
- RTGAGE BONDS OR
-DTSTART;TZID=America/Indiana/Indianapolis:20261216T143000
-DTEND;TZID=America/Indiana/Indianapolis:20261216T163000
-DTSTAMP:20261229T173722Z
-UID:0f2b2ea1a503c5340bb4@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/files/Hearings%20Li
- st for wk of December 14\, 2026.pdf
-LOCATION:PNC\, Room 222
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 14, 2
- 026.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] PETITION OF BRONZEBACK WIND LLC FOR (1) A DETERMINATION OF IT
- S TRANSMISSION FACILITIES' STATUS AS A "PUBLIC UTILITY" UNDER INDIANA LAW
- \, (2) A DETERMINATION THAT IT HAS THE TECHNICAL\, MANAGERIAL\, AND FINANC
- IAL CAPABILITY
-DTSTART;TZID=America/Indiana/Indianapolis:20261217T103000
-DTEND;TZID=America/Indiana/Indianapolis:20261217T123000
-DTSTAMP:20261229T173722Z
-UID:7e91fc2f2da99c9cdd37@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/files/Hearings%20Li
- st for wk of December 14\, 2026.pdf
-LOCATION:PNC\, Room 222
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 14, 2
- 026.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] IN THE MATTER OF THE PETITION OF DUKE ENERGY INDIANA\, LLC FO
- R THE TRANSFER OF ASSETS FROM DUKE ENERGY INDIANA\, LLC TO GRIDLIANCE HEAR
- TLAND\, LLC PURSUANT TO INDIANA CODE § 8-1-2-84 (Cause 46488)
-DTSTART;TZID=America/Indiana/Indianapolis:20261221T093000
-DTEND;TZID=America/Indiana/Indianapolis:20261221T113000
-DTSTAMP:20261229T173722Z
-UID:0720ea2bc6b4cc320e6c@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\nDocket: 46488\n\nSource: https://www.in.gov/iurc/file
- s/Hearings%20List for wk of December 21\, 2026.pdf
-LOCATION:IGCN HR 001
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 21, 2
- 026.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] PETITION OF AMERICAN SUBURBAN UTILITIES\, INC. FOR AUTHORITY 
- TO (1) ISSUE LONG-TERM DEBT AND ENCUMBER ITS ASSETS AS SECURITY FOR SUCH D
- EBT\, (2) USE THE PROCEEDS TO REIMBURSE ITS TREASURY\, REFINANCE EXISTING 
- INDEBTEDNESS
-DTSTART;TZID=America/Indiana/Indianapolis:20261221T100000
-DTEND;TZID=America/Indiana/Indianapolis:20261221T120000
-DTSTAMP:20261229T173722Z
-UID:5b356915e962efb2f0f9@psc-calendar
-CATEGORIES:IN,Evidentiary Hearing
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/files/Hearings%20Li
- st for wk of December 21\, 2026.pdf
-LOCATION:IGCN HR 001
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of December 21, 2
- 026.pdf
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[IN] LOCAL TIME\, in the IURC Hearing Room\, Lower
 DTSTART;TZID=America/Indiana/Indianapolis:20261221T143000
 DTEND;TZID=America/Indiana/Indianapolis:20261221T163000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:b354e6d5179119ea59d0@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -383,7 +90,7 @@ BEGIN:VEVENT
 SUMMARY:[IN] Conference to be held on LOCAL TIME\, IURC Hearing
 DTSTART;TZID=America/Indiana/Indianapolis:20261221T143000
 DTEND;TZID=America/Indiana/Indianapolis:20261221T163000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:9dab004c52100c880676@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -396,7 +103,7 @@ BEGIN:VEVENT
 SUMMARY:[IN] Conference to be held on LOCAL TIME\, IURC
 DTSTART;TZID=America/Indiana/Indianapolis:20261230T100000
 DTEND;TZID=America/Indiana/Indianapolis:20261230T120000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:50c338582de7cb2b566a@psc-calendar
 CATEGORIES:IN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -411,7 +118,7 @@ SUMMARY:[IN] Executive Session Meeting (Cause No. 46038) 9:00 a.m. | India
  Public Notice posted on 12.28.26
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:16459d832a68d3aa1b5c@psc-calendar
 CATEGORIES:IN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -425,17 +132,147 @@ URL:https://www.in.gov/iurc/files/46038 Executive Session 12-31-2026_Publi
  c Notice.pdf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[IN] FOR ELECTRIC SERVICES RENDERED ON OR AFTER
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-DTSTAMP:20261229T173722Z
-UID:2423cb5aa7ddb876c6f1@psc-calendar
+SUMMARY:[IN] PETITION OF INDIANA NATURAL GAS CORPORATION FOR APPROVAL OF C
+ HANGES IN ITS GAS RATES THROUGH A GAS COST ADJUSTMENT IN ACCORDANCE WITH I
+ ND. CODE § 8-1-2-42(g). (Per Docket Entry issued December 7\, 2026\, this
+  hearing is co
+DTSTART;TZID=America/Indiana/Indianapolis:20270104T093000
+DTEND;TZID=America/Indiana/Indianapolis:20270104T113000
+DTSTAMP:20261230T210435Z
+UID:ff147dbcf0ee1fae4c09@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/files/Hearings%20Li
- st for wk of November 23\, 2026.pdf
+ Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/docketed-cases/find
+ -a-docketed-case/weekly-hearings
+LOCATION:IGCN\, HR 001
 PRIORITY:5
-URL:https://www.in.gov/iurc/files/Hearings%20List for wk of November 23, 2
- 026.pdf
+URL:https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-hea
+ rings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IN] PETITION OF MIDWEST NATURAL GAS CORPORATION FOR APPROVAL OF C
+ HANGES IN ITS GAS RATES THROUGH A GAS COST ADJUSTMENT IN ACCORDANCE WITH I
+ ND. CODE § 8-1-2-42(g). (Per Docket Entry issued December 7\, 2026\, this
+  hearing is co
+DTSTART;TZID=America/Indiana/Indianapolis:20270104T100000
+DTEND;TZID=America/Indiana/Indianapolis:20270104T120000
+DTSTAMP:20261230T210435Z
+UID:6578bb45b0e42d4a23b1@psc-calendar
+CATEGORIES:IN,Evidentiary Hearing
+DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
+ Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/docketed-cases/find
+ -a-docketed-case/weekly-hearings
+LOCATION:IGCN\, HR 001
+PRIORITY:5
+URL:https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-hea
+ rings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IN] PETITION OF SOUTHERN INDIANA GAS AND ELECTRIC COMPANY D/B/A C
+ ENTERPOINT ENERGY INDIANA SOUTH (“CEI SOUTH”) FOR APPROVAL OF A CHANGE
+  IN ITS FUEL COST ADJUSTMENT FOR ELECTRIC SERVICE IN ACCORDANCE WITH THE O
+ RDER OF THE COM
+DTSTART;TZID=America/Indiana/Indianapolis:20270105T100000
+DTEND;TZID=America/Indiana/Indianapolis:20270105T120000
+DTSTAMP:20261230T210435Z
+UID:f2758e8897f7a9d55e9a@psc-calendar
+CATEGORIES:IN,Evidentiary Hearing
+DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
+ Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/docketed-cases/find
+ -a-docketed-case/weekly-hearings
+LOCATION:IGCN\, HR 001
+PRIORITY:5
+URL:https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-hea
+ rings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IN] PETITION OF SYCAMORE GAS COMPANY FOR APPROVAL OF CHANGES IN I
+ TS GAS RATES THROUGH A GAS COST ADJUSTMENT IN ACCORDANCE WITH IND. CODE §
+ § 8-1-2-42(g) AND 8-1-2-42.3 FOR THE MONTHS OF FEBRUARY 2027 THROUGH APRI
+ L 2027 (Cause
+DTSTART;TZID=America/Indiana/Indianapolis:20270105T103000
+DTEND;TZID=America/Indiana/Indianapolis:20270105T123000
+DTSTAMP:20261230T210435Z
+UID:78c70c012da8cde4dedd@psc-calendar
+CATEGORIES:IN,Evidentiary Hearing
+DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
+ Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/docketed-cases/find
+ -a-docketed-case/weekly-hearings
+LOCATION:IGCN\, HR 001
+PRIORITY:5
+URL:https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-hea
+ rings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IN] VERIFIED PETITION OF NORTHERN INDIANA PUBLIC SERVICE COMPANY
+ \, LLC FOR APPROVAL OF (1) A FUEL COST ADJUSTMENT TO BE APPLICABLE FOR ELE
+ CTRIC SERVICES RENDERED ON ORAFTER FEBRUARY 1\, 2027 WHICH WILL REMAIN IN 
+ PLACE FOR THE
+DTSTART;TZID=America/Indiana/Indianapolis:20270105T110000
+DTEND;TZID=America/Indiana/Indianapolis:20270105T130000
+DTSTAMP:20261230T210435Z
+UID:4b25f20e3ba7194b94bd@psc-calendar
+CATEGORIES:IN,Evidentiary Hearing
+DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
+ Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/docketed-cases/find
+ -a-docketed-case/weekly-hearings
+LOCATION:IGCN\, HR 001
+PRIORITY:5
+URL:https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-hea
+ rings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IN] VERIFIED PETITION OF SYCAMORE GAS COMPANY FOR (1) AN ADJUSTME
+ NT TO ITS GAS SERVICE RATES THROUGH A FEDERALLY- MANDATED COST ADJUSTMENT 
+ FACTOR\, (2) AUTHORITY TO DEFER 20% OF ITS FEDERALLY-MANDATED COMPLIANCE P
+ LAN COSTS AL
+DTSTART;TZID=America/Indiana/Indianapolis:20270106T113000
+DTEND;TZID=America/Indiana/Indianapolis:20270106T133000
+DTSTAMP:20261230T210435Z
+UID:d9002e48cc0e073b27a5@psc-calendar
+CATEGORIES:IN,Evidentiary Hearing
+DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
+ Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/docketed-cases/find
+ -a-docketed-case/weekly-hearings
+LOCATION:IGCN\, HR 001
+PRIORITY:5
+URL:https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-hea
+ rings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IN] VERIFIED PETITION OF INDIANA GAS COMPANY\, INC. D/B/A CENTERP
+ OINT ENERGY INDIANA NORTH FOR (1) APPROVAL OF AN ADJUSTMENT TO ITS GAS SER
+ VICE RATES THROUGH ITS CSIA RATE SCHEDULE TO EFFECTUATE THE TIMELY RECOVER
+ Y OF 80% OF
+DTSTART;TZID=America/Indiana/Indianapolis:20270107T133000
+DTEND;TZID=America/Indiana/Indianapolis:20270107T153000
+DTSTAMP:20261230T210435Z
+UID:19f72250e4fd02268954@psc-calendar
+CATEGORIES:IN,Evidentiary Hearing
+DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
+ Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/docketed-cases/find
+ -a-docketed-case/weekly-hearings
+LOCATION:IGCN\, HR 001
+PRIORITY:5
+URL:https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-hea
+ rings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IN] VERIFIED PETITION OF SOUTHERN INDIANA GAS AND ELECTRIC COMPAN
+ Y D/B/A CENTERPOINT ENERGY INDIANA SOUTH FOR (1) APPROVAL OF AN ADJUSTMENT
+  TO ITS GAS SERVICE RATES THROUGH ITS CSIA RATE SCHEDULE TO EFFECTUATE THE
+  TIMELY REC
+DTSTART;TZID=America/Indiana/Indianapolis:20270107T133000
+DTEND;TZID=America/Indiana/Indianapolis:20270107T153000
+DTSTAMP:20261230T210435Z
+UID:48901bb73247c2933954@psc-calendar
+CATEGORIES:IN,Evidentiary Hearing
+DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
+ Evidentiary Hearing\n\nSource: https://www.in.gov/iurc/docketed-cases/find
+ -a-docketed-case/weekly-hearings
+LOCATION:IGCN\, HR 001
+PRIORITY:5
+URL:https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-hea
+ rings
 END:VEVENT
 END:VCALENDAR

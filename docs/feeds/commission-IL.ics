@@ -14,7 +14,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20261203T113000
 DTEND;TZID=America/Chicago:20261203T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:cafda7ce832b654d305c@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -33,7 +33,7 @@ SUMMARY:[IL] Special Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20261210T113000
 DTEND;TZID=America/Chicago:20261210T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:85fdba2daee5f74c6486@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -51,7 +51,7 @@ SUMMARY:[IL] Special Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20261215T113000
 DTEND;TZID=America/Chicago:20261215T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:b3f1ab06a1d6fe9bedb2@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -69,7 +69,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20261217T113000
 DTEND;TZID=America/Chicago:20261217T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:aee7c9980e97b536ac6a@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -83,11 +83,40 @@ PRIORITY:5
 URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21721
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[IL] Illinois Commerce Commission Prehearing for 26-0849
+DTSTART;TZID=America/Chicago:20270105T100000
+DTEND;TZID=America/Chicago:20270105T120000
+DTSTAMP:20261230T210435Z
+UID:b957861f38469aeb4ae9@psc-calendar
+CATEGORIES:IL,Evidentiary Hearing
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Evidentia
+ ry Hearing\n\nJan - 2027 5 Illinois Commerce Commission Prehearing for 26-
+ 0849 January 5\, 2027 10:00 AM\n\nSource: https://www.icc.illinois.gov/mee
+ tings/meeting/hearing/151746
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/hearing/151746
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Illinois Commerce Commission Regular Open Meeting
+DTSTART;TZID=America/Chicago:20270105T113000
+DTEND;TZID=America/Chicago:20270105T133000
+DTSTAMP:20261230T210435Z
+UID:67495e20d7e62000669f@psc-calendar
+CATEGORIES:IL,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
+ ing / Commission Meeting\n\nJan - 2027 5 Illinois Commerce Commission Regu
+ lar Open Meeting January 5\, 2027 11:30 AM Chicago - Eighth Floor\, Biland
+ ic Building\n\nSource: https://www.icc.illinois.gov/meetings/meeting/commi
+ ssion-meeting/21755
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21755
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20270105T113000
 DTEND;TZID=America/Chicago:20270105T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:40ccf85367db9c70d075@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -100,12 +129,41 @@ PRIORITY:5
 URL:https://www.icc.illinois.gov/meetings/meeting/commission-meeting/21755
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[IL] Illinois Commerce Commission Hearing for T26-0049
+DTSTART;TZID=America/Chicago:20270105T133000
+DTEND;TZID=America/Chicago:20270105T153000
+DTSTAMP:20261230T210435Z
+UID:11ab4dbaf9207f369280@psc-calendar
+CATEGORIES:IL,Evidentiary Hearing
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Evidentia
+ ry Hearing\n\nJan - 2027 5 Illinois Commerce Commission Hearing for T26-00
+ 49 January 5\, 2027 1:30 PM\n\nSource: https://www.icc.illinois.gov/meetin
+ gs/meeting/case-schedule-event/49605
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/case-schedule-event/4960
+ 5
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IL] Illinois Commerce Commission Prehearing for 26-0872
+DTSTART;TZID=America/Chicago:20270105T153000
+DTEND;TZID=America/Chicago:20270105T173000
+DTSTAMP:20261230T210435Z
+UID:03f03109dd9baf398489@psc-calendar
+CATEGORIES:IL,Evidentiary Hearing
+DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Evidentia
+ ry Hearing\n\nJan - 2027 5 Illinois Commerce Commission Prehearing for 26-
+ 0872 January 5\, 2027 3:30 PM\n\nSource: https://www.icc.illinois.gov/meet
+ ings/meeting/hearing/151794
+PRIORITY:5
+URL:https://www.icc.illinois.gov/meetings/meeting/hearing/151794
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  pitol Avenue Hearing Room A\, First Floor\, Leland Building Springfield\, 
  Illinois 62701
 DTSTART;TZID=America/Chicago:20270121T113000
 DTEND;TZID=America/Chicago:20270121T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:dee26c3ca0ea4e355c8d@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -121,7 +179,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20270204T113000
 DTEND;TZID=America/Chicago:20270204T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:d583d913da4f51357190@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -137,7 +195,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20270211T113000
 DTEND;TZID=America/Chicago:20270211T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:e37fa547edd2e77db20f@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -154,7 +212,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20270225T113000
 DTEND;TZID=America/Chicago:20270225T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:d877ed2846d9f7e73d9d@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -171,7 +229,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20270310T113000
 DTEND;TZID=America/Chicago:20270310T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:3b310ee3cadfdc893912@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -187,7 +245,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20270325T113000
 DTEND;TZID=America/Chicago:20270325T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:0d301d09cab7295fc3b9@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -203,7 +261,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20270408T113000
 DTEND;TZID=America/Chicago:20270408T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:b57dcf22492f142bde79@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -220,7 +278,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20270422T113000
 DTEND;TZID=America/Chicago:20270422T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:b321c0bfd99be4de73f8@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -236,7 +294,7 @@ SUMMARY:[IL] Special Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20270429T113000
 DTEND;TZID=America/Chicago:20270429T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:42025d437760ceb3da6c@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -252,7 +310,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20270506T113000
 DTEND;TZID=America/Chicago:20270506T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:12f0236fd70b6bccc424@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -269,7 +327,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20270520T113000
 DTEND;TZID=America/Chicago:20270520T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:2a94289a176a3b3b21a8@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -285,7 +343,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20270608T113000
 DTEND;TZID=America/Chicago:20270608T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:3a7b94f22fbacb365439@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -302,7 +360,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20270624T113000
 DTEND;TZID=America/Chicago:20270624T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:ddf0c003f3609aa605c1@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -319,7 +377,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20270708T113000
 DTEND;TZID=America/Chicago:20270708T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:ab02fe772691ba3597b5@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -335,7 +393,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20270722T113000
 DTEND;TZID=America/Chicago:20270722T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:e087820ebae0b3c8f740@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -351,7 +409,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20270805T113000
 DTEND;TZID=America/Chicago:20270805T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:060528db612c5fcf4692@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -368,7 +426,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20270818T113000
 DTEND;TZID=America/Chicago:20270818T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:132f293df4c20f336403@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -385,7 +443,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20270902T113000
 DTEND;TZID=America/Chicago:20270902T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:910bbfeae46538b6849f@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -401,7 +459,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20270916T113000
 DTEND;TZID=America/Chicago:20270916T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:31a300882810d15f6ecc@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -418,7 +476,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20270930T113000
 DTEND;TZID=America/Chicago:20270930T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:7df8b65c093e51d11529@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -434,7 +492,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20271014T113000
 DTEND;TZID=America/Chicago:20271014T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:7c8d5457124ca2a3e9e5@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -451,7 +509,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20271028T113000
 DTEND;TZID=America/Chicago:20271028T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:fb8c60d94b739c1f36a1@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -467,7 +525,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20271112T113000
 DTEND;TZID=America/Chicago:20271112T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:7071e9d1a5e27a1eceb0@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -484,7 +542,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20271123T113000
 DTEND;TZID=America/Chicago:20271123T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:5728ad8cb0902616036a@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -500,7 +558,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 160 North L
  aSalle Street Eighth Floor\, Bilandic Building Chicago\, Illinois 60601
 DTSTART;TZID=America/Chicago:20271202T113000
 DTEND;TZID=America/Chicago:20271202T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:ce7d464b082f85c2ead6@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet
@@ -517,7 +575,7 @@ SUMMARY:[IL] Regular Open Meeting Illinois Commerce Commission 527 East Ca
  Illinois 62701
 DTSTART;TZID=America/Chicago:20271216T113000
 DTEND;TZID=America/Chicago:20271216T133000
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:d6a39f16e4e01a8e3a47@psc-calendar
 CATEGORIES:IL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Illinois Commerce Commission (IL)\nType: Open Meet

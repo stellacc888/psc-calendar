@@ -14,7 +14,7 @@ SUMMARY:[NOLA] Joint Utility\, Cable\, Telecommunications and Technology a
  nd Public Works\, Sanitation and Environment Committee - Dec 08\, 2026
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:443e66fafcefbf4359ce@psc-calendar
 CATEGORIES:NOLA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New Orleans City Council Utility Committee (NOLA)
@@ -31,7 +31,7 @@ BEGIN:VEVENT
 SUMMARY:[NOLA] Civil Service Commission Meeting - Dec 11\, 2026
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-DTSTAMP:20261229T173722Z
+DTSTAMP:20261230T210435Z
 UID:e23630d34ee005c74ca4@psc-calendar
 CATEGORIES:NOLA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: New Orleans City Council Utility Committee (NOLA)
@@ -42,5 +42,38 @@ DESCRIPTION:Commission: New Orleans City Council Utility Committee (NOLA)
  iew_id=42&clip_id=5704
 PRIORITY:5
 URL:https://cityofno.granicus.com/AgendaViewer.php?view_id=42&clip_id=5704
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NOLA] Nuisance Hearing - Jan 05\, 2027
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DTSTAMP:20261230T210435Z
+UID:b38c08ea9b9b5b1353f7@psc-calendar
+CATEGORIES:NOLA,Evidentiary Hearing
+DESCRIPTION:Commission: New Orleans City Council Utility Committee (NOLA)
+ \nType: Evidentiary Hearing\n\nThe agenda for Nuisance Hearing dated Tuesd
+ ay\, 05 January 2027 has been published. Access it here: https://cityofno.
+ granicus.com/AgendaViewer.php?view_id=42&amp\;event_id=25077\n\nSource: ht
+ tps://cityofno.granicus.com/AgendaViewer.php?view_id=42&event_id=25077
+PRIORITY:5
+URL:https://cityofno.granicus.com/AgendaViewer.php?view_id=42&event_id=250
+ 77
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NOLA] ABCB Sales Tax Hearing - Jan 05\, 2027
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DTSTAMP:20261230T210435Z
+UID:b8d4f54d6d0bd079eb3b@psc-calendar
+CATEGORIES:NOLA,Evidentiary Hearing
+DESCRIPTION:Commission: New Orleans City Council Utility Committee (NOLA)
+ \nType: Evidentiary Hearing\n\nABCB Sales Tax Hearing The agenda for ABCB 
+ Sales Tax Hearing dated Tuesday\, 05 January 2027 has been published. Acce
+ ss it here: https://cityofno.granicus.com/AgendaViewer.php?view_id=42&amp
+ \;event_id=25076\n\nSource: https://cityofno.granicus.com/AgendaViewer.php
+ ?view_id=42&event_id=25076
+PRIORITY:5
+URL:https://cityofno.granicus.com/AgendaViewer.php?view_id=42&event_id=250
+ 76
 END:VEVENT
 END:VCALENDAR
