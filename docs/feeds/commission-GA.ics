@@ -9,24 +9,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[GA] Administrative Session 12-1-2026
-DTSTART;TZID=America/New_York:20261201T093000
-DTEND;TZID=America/New_York:20261201T113000
-DTSTAMP:20261230T210435Z
-UID:7926cc6a5b893410d4ed@psc-calendar
-CATEGORIES:GA,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: Georgia Public Service Commission (GA)\nType: Open
-  Meeting / Commission Meeting\n\nSource: https://psc.ga.gov/agendas-calend
- ars/commission-calendar/administrative-session-12-1-2026/?date=1796135400
-PRIORITY:5
-URL:https://psc.ga.gov/agendas-calendars/commission-calendar/administrativ
- e-session-12-1-2026/?date=1796135400
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[GA] Administrative Session 12-15-2026
 DTSTART;TZID=America/New_York:20261215T093000
 DTEND;TZID=America/New_York:20261215T113000
-DTSTAMP:20261230T210435Z
+DTSTAMP:20261231T173511Z
 UID:8aa7737defb1970a8cb9@psc-calendar
 CATEGORIES:GA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Georgia Public Service Commission (GA)\nType: Open
@@ -40,7 +26,7 @@ BEGIN:VEVENT
 SUMMARY:[GA] Administrative Session 1-5-2027
 DTSTART;TZID=America/New_York:20270105T093000
 DTEND;TZID=America/New_York:20270105T113000
-DTSTAMP:20261230T210435Z
+DTSTAMP:20261231T173511Z
 UID:78aa9db4459ae018d06c@psc-calendar
 CATEGORIES:GA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Georgia Public Service Commission (GA)\nType: Open
