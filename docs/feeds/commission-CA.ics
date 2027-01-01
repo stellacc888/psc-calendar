@@ -9,25 +9,25 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[CA] 2026 Voting Meetings: 12/17/2026 San Francisco
-DTSTART;VALUE=DATE:20261217
-DTEND;VALUE=DATE:20261218
-DTSTAMP:20261231T173511Z
-UID:264357a2a8eb1b6d7eb2@psc-calendar
+SUMMARY:[CA] 2027 Voting Meetings: 1/14/2027 San Francisco
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+DTSTAMP:20270101T174837Z
+UID:8d16be2f6d528cde2fe5@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
-  Open Meeting / Commission Meeting\n\n12/07/26 | 12/17/2026 San Francisco 
- | 3592\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-repo
- rting/cpuc-voting-meetings/2026-voting-meetings
+  Open Meeting / Commission Meeting\n\n1/4/2027 | 1/14/2027 San Francisco |
+  3593\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-repor
+ ting/cpuc-voting-meetings/{year}-voting-meetings
 PRIORITY:5
 URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
- ing-meetings/2026-voting-meetings
+ ing-meetings/{year}-voting-meetings
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 01-14-27
 DTSTART;TZID=America/Los_Angeles:20270114T110000
 DTEND;TZID=America/Los_Angeles:20270114T130000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:3221744e7fdc72fa0dab@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -40,10 +40,25 @@ URL:https://www.cpuc.ca.gov/events-and-meetings/cpuc-voting-meeting-01-14-
  27
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 2/4/2027 San Francisco
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+DTSTAMP:20270101T174837Z
+UID:6aa21a748763c478a467@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n1/25/2027 | 2/4/2027 San Francisco |
+  3594\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-repor
+ ting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 02-04-27
 DTSTART;TZID=America/Los_Angeles:20270204T110000
 DTEND;TZID=America/Los_Angeles:20270204T130000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:faa67f1d239e54a254d7@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -56,10 +71,25 @@ URL:https://www.cpuc.ca.gov/events-and-meetings/cpuc-voting-meeting-02-04-
  27
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 2/25/2027 San Francisco
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+DTSTAMP:20270101T174837Z
+UID:b9f4b45d299663f7dce5@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n2/12/2027 Monday Holiday | 2/25/2027
+  San Francisco | 3595\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transp
+ arency-and-reporting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 02-25-27
 DTSTART;TZID=America/Los_Angeles:20270225T110000
 DTEND;TZID=America/Los_Angeles:20270225T130000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:96957c03e682806e7ab6@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -72,10 +102,25 @@ URL:https://www.cpuc.ca.gov/events-and-meetings/cpuc-voting-meeting-02-25-
  27
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 3/11/2027 San Francisco
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+DTSTAMP:20270101T174837Z
+UID:c86dad1376807ddaba2d@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n3/1/2027 | 3/11/2027 San Francisco |
+  3596\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-repor
+ ting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 03-11-27
 DTSTART;TZID=America/Los_Angeles:20270311T110000
 DTEND;TZID=America/Los_Angeles:20270311T130000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:1501c1af2f80fc382034@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -91,7 +136,7 @@ BEGIN:VEVENT
 SUMMARY:[CA] Low Income Oversight Board Quarterly Meeting 03-25-27
 DTSTART;TZID=America/Los_Angeles:20270325T090000
 DTEND;TZID=America/Los_Angeles:20270325T110000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:1953c536a10f319a4e28@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -106,10 +151,25 @@ URL:https://www.cpuc.ca.gov/events-and-meetings/low-income-oversight-board
  -quarterly-meeting-03-25-27
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 4/1/2027 San Francisco
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+DTSTAMP:20270101T174837Z
+UID:a36b877d18ab9db6685c@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n3/22/2027 | 4/1/2027 San Francisco |
+  3597\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-repor
+ ting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 04-01-27
 DTSTART;TZID=America/Los_Angeles:20270401T110000
 DTEND;TZID=America/Los_Angeles:20270401T130000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:a10e51a050ba79707dc2@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -122,10 +182,25 @@ URL:https://www.cpuc.ca.gov/events-and-meetings/cpuc-voting-meeting-04-01-
  27
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 4/22/2027 **Travel
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+DTSTAMP:20270101T174837Z
+UID:263b1d461a17fd4aea08@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n4/12/2027 | 4/22/2027 **Travel | 359
+ 8\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting
+ /cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 04-22-27
 DTSTART;TZID=America/Los_Angeles:20270422T110000
 DTEND;TZID=America/Los_Angeles:20270422T130000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:b29702a099d06b683045@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -137,10 +212,25 @@ URL:https://www.cpuc.ca.gov/events-and-meetings/cpuc-voting-meeting-04-22-
  27
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 5/13/2027 San Francisco
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+DTSTAMP:20270101T174837Z
+UID:52519dd50ed9de1b248b@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n5/3/2027 | 5/13/2027 San Francisco |
+  3599\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-repor
+ ting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 05-13-27
 DTSTART;TZID=America/Los_Angeles:20270513T110000
 DTEND;TZID=America/Los_Angeles:20270513T130000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:841c70f0ffb14f66eda7@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -153,10 +243,25 @@ URL:https://www.cpuc.ca.gov/events-and-meetings/cpuc-voting-meeting-05-13-
  27
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 6/3/2027 San Francisco
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+DTSTAMP:20270101T174837Z
+UID:9c0790a3cdac618e8a15@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n5/24/2027 | 6/3/2027 San Francisco |
+  3600\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-repor
+ ting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:[CA] CPUC Voting Meeting 06-03-27
 DTSTART;TZID=America/Los_Angeles:20270603T110000
 DTEND;TZID=America/Los_Angeles:20270603T130000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:3e88e268a965e3e84e28@psc-calendar
 CATEGORIES:CA,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
@@ -167,5 +272,155 @@ DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
 PRIORITY:5
 URL:https://www.cpuc.ca.gov/events-and-meetings/cpuc-voting-meeting-06-03-
  27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 6/24/2027 **Travel
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+DTSTAMP:20270101T174837Z
+UID:ef3eecf0071efc0df40e@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n6/14/2027 | 6/24/2027 **Travel | 360
+ 1\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting
+ /cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 7/15/2027 San Francisco
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+DTSTAMP:20270101T174837Z
+UID:30d4daea4a022d18e08c@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n7/2/2027 Monday Holiday | 7/15/2027 
+ San Francisco | 3602\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transpa
+ rency-and-reporting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 8/5/2027 San Francisco
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+DTSTAMP:20270101T174837Z
+UID:90473548a37e680e44ea@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n7/26/2027 | 8/5/2027 San Francisco |
+  3603\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-repor
+ ting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 8/26/2027 San Francisco
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+DTSTAMP:20270101T174837Z
+UID:e918837c81a52b57f9a4@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n8/16/2027 | 8/26/2027 San Francisco 
+ | 3604\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-repo
+ rting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 9/16/2027 **Travel
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+DTSTAMP:20270101T174837Z
+UID:f7fa9d6d60006fb125ce@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n9/3/2027 Monday Holiday | 9/16/2027 
+ **Travel | 3605\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency
+ -and-reporting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 10/7/2027 **Travel
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+DTSTAMP:20270101T174837Z
+UID:f07cd44899e32b3eca9d@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n9/27/2027 | 10/7/2027 **Travel | 360
+ 6\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting
+ /cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 10/28/2027 **Travel Sacramento
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+DTSTAMP:20270101T174837Z
+UID:ced35303d8453ef2c9fb@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n10/18/2027 | 10/28/2027 **Travel Sac
+ ramento | 3607\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-
+ and-reporting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 11/18/2027 San Francisco
+DTSTART;VALUE=DATE:20271118
+DTEND;VALUE=DATE:20271119
+DTSTAMP:20270101T174837Z
+UID:e8fb5dcd86a2bafeffa9@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n11/8/2027 | 11/18/2027 San Francisco
+  | 3608\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-rep
+ orting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 12/2/2027 San Francisco
+DTSTART;VALUE=DATE:20271202
+DTEND;VALUE=DATE:20271203
+DTSTAMP:20270101T174837Z
+UID:978b4d1bf3c6cc2e4661@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n11/22/2027 | 12/2/2027 San Francisco
+  | 3609\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-rep
+ orting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[CA] 2027 Voting Meetings: 12/16/2027 San Francisco
+DTSTART;VALUE=DATE:20271216
+DTEND;VALUE=DATE:20271217
+DTSTAMP:20270101T174837Z
+UID:820e4143f0c3c2e76e36@psc-calendar
+CATEGORIES:CA,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: California Public Utilities Commission (CA)\nType:
+  Open Meeting / Commission Meeting\n\n12/6/2027 | 12/16/2027 San Francisco
+  | 3610\n\nSource: https://www.cpuc.ca.gov/about-cpuc/transparency-and-rep
+ orting/cpuc-voting-meetings/{year}-voting-meetings
+PRIORITY:5
+URL:https://www.cpuc.ca.gov/about-cpuc/transparency-and-reporting/cpuc-vot
+ ing-meetings/{year}-voting-meetings
 END:VEVENT
 END:VCALENDAR

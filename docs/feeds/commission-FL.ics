@@ -9,70 +9,14 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[FL] Docket 20260143: Petition for determination of need for Avon 
- Park to Vandolah transmission line in Highlands and Hardee Counties\, by D
- uke Energy Florida\, LLC
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-DTSTAMP:20261231T173511Z
-UID:528cf4af2b9ad63bef04@psc-calendar
+SUMMARY:[FL] Friday\, January 01\, 2027 HOLIDAY: New Year's Day
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20270101T174837Z
+UID:bacf734365eb5452f7e7@psc-calendar
 CATEGORIES:FL,Evidentiary Hearing
 DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
- entiary Hearing\nDocket: 20260143\n\nWednesday\, December 02\, 2026 Event 
- type: Hearing Time : 09:30 AM Location: E 148 - Tallahassee | | | Docket N
- o : 20260143 \; Title: Petition for determination of need for Avon Park to
-  Vandolah transmission line in Highlands and Hardee Counties\, by Duke Ene
- rgy Florida\, LLC. | All Commissioners\n\nSource: https://www.floridapsc.c
- om/watch-archive-psc-events
-PRIORITY:5
-URL:https://www.floridapsc.com/watch-archive-psc-events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FL] Docket 20260026: Application for rate increase by Florida Cit
- y Gas
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-DTSTAMP:20261231T173511Z
-UID:6bafc75508618e71d0e7@psc-calendar
-CATEGORIES:FL,Evidentiary Hearing
-DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
- entiary Hearing\nDocket: 20260026\n\nTuesday\, December 15\, 2026 Event ty
- pe: Special Agenda Special Agenda Time : Immediately following previous ev
- ent Location: E 148 - Tallahassee | | | Docket No : 20260026 \; Title: App
- lication for rate increase by Florida City Gas. | All Commissioners\n\nSou
- rce: https://www.floridapsc.com/watch-archive-psc-events
-PRIORITY:5
-URL:https://www.floridapsc.com/watch-archive-psc-events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FL] Docket 20260143: Petition for determination of need for Avon 
- Park to Vandolah transmission line in Highlands and Hardee Counties\, by D
- uke Energy Florida\, LLC
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-DTSTAMP:20261231T173511Z
-UID:bb1fdfa38aa5df1a01b1@psc-calendar
-CATEGORIES:FL,Evidentiary Hearing
-DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
- entiary Hearing\nDocket: 20260143\n\nTuesday\, December 15\, 2026 Event ty
- pe: Special Agenda Special Agenda Time : Immediately following previous ev
- ent Location: E 148 - Tallahassee | | | Docket No : 20260143 \; Title: Pet
- ition for determination of need for Avon Park to Vandolah transmission lin
- e in Highlands and Hardee Counties\, by Duke Energy Florida\, LLC. | All C
- ommissioners\n\nSource: https://www.floridapsc.com/watch-archive-psc-event
- s
-PRIORITY:5
-URL:https://www.floridapsc.com/watch-archive-psc-events
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[FL] Friday\, December 25\, 2026 HOLIDAY: Christmas Day
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
-DTSTAMP:20261231T173511Z
-UID:7e3b9c42ccced801e948@psc-calendar
-CATEGORIES:FL,Evidentiary Hearing
-DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
- entiary Hearing\n\nFriday\, December 25\, 2026 HOLIDAY: Christmas Day | | 
+ entiary Hearing\n\nFriday\, January 01\, 2027 HOLIDAY: New Year's Day | | 
  | |\n\nSource: https://www.floridapsc.com/schedule-of-events
 PRIORITY:5
 URL:https://www.floridapsc.com/schedule-of-events
@@ -81,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:[FL] Commission Conference
 DTSTART;TZID=America/New_York:20270112T090000
 DTEND;TZID=America/New_York:20270112T110000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:cbb5177f0c16628d500e@psc-calendar
 CATEGORIES:FL,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Open
@@ -89,5 +33,35 @@ DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Open
  aViewer.php?view_id=2&event_id=2931
 PRIORITY:5
 URL:https://psc-fl.granicus.com/AgendaViewer.php?view_id=2&event_id=2931
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FL] Docket 20260086: Application for staff-assisted rate case in 
+ St. Johns County\, by Wildwood Water Company
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+DTSTAMP:20270101T174837Z
+UID:ee9eb23c6168c5daa5bb@psc-calendar
+CATEGORIES:FL,Evidentiary Hearing
+DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
+ entiary Hearing\nDocket: 20260086\n\nWednesday\, January 13\, 2027 Event t
+ ype: Customer Meeting - Virtual Time : 10:00 AM Location: E 148 - Tallahas
+ see | | | Docket No : 20260086 \; Title: Application for staff-assisted ra
+ te case in St. Johns County\, by Wildwood Water Company. | Staff\n\nSource
+ : https://www.floridapsc.com/watch-archive-psc-events
+PRIORITY:5
+URL:https://www.floridapsc.com/watch-archive-psc-events
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[FL] Monday\, January 18\, 2027 HOLIDAY: Martin Luther King
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+DTSTAMP:20270101T174837Z
+UID:b99f263d1c3e02ded1c9@psc-calendar
+CATEGORIES:FL,Evidentiary Hearing
+DESCRIPTION:Commission: Florida Public Service Commission (FL)\nType: Evid
+ entiary Hearing\n\nMonday\, January 18\, 2027 HOLIDAY: Martin Luther King 
+ | | | |\n\nSource: https://www.floridapsc.com/schedule-of-events
+PRIORITY:5
+URL:https://www.floridapsc.com/schedule-of-events
 END:VEVENT
 END:VCALENDAR

@@ -9,12 +9,12 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[AL] Upcoming Hearings Hearings scheduled from 12/31/2026 through 
- 1/31/2027 No Hearings Scheduled
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-DTSTAMP:20261231T173511Z
-UID:4f3262c880bfee0e8be0@psc-calendar
+SUMMARY:[AL] Upcoming Hearings Hearings scheduled from 1/1/2027 through 2/
+ 1/2027 No Hearings Scheduled
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+DTSTAMP:20270101T174837Z
+UID:ccf925517ba286f8d863@psc-calendar
 CATEGORIES:AL,Evidentiary Hearing
 DESCRIPTION:Commission: Alabama Public Service Commission (AL)\nType: Evid
  entiary Hearing\n\nSource: https://www.pscpublicaccess.alabama.gov/pscpubl

@@ -9,36 +9,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[IN] LOCAL TIME\, in the IURC Conference Center
-DTSTART;TZID=America/Indiana/Indianapolis:20261202T100000
-DTEND;TZID=America/Indiana/Indianapolis:20261202T120000
-DTSTAMP:20261231T173511Z
-UID:830f9dcff2395cc9b717@psc-calendar
-CATEGORIES:IN,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Open Meeting / Commission Meeting\n\nSource: https://www.in.gov/iurc/files
- /Final%20Agenda 12-02-2026.pdf
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Final%20Agenda 12-02-2026.pdf
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[IN] Conference to be held on LOCAL TIME\, IURC
-DTSTART;TZID=America/Indiana/Indianapolis:20261202T100000
-DTEND;TZID=America/Indiana/Indianapolis:20261202T120000
-DTSTAMP:20261231T173511Z
-UID:c8deb7e9916db17a25f8@psc-calendar
-CATEGORIES:IN,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
- Open Meeting / Commission Meeting\n\nSource: https://www.in.gov/iurc/files
- /Final%20Agenda 12-02-2026.pdf
-PRIORITY:5
-URL:https://www.in.gov/iurc/files/Final%20Agenda 12-02-2026.pdf
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[IN] LOCAL TIME\, in the IURC Hearing Room\, Lower
 DTSTART;TZID=America/Indiana/Indianapolis:20261209T100000
 DTEND;TZID=America/Indiana/Indianapolis:20261209T120000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:677e76b1e2dc643869ad@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -51,7 +25,7 @@ BEGIN:VEVENT
 SUMMARY:[IN] Conference to be held on LOCAL TIME\, IURC
 DTSTART;TZID=America/Indiana/Indianapolis:20261209T100000
 DTEND;TZID=America/Indiana/Indianapolis:20261209T120000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:d81928341d88fed82f3f@psc-calendar
 CATEGORIES:IN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -64,7 +38,7 @@ BEGIN:VEVENT
 SUMMARY:[IN] Conference to be held on LOCAL TIME\, IURC
 DTSTART;TZID=America/Indiana/Indianapolis:20261216T100000
 DTEND;TZID=America/Indiana/Indianapolis:20261216T120000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:013d1289e73379c7358b@psc-calendar
 CATEGORIES:IN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -77,7 +51,7 @@ BEGIN:VEVENT
 SUMMARY:[IN] LOCAL TIME\, in the IURC Hearing Room\, Lower
 DTSTART;TZID=America/Indiana/Indianapolis:20261221T143000
 DTEND;TZID=America/Indiana/Indianapolis:20261221T163000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:b354e6d5179119ea59d0@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -90,7 +64,7 @@ BEGIN:VEVENT
 SUMMARY:[IN] Conference to be held on LOCAL TIME\, IURC Hearing
 DTSTART;TZID=America/Indiana/Indianapolis:20261221T143000
 DTEND;TZID=America/Indiana/Indianapolis:20261221T163000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:9dab004c52100c880676@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -103,7 +77,7 @@ BEGIN:VEVENT
 SUMMARY:[IN] Conference to be held on LOCAL TIME\, IURC
 DTSTART;TZID=America/Indiana/Indianapolis:20261230T100000
 DTEND;TZID=America/Indiana/Indianapolis:20261230T120000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:50c338582de7cb2b566a@psc-calendar
 CATEGORIES:IN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -115,18 +89,18 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:[IN] Executive Session Meeting (Cause No. 46038) 9:00 a.m. | India
  na Government Center North Building\, IURC Boardroom in Indianapolis\, IN 
- Public Notice posted on 12.28.26
+ Public Notice posted on 12.28.26 | Minutes
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:16459d832a68d3aa1b5c@psc-calendar
 CATEGORIES:IN,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
  Open Meeting / Commission Meeting\nDocket: 46038\n\nDecember 31\, 2026 –
   Executive Session Meeting (Cause No. 46038) 9:00 a.m. | Indiana Governmen
  t Center North Building\, IURC Boardroom in Indianapolis\, IN Public Notic
- e posted on 12.28.26\n\nSource: https://www.in.gov/iurc/files/46038 Execut
- ive Session 12-31-2026_Public Notice.pdf
+ e posted on 12.28.26 | Minutes\n\nSource: https://www.in.gov/iurc/files/46
+ 038 Executive Session 12-31-2026_Public Notice.pdf
 PRIORITY:5
 URL:https://www.in.gov/iurc/files/46038 Executive Session 12-31-2026_Publi
  c Notice.pdf
@@ -138,7 +112,7 @@ SUMMARY:[IN] PETITION OF INDIANA NATURAL GAS CORPORATION FOR APPROVAL OF C
   hearing is co
 DTSTART;TZID=America/Indiana/Indianapolis:20270104T093000
 DTEND;TZID=America/Indiana/Indianapolis:20270104T113000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:ff147dbcf0ee1fae4c09@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -156,7 +130,7 @@ SUMMARY:[IN] PETITION OF MIDWEST NATURAL GAS CORPORATION FOR APPROVAL OF C
   hearing is co
 DTSTART;TZID=America/Indiana/Indianapolis:20270104T100000
 DTEND;TZID=America/Indiana/Indianapolis:20270104T120000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:6578bb45b0e42d4a23b1@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -174,7 +148,7 @@ SUMMARY:[IN] PETITION OF SOUTHERN INDIANA GAS AND ELECTRIC COMPANY D/B/A C
  RDER OF THE COM
 DTSTART;TZID=America/Indiana/Indianapolis:20270105T100000
 DTEND;TZID=America/Indiana/Indianapolis:20270105T120000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:f2758e8897f7a9d55e9a@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -192,7 +166,7 @@ SUMMARY:[IN] PETITION OF SYCAMORE GAS COMPANY FOR APPROVAL OF CHANGES IN I
  L 2027 (Cause
 DTSTART;TZID=America/Indiana/Indianapolis:20270105T103000
 DTEND;TZID=America/Indiana/Indianapolis:20270105T123000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:78c70c012da8cde4dedd@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -210,7 +184,7 @@ SUMMARY:[IN] VERIFIED PETITION OF NORTHERN INDIANA PUBLIC SERVICE COMPANY
  PLACE FOR THE
 DTSTART;TZID=America/Indiana/Indianapolis:20270105T110000
 DTEND;TZID=America/Indiana/Indianapolis:20270105T130000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:4b25f20e3ba7194b94bd@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -228,7 +202,7 @@ SUMMARY:[IN] VERIFIED PETITION OF SYCAMORE GAS COMPANY FOR (1) AN ADJUSTME
  LAN COSTS AL
 DTSTART;TZID=America/Indiana/Indianapolis:20270106T113000
 DTEND;TZID=America/Indiana/Indianapolis:20270106T133000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:d9002e48cc0e073b27a5@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -246,7 +220,7 @@ SUMMARY:[IN] VERIFIED PETITION OF INDIANA GAS COMPANY\, INC. D/B/A CENTERP
  Y OF 80% OF
 DTSTART;TZID=America/Indiana/Indianapolis:20270107T133000
 DTEND;TZID=America/Indiana/Indianapolis:20270107T153000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:19f72250e4fd02268954@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -264,7 +238,7 @@ SUMMARY:[IN] VERIFIED PETITION OF SOUTHERN INDIANA GAS AND ELECTRIC COMPAN
   TIMELY REC
 DTSTART;TZID=America/Indiana/Indianapolis:20270107T133000
 DTEND;TZID=America/Indiana/Indianapolis:20270107T153000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:48901bb73247c2933954@psc-calendar
 CATEGORIES:IN,Evidentiary Hearing
 DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
@@ -274,5 +248,43 @@ LOCATION:IGCN\, HR 001
 PRIORITY:5
 URL:https://www.in.gov/iurc/docketed-cases/find-a-docketed-case/weekly-hea
  rings
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IN] & 24\, 2024 – Executive Session Meetings (Cybersecurity Bri
+ efings) PNC Building\, IURC Boardroom in Indianapolis\, IN Public Notice p
+ osted on 9.19.24 | Minutes
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+DTSTAMP:20270101T174837Z
+UID:1df275e3ee90252d1f5e@psc-calendar
+CATEGORIES:IN,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
+ Open Meeting / Commission Meeting\n\nSeptember 23 & 24\, 2024 – Executiv
+ e Session Meetings (Cybersecurity Briefings) PNC Building\, IURC Boardroom
+  in Indianapolis\, IN Public Notice posted on 9.19.24 | Minutes\n\nSource:
+  https://www.in.gov/dA/dd0e04c6da/2024-Cybersecurity-Briefings_Public-Noti
+ ce.pdf?language_id=1
+PRIORITY:5
+URL:https://www.in.gov/dA/dd0e04c6da/2024-Cybersecurity-Briefings_Public-N
+ otice.pdf?language_id=1
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[IN] & \, 7\, and 16\, 2026 – Executive Session Meetings (Cybers
+ ecurity Briefings) PNC Building\, IURC Boardroom in Indianapolis\, IN Publ
+ ic Notice posted on 9.28.26 | Minutes
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+DTSTAMP:20270101T174837Z
+UID:9bd32ca75b1ef2cbfeae@psc-calendar
+CATEGORIES:IN,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Indiana Utility Regulatory Commission (IN)\nType: 
+ Open Meeting / Commission Meeting\n\nSeptember 30 & October 1\, 7\, and 16
+ \, 2026 – Executive Session Meetings (Cybersecurity Briefings) PNC Build
+ ing\, IURC Boardroom in Indianapolis\, IN Public Notice posted on 9.28.26 
+ | Minutes\n\nSource: https://www.in.gov/iurc/files/Public%20Notice_2026 Cy
+ bersecurity Briefings\, 9.28.26.pdf
+PRIORITY:5
+URL:https://www.in.gov/iurc/files/Public%20Notice_2026 Cybersecurity Brief
+ ings, 9.28.26.pdf
 END:VEVENT
 END:VCALENDAR

@@ -9,58 +9,70 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[MO] Agenda Meeting ( Room 310 and via WebEx)
-DTSTART;TZID=America/Chicago:20261202T110000
-DTEND;TZID=America/Chicago:20261202T130000
-DTSTAMP:20261231T173511Z
-UID:8886972d83ce960038df@psc-calendar
+SUMMARY:[MO] Agenda Meeting ( Hahn\, Kayla)
+DTSTART;TZID=America/Chicago:20270107T100000
+DTEND;TZID=America/Chicago:20270107T120000
+DTSTAMP:20270101T174837Z
+UID:ff2131c009751734314e@psc-calendar
 CATEGORIES:MO,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Missouri Public Service Commission (MO)\nType: Ope
- n Meeting / Commission Meeting\n\nAdj 11:00am Agenda Meeting ( Room 310 an
- d via WebEx )\n\nSource: https://psc.mo.gov/Calendars.aspx?Selected=Hearin
- gs
+ n Meeting / Commission Meeting\n\nKH 10:00am Agenda Meeting ( Hahn\, Kayla
+  )\n\nSource: https://psc.mo.gov/Calendars.aspx?Selected=Hearings
 PRIORITY:5
 URL:https://psc.mo.gov/Calendars.aspx?Selected=Hearings
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[MO] Public Meeting with SPP ( Hearing Room 310 and via WebEx)
-DTSTART;TZID=America/Chicago:20261202T130000
-DTEND;TZID=America/Chicago:20261202T150000
-DTSTAMP:20261231T173511Z
-UID:81a19c1259ab8e5360e7@psc-calendar
+SUMMARY:[MO] Agenda Meeting ( Hahn\, Kayla)
+DTSTART;TZID=America/Chicago:20270113T110000
+DTEND;TZID=America/Chicago:20270113T130000
+DTSTAMP:20270101T174837Z
+UID:c148c1ec79d62dcd3bb2@psc-calendar
 CATEGORIES:MO,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Missouri Public Service Commission (MO)\nType: Ope
- n Meeting / Commission Meeting\n\nAdj 1:00pm Public Meeting with SPP ( Hea
- ring Room 310 and via WebEx )\n\nSource: https://psc.mo.gov/Calendars.aspx
- ?Selected=Hearings
+ n Meeting / Commission Meeting\n\nKH 11:00am Agenda Meeting ( Hahn\, Kayla
+  )\n\nSource: https://psc.mo.gov/Calendars.aspx?Selected=Hearings
 PRIORITY:5
 URL:https://psc.mo.gov/Calendars.aspx?Selected=Hearings
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[MO] Public Meeting with MISO ( Hearing Room 310 and via WebEx)
-DTSTART;TZID=America/Chicago:20261209T090000
-DTEND;TZID=America/Chicago:20261209T110000
-DTSTAMP:20261231T173511Z
-UID:ddb16998af614a74dbdb@psc-calendar
+SUMMARY:[MO] OX-2027-0119 - Staff Assisted Rate Case Procedure in 20 CSR 4
+ 240-10.075 - Rulemaking Hearing ( Dippell - GOB Room 310)
+DTSTART;TZID=America/Chicago:20270113T130000
+DTEND;TZID=America/Chicago:20270113T150000
+DTSTAMP:20270101T174837Z
+UID:73c16de0e8ba36bd8d79@psc-calendar
+CATEGORIES:MO,Evidentiary Hearing
+DESCRIPTION:Commission: Missouri Public Service Commission (MO)\nType: Evi
+ dentiary Hearing\nDocket: OX-2027-0119\n\nAdj 1:00pm OX-2027-0119 - Staff 
+ Assisted Rate Case Procedure in 20 CSR 4240-10.075 - Rulemaking Hearing ( 
+ Dippell - GOB Room 310 )\n\nSource: https://efis.psc.mo.gov/Display/OX-202
+ 7-0119
+PRIORITY:5
+URL:https://efis.psc.mo.gov/Display/OX-2027-0119
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MO] Agenda Meeting ( Hahn\, Kayla)
+DTSTART;TZID=America/Chicago:20270120T110000
+DTEND;TZID=America/Chicago:20270120T130000
+DTSTAMP:20270101T174837Z
+UID:75d03e9f0fb9b4bde553@psc-calendar
 CATEGORIES:MO,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Missouri Public Service Commission (MO)\nType: Ope
- n Meeting / Commission Meeting\n\nAdj 9:00am Public Meeting with MISO ( He
- aring Room 310 and via WebEx )\n\nSource: https://psc.mo.gov/Calendars.asp
- x?Selected=Hearings
+ n Meeting / Commission Meeting\n\nKH 11:00am Agenda Meeting ( Hahn\, Kayla
+  )\n\nSource: https://psc.mo.gov/Calendars.aspx?Selected=Hearings
 PRIORITY:5
 URL:https://psc.mo.gov/Calendars.aspx?Selected=Hearings
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[MO] Agenda Meeting ( Room 310 and via WebEx)
-DTSTART;TZID=America/Chicago:20261209T110000
-DTEND;TZID=America/Chicago:20261209T130000
-DTSTAMP:20261231T173511Z
-UID:a001d510fcaa72baea7a@psc-calendar
+SUMMARY:[MO] Agenda Meeting ( Hahn\, Kayla)
+DTSTART;TZID=America/Chicago:20270127T110000
+DTEND;TZID=America/Chicago:20270127T130000
+DTSTAMP:20270101T174837Z
+UID:a19159e90207481c0296@psc-calendar
 CATEGORIES:MO,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Missouri Public Service Commission (MO)\nType: Ope
- n Meeting / Commission Meeting\n\nAdj 11:00am Agenda Meeting ( Room 310 an
- d via WebEx )\n\nSource: https://psc.mo.gov/Calendars.aspx?Selected=Hearin
- gs
+ n Meeting / Commission Meeting\n\nKH 11:00am Agenda Meeting ( Hahn\, Kayla
+  )\n\nSource: https://psc.mo.gov/Calendars.aspx?Selected=Hearings
 PRIORITY:5
 URL:https://psc.mo.gov/Calendars.aspx?Selected=Hearings
 END:VEVENT

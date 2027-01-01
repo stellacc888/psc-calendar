@@ -9,67 +9,58 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[OK] Commission meeting
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
-DTSTAMP:20261231T173511Z
-UID:470067c63137e32f6658@psc-calendar
+SUMMARY:[OK] Agenda Watch Now
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DTSTAMP:20270101T174837Z
+UID:a3b460cb8d3af2ffc6be@psc-calendar
 CATEGORIES:OK,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Oklahoma Corporation Commission (OK)\nType: Open M
- eeting / Commission Meeting\n\nDecember 9\, 2026 Wednesday 1:30 p.m. | Reg
- ular Meeting (cont. to 12/10/2026 1:15 p.m.) | Agenda Recording (pt. 1)\n
- \nSource: https://oklahoma.gov/content/dam/ok/en/occ/documents/ajls/jls-co
- urts/court-clerk/meetings/2026/2026-12-09-regular-meeting-agenda.pdf
+ eeting / Commission Meeting\n\nJanuary 5\, 2027 Tuesday 10:30 a.m. | Speci
+ al Meeting | Agenda Watch Now\n\nSource: https://oklahoma.gov/content/dam/
+ ok/en/occ/documents/ajls/jls-courts/court-clerk/meetings/2027/2027-01-05-%
+ 201030am%20Special%20Meeting.pdf
 PRIORITY:5
 URL:https://oklahoma.gov/content/dam/ok/en/occ/documents/ajls/jls-courts/c
- ourt-clerk/meetings/2026/2026-12-09-regular-meeting-agenda.pdf
+ ourt-clerk/meetings/2027/2027-01-05-%201030am%20Special%20Meeting.pdf
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[OK] Commission meeting
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-DTSTAMP:20261231T173511Z
-UID:bbb74f9fc267628aa20e@psc-calendar
+SUMMARY:[OK] 2027 Commission Meetings: January 7\, 2027
+DTSTART;TZID=America/Chicago:20270107T133000
+DTEND;TZID=America/Chicago:20270107T153000
+DTSTAMP:20270101T174837Z
+UID:0be0529882b8ca416a2d@psc-calendar
 CATEGORIES:OK,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Oklahoma Corporation Commission (OK)\nType: Open M
- eeting / Commission Meeting\n\nDecember 10\, 2026 Thursday 1:15 p.m. | Reg
- ular Meeting (cont. from 12/09/2026 1:30 p.m.) | Agenda Recording (pt. 2)
- \n\nSource: https://oklahoma.gov/content/dam/ok/en/occ/documents/ajls/jls-
- courts/court-clerk/meetings/2026/2026-12-09-regular-meeting-agenda.pdf
+ eeting / Commission Meeting\n\nJanuary 7\, 2027 | 1:30 pm | |\n\nSource: h
+ ttps://oklahoma.gov/occ/public-meetings/2027-commission-meetings.html
 PRIORITY:5
-URL:https://oklahoma.gov/content/dam/ok/en/occ/documents/ajls/jls-courts/c
- ourt-clerk/meetings/2026/2026-12-09-regular-meeting-agenda.pdf
+URL:https://oklahoma.gov/occ/public-meetings/2027-commission-meetings.html
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[OK] Commission meeting
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-DTSTAMP:20261231T173511Z
-UID:293c006ae64895899077@psc-calendar
+SUMMARY:[OK] 2027 Commission Meetings: January 12\, 2027
+DTSTART;TZID=America/Chicago:20270112T133000
+DTEND;TZID=America/Chicago:20270112T153000
+DTSTAMP:20270101T174837Z
+UID:7651ae62dd1efcb86d21@psc-calendar
 CATEGORIES:OK,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Oklahoma Corporation Commission (OK)\nType: Open M
- eeting / Commission Meeting\n\nDecember 16\, 2026 Wednesday 10:00 a.m. | S
- pecial Meeting | Agenda Recording\n\nSource: https://oklahoma.gov/content/
- dam/ok/en/occ/documents/ajls/jls-courts/court-clerk/meetings/2026/2026-12-
- 16-special-meeting-agenda.pdf
+ eeting / Commission Meeting\n\nJanuary 12\, 2027 | 1:30 pm | |\n\nSource: 
+ https://oklahoma.gov/occ/public-meetings/2027-commission-meetings.html
 PRIORITY:5
-URL:https://oklahoma.gov/content/dam/ok/en/occ/documents/ajls/jls-courts/c
- ourt-clerk/meetings/2026/2026-12-16-special-meeting-agenda.pdf
+URL:https://oklahoma.gov/occ/public-meetings/2027-commission-meetings.html
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[OK] Commission meeting
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-DTSTAMP:20261231T173511Z
-UID:93024ff59b1c10af2a77@psc-calendar
+SUMMARY:[OK] 2027 Commission Meetings: January 27\, 2027
+DTSTART;TZID=America/Chicago:20270127T133000
+DTEND;TZID=America/Chicago:20270127T153000
+DTSTAMP:20270101T174837Z
+UID:7e7001c47e5633051bcc@psc-calendar
 CATEGORIES:OK,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Oklahoma Corporation Commission (OK)\nType: Open M
- eeting / Commission Meeting\n\nDecember 22\, 2026 Tuesday 1:30 p.m. | Regu
- lar Meeting | Agenda Recording\n\nSource: https://oklahoma.gov/content/dam
- /ok/en/occ/documents/ajls/jls-courts/court-clerk/meetings/2026/2026-12-22-
- regular-meeting-agenda.pdf
+ eeting / Commission Meeting\n\nJanuary 27\, 2027 | 1:30 pm | |\n\nSource: 
+ https://oklahoma.gov/occ/public-meetings/2027-commission-meetings.html
 PRIORITY:5
-URL:https://oklahoma.gov/content/dam/ok/en/occ/documents/ajls/jls-courts/c
- ourt-clerk/meetings/2026/2026-12-22-regular-meeting-agenda.pdf
+URL:https://oklahoma.gov/occ/public-meetings/2027-commission-meetings.html
 END:VEVENT
 END:VCALENDAR

@@ -9,31 +9,46 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[NE] 11 Jan Hearing – B-2189 – Reasons to Love\, LLC Location:
-  Commission Hearing Room 9:00am
-DTSTART:20270111T150000Z
-DTEND:20270111T170000Z
-DTSTAMP:20261231T173511Z
-UID:8eef22578e86cc31cd46@psc-calendar
-CATEGORIES:NE,Evidentiary Hearing
-DESCRIPTION:Commission: Nebraska Public Service Commission (NE)\nType: Evi
- dentiary Hearing\n\nSource: https://psc.nebraska.gov/hearing-b-2189-reason
- s-love-llc
+SUMMARY:[NE] 05 Jan Commission Meeting Location: Commission Hearing Room 1
+ 0:00am
+DTSTART:20270105T160000Z
+DTEND:20270105T180000Z
+DTSTAMP:20270101T174837Z
+UID:ad085c7637aa79e4f71e@psc-calendar
+CATEGORIES:NE,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Nebraska Public Service Commission (NE)\nType: Ope
+ n Meeting / Commission Meeting\n\nSource: https://psc.nebraska.gov/commiss
+ ion-meeting-269
 PRIORITY:5
-URL:https://psc.nebraska.gov/hearing-b-2189-reasons-love-llc
+URL:https://psc.nebraska.gov/commission-meeting-269
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:[NE] 13 Jan Hearing – B-2209 – Proactive Transportation\, LLC 
- Location: Commission Hearing Room 9:00am
-DTSTART:20270113T150000Z
-DTEND:20270113T170000Z
-DTSTAMP:20261231T173511Z
-UID:8170a09116a5bff60692@psc-calendar
+SUMMARY:[NE] 12 Jan Commission Meeting Location: Commission Hearing Room 1
+ 0:00am
+DTSTART:20270112T160000Z
+DTEND:20270112T180000Z
+DTSTAMP:20270101T174837Z
+UID:f1c9c8a5aafc526a3ea8@psc-calendar
+CATEGORIES:NE,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Nebraska Public Service Commission (NE)\nType: Ope
+ n Meeting / Commission Meeting\n\nSource: https://psc.nebraska.gov/commiss
+ ion-meeting-270
+PRIORITY:5
+URL:https://psc.nebraska.gov/commission-meeting-270
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[NE] 12 Jan Quarterly Status Meeting: NG-101.1 – Black Hills Ene
+ rgy Location: Commission Hearing Room 2:00pm
+DTSTART:20270112T200000Z
+DTEND:20270112T220000Z
+DTSTAMP:20270101T174837Z
+UID:5bbf76f1d2edb1ccada4@psc-calendar
 CATEGORIES:NE,Evidentiary Hearing
 DESCRIPTION:Commission: Nebraska Public Service Commission (NE)\nType: Evi
- dentiary Hearing\n\nSource: https://psc.nebraska.gov/hearing-b-2209-proact
- ive-transportation-llc
+ dentiary Hearing\n\nSource: https://psc.nebraska.gov/quarterly-status-meet
+ ing-ng-1011-black-hills-energy-0
 PRIORITY:5
-URL:https://psc.nebraska.gov/hearing-b-2209-proactive-transportation-llc
+URL:https://psc.nebraska.gov/quarterly-status-meeting-ng-1011-black-hills-
+ energy-0
 END:VEVENT
 END:VCALENDAR

@@ -12,14 +12,14 @@ BEGIN:VEVENT
 SUMMARY:[MI] December 8\, 2026 Commission Meeting
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:c73e308bc100d69454cb@psc-calendar
 CATEGORIES:MI,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
- n Meeting / Commission Meeting\n\nDecember 08 December 8\, 2026 Commission
-  Meeting 1:00 PM to 2:00 PM Teleconference and In-Person Location: Michiga
- n Public Service Commission\n\nSource: https://www.michigan.gov/mpsc/commi
- ssion/events/2026/12/08/december-8-2026-commission-meeting
+ n Meeting / Commission Meeting\n\nDecember 8\, 2026 Commission Meeting 1:0
+ 0 PM to 2:00 PM Teleconference and In-Person Location: Michigan Public Ser
+ vice Commission\n\nSource: https://www.michigan.gov/mpsc/commission/events
+ /2026/12/08/december-8-2026-commission-meeting
 PRIORITY:5
 URL:https://www.michigan.gov/mpsc/commission/events/2026/12/08/december-8-
  2026-commission-meeting
@@ -28,14 +28,14 @@ BEGIN:VEVENT
 SUMMARY:[MI] December 17\, 2026 Commission Meeting
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:ef52f80fe95e7213e3bd@psc-calendar
 CATEGORIES:MI,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
- n Meeting / Commission Meeting\n\nDecember 17 December 17\, 2026 Commissio
- n Meeting 1:00 PM to 2:00 PM Teleconference and In-Person Location: Michig
- an Public Service Commission\n\nSource: https://www.michigan.gov/mpsc/comm
- ission/events/2026/12/17/december-17-2026-commission-meeting
+ n Meeting / Commission Meeting\n\nDecember 17\, 2026 Commission Meeting 1:
+ 00 PM to 2:00 PM Teleconference and In-Person Location: Michigan Public Se
+ rvice Commission\n\nSource: https://www.michigan.gov/mpsc/commission/event
+ s/2026/12/17/december-17-2026-commission-meeting
 PRIORITY:5
 URL:https://www.michigan.gov/mpsc/commission/events/2026/12/17/december-17
  -2026-commission-meeting
@@ -44,7 +44,7 @@ BEGIN:VEVENT
 SUMMARY:[MI] January 21\, 2027 Commission Meeting
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:e6c1111407c4995c4e7e@psc-calendar
 CATEGORIES:MI,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
@@ -62,5 +62,101 @@ DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
 PRIORITY:5
 URL:https://www.michigan.gov/mpsc/commission/events/2027/01/21/january-21-
  2027-commission-meeting
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MI] October 1\, 2026 Commission Meeting
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+DTSTAMP:20270101T174837Z
+UID:b31e6c6a18835c1eb475@psc-calendar
+CATEGORIES:MI,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
+ n Meeting / Commission Meeting\n\nOctober 01 October 1\, 2026 Commission M
+ eeting 1:00 PM to 2:00 PM Teleconference and In-Person Location: Michigan 
+ Public Service Commission\n\nSource: https://www.michigan.gov/mpsc/commiss
+ ion/events/2026/10/01/october-1-2026-commission-meeting
+PRIORITY:5
+URL:https://www.michigan.gov/mpsc/commission/events/2026/10/01/october-1-2
+ 026-commission-meeting
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MI] October 15\, 2026 Commission Meeting
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+DTSTAMP:20270101T174837Z
+UID:91d46be65939c0d2d9fa@psc-calendar
+CATEGORIES:MI,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
+ n Meeting / Commission Meeting\n\nOctober 15 October 15\, 2026 Commission 
+ Meeting 11:00 AM to 12:00 PM Teleconference and In-Person\n\nSource: https
+ ://www.michigan.gov/mpsc/commission/events/2026/10/15/october-15-2026-comm
+ ission-meeting
+PRIORITY:5
+URL:https://www.michigan.gov/mpsc/commission/events/2026/10/15/october-15-
+ 2026-commission-meeting
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MI] October 29\, 2026 Special Commission Meeting
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+DTSTAMP:20270101T174837Z
+UID:27b3cab9406521d3cd7e@psc-calendar
+CATEGORIES:MI,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
+ n Meeting / Commission Meeting\n\nOctober 29 October 29\, 2026 Special Com
+ mission Meeting 1:00 PM to 2:00 PM Teleconference and In-Person Location: 
+ Michigan Public Service Commission\n\nSource: https://www.michigan.gov/mps
+ c/commission/events/2026/10/29/october-29-2026-special-commission-meeting
+PRIORITY:5
+URL:https://www.michigan.gov/mpsc/commission/events/2026/10/29/october-29-
+ 2026-special-commission-meeting
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MI] November 5\, 2026 Commission Meeting
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+DTSTAMP:20270101T174837Z
+UID:74b7f2b7e747af6e4aa7@psc-calendar
+CATEGORIES:MI,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
+ n Meeting / Commission Meeting\n\nNovember 05 November 5\, 2026 Commission
+  Meeting 1:00 PM to 2:00 PM Teleconference and In-Person Location: Michiga
+ n Public Service Commission\n\nSource: https://www.michigan.gov/mpsc/commi
+ ssion/events/2026/11/05/november-5-2026-commission-meeting
+PRIORITY:5
+URL:https://www.michigan.gov/mpsc/commission/events/2026/11/05/november-5-
+ 2026-commission-meeting
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MI] December 8\, 2026 Commission Meeting
+DTSTART;VALUE=DATE:20271208
+DTEND;VALUE=DATE:20271209
+DTSTAMP:20270101T174837Z
+UID:155b253eafc307b7ba6d@psc-calendar
+CATEGORIES:MI,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
+ n Meeting / Commission Meeting\n\nDecember 08 December 8\, 2026 Commission
+  Meeting 1:00 PM to 2:00 PM Teleconference and In-Person Location: Michiga
+ n Public Service Commission\n\nSource: https://www.michigan.gov/mpsc/commi
+ ssion/events/2026/12/08/december-8-2026-commission-meeting
+PRIORITY:5
+URL:https://www.michigan.gov/mpsc/commission/events/2026/12/08/december-8-
+ 2026-commission-meeting
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[MI] December 17\, 2026 Commission Meeting
+DTSTART;VALUE=DATE:20271217
+DTEND;VALUE=DATE:20271218
+DTSTAMP:20270101T174837Z
+UID:4a57af868545ed4f618d@psc-calendar
+CATEGORIES:MI,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: Michigan Public Service Commission (MI)\nType: Ope
+ n Meeting / Commission Meeting\n\nDecember 17 December 17\, 2026 Commissio
+ n Meeting 1:00 PM to 2:00 PM Teleconference and In-Person Location: Michig
+ an Public Service Commission\n\nSource: https://www.michigan.gov/mpsc/comm
+ ission/events/2026/12/17/december-17-2026-commission-meeting
+PRIORITY:5
+URL:https://www.michigan.gov/mpsc/commission/events/2026/12/17/december-17
+ -2026-commission-meeting
 END:VEVENT
 END:VCALENDAR

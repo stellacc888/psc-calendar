@@ -10,62 +10,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT3H
 X-PUBLISHED-TTL:PT3H
 X-WR-TIMEZONE:America/New_York
 BEGIN:VEVENT
-SUMMARY:[DC] Calendar of Events: 8 4:30 PM DCPSC Winter Ready DC home weat
- herization giveaway — Ward 4 DCPSC Winter Ready DC home weatherization g
- iveaway — Ward 4 12/8/2026 4:30 PM | Karimah Bilal Sign up to receive a 
- free home weatherization item (while sup
-DTSTART;TZID=America/New_York:20261208T163000
-DTEND;TZID=America/New_York:20261208T183000
-DTSTAMP:20261231T173511Z
-UID:74fd09958b5fb05d8231@psc-calendar
-CATEGORIES:DC,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
- )\nType: Open Meeting / Commission Meeting\n\n6 | 7 | 8 4:30 PM DCPSC Wint
- er Ready DC home weatherization giveaway — Ward 4 DCPSC Winter Ready DC 
- home weatherization giveaway — Ward 4 12/8/2026 4:30 PM | Karimah Bilal 
- Sign up to receive a free home weatherization item (while supplies last) a
- nd get information on utility assistance programs. | 9 10:00 AM Open-Close
- d Commission Meeting for December 09\, 2026 Open-Closed Commission Meeting
-  for December 09\, 2026 12/9/2026 10:00 AM | Brinda Westbrook A recording 
- of the Open-Closed Meeting will be available on the Commission’s website
-  after the meeting concludes. 4:30 PM DCPSC Winter Ready DC ho\n\nSource: 
- https://dcpsc.org/Calendar/DCPSC-Winter-Ready-DC-home-weatherization-give-
- (6).aspx
-PRIORITY:5
-URL:https://dcpsc.org/Calendar/DCPSC-Winter-Ready-DC-home-weatherization-g
- ive-(6).aspx
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:[DC] Calendar of Events: 15 2:00 PM GD-2020-02-M-115 - Notice of T
- hirty Fifth Governance Board Meeting GD-2020-02-M-115 - Notice of Thirty F
- ifth Governance Board Meeting 12/15/2026 2:00 PM | Dollie Banks Pursuant t
- o Order No. 20286\, as modified by Or
-DTSTART;TZID=America/New_York:20261215T140000
-DTEND;TZID=America/New_York:20261215T160000
-DTSTAMP:20261231T173511Z
-UID:64384b0acca17043e7f5@psc-calendar
-CATEGORIES:DC,Open Meeting / Commission Meeting
-DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
- )\nType: Open Meeting / Commission Meeting\nDocket: 02-M-115\n\n13 | 14 | 
- 15 2:00 PM GD-2020-02-M-115 - Notice of Thirty Fifth Governance Board Meet
- ing GD-2020-02-M-115 - Notice of Thirty Fifth Governance Board Meeting 12/
- 15/2026 2:00 PM | Dollie Banks Pursuant to Order No. 20286\, as modified b
- y Order No. 20316\, the Commission will convene the 35th meeting of the Pi
- lot Projects Governance Board. 4:00 PM DCPSC Winter Ready DC home weatheri
- zation giveaway — Ward 1 DCPSC Winter Ready DC home weatherization givea
- way — Ward 1 12/15/2026 4:00 PM | Karimah Bilal Sign up to receive free 
- home weatherization items (while supplies last) and get information on uti
- lity\n\nSource: https://dcpsc.org/Calendar/GD-2020-02-M-115-Notice-of-Thir
- ty-Fifth-Governa.aspx
-PRIORITY:5
-URL:https://dcpsc.org/Calendar/GD-2020-02-M-115-Notice-of-Thirty-Fifth-Gov
- erna.aspx
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[DC] Commission Open Meeting
 DTSTART;TZID=America/New_York:20261216T110000
 DTEND;TZID=America/New_York:20261216T130000
-DTSTAMP:20261231T173511Z
+DTSTAMP:20270101T174837Z
 UID:94844bb829c576cfa20e@psc-calendar
 CATEGORIES:DC,Open Meeting / Commission Meeting
 DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
@@ -74,5 +22,78 @@ DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
  Open-Commission-Meetings.aspx
 PRIORITY:5
 URL:https://dcpsc.org/Schedule-of-Open-Commission-Meetings.aspx
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[DC] Open Commission Meeting for Open Commission Meeting for | Bri
+ nda Westbrook
+DTSTART;TZID=America/New_York:20261230T110000
+DTEND;TZID=America/New_York:20261230T130000
+DTSTAMP:20270101T174837Z
+UID:d0a344f3271dd023ee64@psc-calendar
+CATEGORIES:DC,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
+ )\nType: Open Meeting / Commission Meeting\n\n11:00 AM Open Commission Mee
+ ting for December 30\, 2026 Open Commission Meeting for December 30\, 2026
+  12/30/2026 11:00 AM | Brinda Westbrook\n\nSource: https://dcpsc.org/Calen
+ dar/Open-Commission-Meeting-for-December-30\,-2026.aspx
+PRIORITY:5
+URL:https://dcpsc.org/Calendar/Open-Commission-Meeting-for-December-30,-20
+ 26.aspx
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[DC] Open-Closed Commission Meeting for January 06\, 2027 Open-Clo
+ sed Commission Meeting for January 06\, 2027 1/6/2027 11:00 AM | Brinda We
+ stbrook A recording of the Open-Closed Meeting will be available on the Co
+ mmission’s website after the meeti
+DTSTART;TZID=America/New_York:20270106T110000
+DTEND;TZID=America/New_York:20270106T130000
+DTSTAMP:20270101T174837Z
+UID:55a9280cfca23c19b473@psc-calendar
+CATEGORIES:DC,Open Meeting / Commission Meeting
+DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
+ )\nType: Open Meeting / Commission Meeting\n\n11:00 AM Open-Closed Commiss
+ ion Meeting for January 06\, 2027 Open-Closed Commission Meeting for Janua
+ ry 06\, 2027 1/6/2027 11:00 AM | Brinda Westbrook A recording of the Open-
+ Closed Meeting will be available on the Commission’s website after the m
+ eeting concludes.\n\nSource: https://dcpsc.org/Calendar/Open-Closed-Commis
+ sion-Meeting-for-January-06\,-202.aspx
+PRIORITY:5
+URL:https://dcpsc.org/Calendar/Open-Closed-Commission-Meeting-for-January-
+ 06,-202.aspx
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[DC] VIO2025-54-G-26 - Evidentiary Hearing VIO2025-54-G-26 - Evide
+ ntiary Hearing 1/13/2027 10:00 AM | Brinda Westbrook The Commission will h
+ old an Evidentiary Hearing to determine if additional briefing is necessar
+ y at the conclusion of the heari
+DTSTART;TZID=America/New_York:20270113T100000
+DTEND;TZID=America/New_York:20270113T120000
+DTSTAMP:20270101T174837Z
+UID:5bb69a592171472700c5@psc-calendar
+CATEGORIES:DC,Evidentiary Hearing
+DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
+ )\nType: Evidentiary Hearing\nDocket: 54-G-26\n\n10:00 AM VIO2025-54-G-26 
+ - Evidentiary Hearing VIO2025-54-G-26 - Evidentiary Hearing 1/13/2027 10:0
+ 0 AM | Brinda Westbrook The Commission will hold an Evidentiary Hearing to
+  determine if additional briefing is necessary at the conclusion of the he
+ aring.\n\nSource: https://dcpsc.org/Calendar/VIO2025-54-G-26-Evidentiary-H
+ earing.aspx
+PRIORITY:5
+URL:https://dcpsc.org/Calendar/VIO2025-54-G-26-Evidentiary-Hearing.aspx
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:[DC] VIO2025-54-G-26 - Evidentiary Hearing 1/13/2027 10:00 AM | Br
+ inda Westbrook The Commission will hold an Evidentiary Hearing to determin
+ e if additional briefing is necessary at the conclusion of the hearing
+DTSTART;TZID=America/New_York:20270113T100000
+DTEND;TZID=America/New_York:20270113T120000
+DTSTAMP:20270101T174837Z
+UID:5263938e325439eeed31@psc-calendar
+CATEGORIES:DC,Evidentiary Hearing
+DESCRIPTION:Commission: District of Columbia Public Service Commission (DC
+ )\nType: Evidentiary Hearing\nDocket: 54-G-26\n\nSource: https://dcpsc.org
+ /Calendar
+PRIORITY:5
+URL:https://dcpsc.org/Calendar
 END:VEVENT
 END:VCALENDAR
